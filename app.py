@@ -1,4 +1,5 @@
-﻿import streamlit as st
+from math_pdf_helper import inject_math_css, format_math_web, format_math_pdf
+import streamlit as st
 
 def is_english_ascii(text):
     if not isinstance(text, str):
@@ -17,6 +18,7 @@ st.set_page_config(
     page_icon="🏆",
     layout="wide"
 )
+inject_math_css()
 
 BASE_DIR = "."
 SAVE_DIR = os.path.join(BASE_DIR, "worksheets")
@@ -214,9 +216,9 @@ with tab1:
                 <span class="badge-topic">{row['Topic']}</span>
             </div>
             """, unsafe_allow_html=True)
-            st.markdown(row["problem"])
+            st.markdown(format_math_web(row["problem"]))
             with st.expander("💡 Reveal Step-by-Step Solution"):
-                st.markdown(row["solution"])
+                st.markdown(format_math_web(row["solution"]))
         with col_right:
             st.write("")
             st.write("")
@@ -248,7 +250,7 @@ with tab2:
             c_q, c_b = st.columns([6, 1])
             with c_q:
                 st.markdown(f"**Q{idx}.** `{r['Grade']}` • `{r['Topic']}`")
-                st.markdown(r["problem"])
+                st.markdown(format_math_web(r["problem"]))
             with c_b:
                 if st.button("❌ Remove", key=f"del_{r['id']}"):
                     st.session_state.ws_ids.remove(r["id"])
