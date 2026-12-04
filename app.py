@@ -14,8 +14,8 @@ from datetime import datetime
 from playwright.sync_api import sync_playwright
 
 st.set_page_config(
-    page_title="Math Perfect Education â€” Worksheet Studio",
-    page_icon="ðŸ†",
+    page_title="Math Perfect Education — Worksheet Studio",
+    page_icon="🏆",
     layout="wide"
 )
 inject_math_css()
@@ -68,10 +68,10 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 MOTIVATIONAL_QUOTES = [
-    "âœ¨ \"Pure mathematics is, in its way, the poetry of logical ideas.\" â€” Albert Einstein",
-    "ðŸš€ \"Every Olympiad champion started by solving one challenging problem at a time.\"",
-    "ðŸ† \"Consistency beats talent when talent doesn't practice daily. Keep sharpening your mind!\"",
-    "ðŸ’¡ \"Mathematics is not about memorizing formulasâ€”it's about training your mind to think.\""
+    "✨ \"Pure mathematics is, in its way, the poetry of logical ideas.\" — Albert Einstein",
+    "🚀 \"Every Olympiad champion started by solving one challenging problem at a time.\"",
+    "🏆 \"Consistency beats talent when talent doesn't practice daily. Keep sharpening your mind!\"",
+    "💡 \"Mathematics is not about memorizing formulas—it's about training your mind to think.\""
 ]
 
 if "daily_quote" not in st.session_state:
@@ -81,19 +81,19 @@ def classify_grade(row):
     text = row["problem"].lower()
     length = len(row["problem"])
     if any(w in text for w in ["derivative", "integral", "limit", "logarithm", "complex", "matrix", "induction"]):
-        return "ðŸŽ“ Grade 11â€“12 (Senior)"
+        return "🎓 Grade 11–12 (Senior)"
     elif any(w in text for w in ["polynomial", "quadratic", "trigonometry", "sin", "cos", "circle", "probability"]) or length > 220:
-        return "ðŸ“˜ Grade 9â€“10 (High School)"
+        return "📘 Grade 9–10 (High School)"
     else:
-        return "ðŸŒ± Grade 6â€“8 (Foundation)"
+        return "🌱 Grade 6–8 (Foundation)"
 
 def classify_topic(text):
     t = text.lower()
-    if any(w in t for w in ["triangle", "circle", "angle", "polygon", "area", "radius"]): return "ðŸ“ Geometry"
-    if any(w in t for w in ["prime", "divisible", "integer", "gcd", "mod", "digit", "factor"]): return "ðŸ”¢ Number Theory"
-    if any(w in t for w in ["polynomial", "inequality", "equation", "root", "sequence", "function"]): return "ðŸ§® Algebra"
-    if any(w in t for w in ["probability", "ways", "subset", "combinations", "arrange"]): return "ðŸŽ² Combinatorics"
-    return "âš¡ General Olympiad"
+    if any(w in t for w in ["triangle", "circle", "angle", "polygon", "area", "radius"]): return "📐 Geometry"
+    if any(w in t for w in ["prime", "divisible", "integer", "gcd", "mod", "digit", "factor"]): return "🔢 Number Theory"
+    if any(w in t for w in ["polynomial", "inequality", "equation", "root", "sequence", "function"]): return "🧮 Algebra"
+    if any(w in t for w in ["probability", "ways", "subset", "combinations", "arrange"]): return "🎲 Combinatorics"
+    return "⚡ General Olympiad"
 
 def format_math_html(text):
     if not isinstance(text, str):
@@ -145,8 +145,8 @@ if "ws_ids" not in st.session_state:
 # Branded Hero Banner (Clean, fast, no image loading)
 st.markdown(f"""
 <div class="hero-banner">
-    <div class="hero-title">ðŸ† Math Perfect Education â€” Worksheet Studio</div>
-    <div class="hero-sub">Grade-Wise Problem Bank â€¢ Step-by-Step Solutions â€¢ Branded Printable PDFs (www.mathperfect.in)</div>
+    <div class="hero-title">🏆 Math Perfect Education — Worksheet Studio</div>
+    <div class="hero-sub">Grade-Wise Problem Bank • Step-by-Step Solutions • Branded Printable PDFs (www.mathperfect.in)</div>
     <div class="quote-pill">{st.session_state.daily_quote}</div>
 </div>
 """, unsafe_allow_html=True)
@@ -154,11 +154,11 @@ st.markdown(f"""
 # Top Filter Controls & Live Metrics
 col_f1, col_f2, col_f3, col_m1, col_m2 = st.columns([2, 2, 2, 1.2, 1.2])
 with col_f1:
-    selected_grade = st.selectbox("ðŸŽ¯ Grade Level", ["All Grades"] + sorted(df["Grade"].unique()))
+    selected_grade = st.selectbox("🎯 Grade Level", ["All Grades"] + sorted(df["Grade"].unique()))
 with col_f2:
-    selected_topic = st.selectbox("ðŸ§­ Math Domain", ["All Topics"] + sorted(df["Topic"].unique()))
+    selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(df["Topic"].unique()))
 with col_f3:
-    search = st.text_input("ðŸ”Ž Search Concept", placeholder="e.g., triangle, prime, quadratic...")
+    search = st.text_input("🔎 Search Concept", placeholder="e.g., triangle, prime, quadratic...")
 
 filtered = df.copy()
 if selected_grade != "All Grades":
@@ -176,9 +176,9 @@ with col_m2:
 st.write("")
 
 tab1, tab2, tab3 = st.tabs([
-    f"ðŸ“š Grade-Wise Bank ({len(filtered)})",
-    f"ðŸ“ Active Worksheet ({len(st.session_state.ws_ids)})",
-    "ðŸ–¨ï¸ Branded PDF Studio & Auto-Save"
+    f"📚 Grade-Wise Bank ({len(filtered)})",
+    f"📝 Active Worksheet ({len(st.session_state.ws_ids)})",
+    "🖨️ Branded PDF Studio & Auto-Save"
 ])
 
 # --- TAB 1: GRADE-WISE BANK ---
@@ -187,14 +187,14 @@ with tab1:
     with c1:
         st.caption("Select problems to build a custom Math Perfect Education practice sheet.")
     with c2:
-        if st.button("âš¡ Quick-Pick 5 Problems", type="primary", use_container_width=True):
+        if st.button("⚡ Quick-Pick 5 Problems", type="primary", use_container_width=True):
             picks = filtered["id"].sample(min(5, len(filtered))).tolist()
             for pid in picks:
                 if pid not in st.session_state.ws_ids:
                     st.session_state.ws_ids.append(pid)
             st.rerun()
     with c3:
-        if st.button("ðŸŽ¯ Quick-Pick 10 Problems", use_container_width=True):
+        if st.button("🎯 Quick-Pick 10 Problems", use_container_width=True):
             picks = filtered["id"].sample(min(10, len(filtered))).tolist()
             for pid in picks:
                 if pid not in st.session_state.ws_ids:
@@ -203,7 +203,7 @@ with tab1:
 
     page_size = 8
     total_pages = max(1, (len(filtered) - 1) // page_size + 1)
-    page = st.number_input("ðŸ“„ Page", min_value=1, max_value=total_pages, value=1)
+    page = st.number_input("📄 Page", min_value=1, max_value=total_pages, value=1)
     subset = filtered.iloc[(page - 1) * page_size : page * page_size]
 
     for _, row in subset.iterrows():
@@ -217,17 +217,17 @@ with tab1:
             </div>
             """, unsafe_allow_html=True)
             st.markdown(format_math_web(row["problem"]))
-            with st.expander("ðŸ’¡ Reveal Step-by-Step Solution"):
+            with st.expander("💡 Reveal Step-by-Step Solution"):
                 st.markdown(format_math_web(row["solution"]))
         with col_right:
             st.write("")
             st.write("")
             if row["id"] in st.session_state.ws_ids:
-                if st.button("âœ… Selected", key=f"rm_{row['id']}", use_container_width=True):
+                if st.button("✅ Selected", key=f"rm_{row['id']}", use_container_width=True):
                     st.session_state.ws_ids.remove(row["id"])
                     st.rerun()
             else:
-                if st.button("âž• Add", key=f"ad_{row['id']}", use_container_width=True):
+                if st.button("➕ Add", key=f"ad_{row['id']}", use_container_width=True):
                     st.session_state.ws_ids.append(row["id"])
                     st.rerun()
         st.divider()
@@ -235,13 +235,13 @@ with tab1:
 # --- TAB 2: ACTIVE WORKSHEET ---
 with tab2:
     if not st.session_state.ws_ids:
-        st.info("ðŸŒŸ Your worksheet is empty. Go to **ðŸ“š Grade-Wise Bank** and click **+ Add** or **âš¡ Quick-Pick 5 Problems**.")
+        st.info("🌟 Your worksheet is empty. Go to **📚 Grade-Wise Bank** and click **+ Add** or **⚡ Quick-Pick 5 Problems**.")
     else:
         col_top1, col_top2 = st.columns([4, 1])
         with col_top1:
-            st.subheader(f"ðŸ“‹ Curated Set ({len(st.session_state.ws_ids)} Questions â€¢ {len(st.session_state.ws_ids)*5} Marks)")
+            st.subheader(f"📋 Curated Set ({len(st.session_state.ws_ids)} Questions • {len(st.session_state.ws_ids)*5} Marks)")
         with col_top2:
-            if st.button("ðŸ—‘ï¸ Clear Worksheet", use_container_width=True):
+            if st.button("🗑️ Clear Worksheet", use_container_width=True):
                 st.session_state.ws_ids = []
                 st.rerun()
 
@@ -249,10 +249,10 @@ with tab2:
         for idx, (_, r) in enumerate(ws_df.iterrows(), 1):
             c_q, c_b = st.columns([6, 1])
             with c_q:
-                st.markdown(f"**Q{idx}.** `{r['Grade']}` â€¢ `{r['Topic']}`")
+                st.markdown(f"**Q{idx}.** `{r['Grade']}` • `{r['Topic']}`")
                 st.markdown(format_math_web(r["problem"]))
             with c_b:
-                if st.button("âŒ Remove", key=f"del_{r['id']}"):
+                if st.button("❌ Remove", key=f"del_{r['id']}"):
                     st.session_state.ws_ids.remove(r["id"])
                     st.rerun()
             st.divider()
@@ -262,23 +262,23 @@ with tab3:
     if not st.session_state.ws_ids:
         st.warning("Add at least one problem to build and save your Math Perfect Education PDF worksheet.")
     else:
-        st.subheader("ðŸŽ¨ Branded Worksheet Layout & Footer Settings")
+        st.subheader("🎨 Branded Worksheet Layout & Footer Settings")
         col_m1, col_m2, col_m3 = st.columns(3)
         with col_m1:
-            brand_name = st.text_input("ðŸ« Brand / Academy Name", value="MATH PERFECT EDUCATION")
-            worksheet_sub = st.text_input("ðŸ“˜ Worksheet Title / Grade", value=f"Practice Worksheet â€” {selected_grade.split(' ', 1)[-1] if selected_grade != 'All Grades' else 'Grades 8â€“10'}")
+            brand_name = st.text_input("🏫 Brand / Academy Name", value="MATH PERFECT EDUCATION")
+            worksheet_sub = st.text_input("📘 Worksheet Title / Grade", value=f"Practice Worksheet — {selected_grade.split(' ', 1)[-1] if selected_grade != 'All Grades' else 'Grades 8–10'}")
         with col_m2:
             work_space = st.select_slider(
-                "âœï¸ Student Solving Space",
+                "✍️ Student Solving Space",
                 options=["Compact (1.5 in)", "Standard (2.5 in)", "Large (3.5 in)", "Half-Page (4.5 in)"],
                 value="Standard (2.5 in)"
             )
-            box_style = st.selectbox("ðŸ“ Solving Area Style", ["Clean Dashed Box", "Solid Bordered Box", "Clean Open Whitespace"])
+            box_style = st.selectbox("📐 Solving Area Style", ["Clean Dashed Box", "Solid Bordered Box", "Clean Open Whitespace"])
         with col_m3:
-            footer_note = st.text_input("ðŸ”» Bottom Footer Text (Gray, Size 3)", value="Math Perfect Education  |  Visit www.mathperfect.in")
-            include_ans = st.checkbox("ðŸ“– Append Answer Key (New Page)", value=True)
-            show_marks = st.checkbox("ðŸ… Show Marks Box [  / 5 ]", value=True)
-            custom_filename = st.text_input("ðŸ’¾ PDF File Prefix", value="MathPerfect_Worksheet")
+            footer_note = st.text_input("🔻 Bottom Footer Text (Gray, Size 3)", value="Math Perfect Education  |  Visit www.mathperfect.in")
+            include_ans = st.checkbox("📖 Append Answer Key (New Page)", value=True)
+            show_marks = st.checkbox("🏅 Show Marks Box [  / 5 ]", value=True)
+            custom_filename = st.text_input("💾 PDF File Prefix", value="MathPerfect_Worksheet")
 
         space_map = {"Compact (1.5 in)": 110, "Standard (2.5 in)": 180, "Large (3.5 in)": 250, "Half-Page (4.5 in)": 320}
         space_px = space_map[work_space]
@@ -287,7 +287,7 @@ with tab3:
         q_blocks_html = ""
         for idx, (_, r) in enumerate(ws_df.iterrows(), 1):
             clean_topic = r['Topic'].split(" ", 1)[-1]
-            marks_html = "<span class='marks'>[ Â Â  / 5 Marks ]</span>" if show_marks else ""
+            marks_html = "<span class='marks'>[    / 5 Marks ]</span>" if show_marks else ""
             if box_style == "Solid Bordered Box":
                 box_css = f"height:{space_px}px; border:1px solid #94a3b8; border-radius:4px; margin-top:8px;"
                 box_label = "<div style='font-size:8.5pt; color:#64748b; padding:4px 8px;'>Workspace & Step-by-Step Solution:</div>"
@@ -315,7 +315,7 @@ with tab3:
             for idx, (_, r) in enumerate(ws_df.iterrows(), 1):
                 ans_html += f"""
                 <div class='ans-item'>
-                    <div class='ans-q-label'>Question {idx} â€” Step-by-Step Solution:</div>
+                    <div class='ans-q-label'>Question {idx} — Step-by-Step Solution:</div>
                     <div class='ans-body'>{format_math_html(r['solution'])}</div>
                 </div>
                 """
@@ -467,7 +467,7 @@ with tab3:
 
         col_act1, col_act2 = st.columns(2)
         with col_act1:
-            if st.button("ðŸš€ Generate & Auto-Save Branded PDF to H:\\numina-math\\worksheets", type="primary", use_container_width=True):
+            if st.button("🚀 Generate & Auto-Save Branded PDF to H:\\numina-math\\worksheets", type="primary", use_container_width=True):
                 with st.spinner("Typesetting Math Perfect Education PDF with equations & branded footer..."):
                     pdf_bytes = render_mathjax_pdf(master_html, footer_note)
                     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -476,20 +476,20 @@ with tab3:
                         f.write(pdf_bytes)
                     st.session_state["last_pdf_bytes"] = pdf_bytes
                     st.session_state["last_pdf_name"] = f"{safe_prefix}_{timestamp}.pdf"
-                    st.success(f"âœ… Branded PDF automatically saved to: `{saved_path}`")
+                    st.success(f"✅ Branded PDF automatically saved to: `{saved_path}`")
 
         with col_act2:
             if "last_pdf_bytes" in st.session_state:
                 st.download_button(
-                    label=f"ðŸ“¥ Download Branded PDF ({st.session_state['last_pdf_name']})",
+                    label=f"📥 Download Branded PDF ({st.session_state['last_pdf_name']})",
                     data=st.session_state["last_pdf_bytes"],
                     file_name=st.session_state["last_pdf_name"],
                     mime="application/pdf",
                     use_container_width=True
                 )
             else:
-                st.info("ðŸ‘ˆ Click **Generate & Auto-Save Branded PDF** to render equations and save to `H:\\numina-math\\worksheets`.")
+                st.info("👈 Click **Generate & Auto-Save Branded PDF** to render equations and save to `H:\\numina-math\\worksheets`.")
 
-        st.markdown("### ðŸ“„ Live Branded Sheet Preview")
+        st.markdown("### 📄 Live Branded Sheet Preview")
         st.html(master_html)
 
