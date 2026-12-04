@@ -102,7 +102,7 @@ def render_mathjax_pdf(html_content: str, footer_text: str) -> bytes:
     </div>
     """
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        exec_path = "/usr/bin/chromium" if os.path.exists("/usr/bin/chromium") else None; browser = p.chromium.launch(headless=True, executable_path=exec_path, args=["--no-sandbox", "--disable-dev-shm-usage"])
         page = browser.new_page()
         page.set_content(html_content, wait_until="networkidle")
         page.wait_for_function("() => window.MathJax && window.MathJax.startup && window.MathJax.startup.promise")
@@ -484,3 +484,4 @@ with tab3:
 
         st.markdown("### 📄 Live Branded Sheet Preview")
         st.html(master_html)
+
