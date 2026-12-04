@@ -1,4 +1,11 @@
 ﻿import streamlit as st
+
+def is_english_ascii(text):
+    if not isinstance(text, str):
+        return False
+    # Block Cyrillic, Chinese, or any non-ASCII script
+    return all(ord(ch) < 128 for ch in text)
+
 import pandas as pd
 import os
 import random
@@ -122,6 +129,7 @@ def render_mathjax_pdf(html_content: str, footer_text: str) -> bytes:
 @st.cache_data
 def load_data():
     df = pd.read_parquet(os.path.join(BASE_DIR, "numina_filtered.parquet")).copy()
+    df = df[df['problem'].apply(is_english_ascii) & df['solution'].apply(is_english_ascii)].reset_index(drop=True)
     df["id"] = df.index + 1
     df["Grade"] = df.apply(classify_grade, axis=1)
     df["Topic"] = df["problem"].apply(classify_topic)
