@@ -542,11 +542,11 @@ def load_data():
                 cid = str(q.get("chapter_id") or q.get("code") or "").strip()
                 meta = chapter_meta.get(cid, {})
                 raw_grade = str(q.get("grade") or meta.get("grade") or "").strip()
-                g_m = re.search(r"(?:grade|class)\s*0?(\d+)", raw_grade, re.IGNORECASE)
+                g_m = re.search(r"(?:grade|class|g)\s*0?(\d+)", raw_grade, re.IGNORECASE)
                 if not g_m and cid:
-                    g_m = re.search(r"^C0?(\d+)-", cid, re.IGNORECASE)
+                    g_m = re.search(r"^(?:C|G)0?(\d+)[-\s_]", cid, re.IGNORECASE)
                 cls_num = int(g_m.group(1)) if g_m else file_cls_num
-                grade_lbl = f"Class {cls_num:02d}" if cls_num else raw_grade
+                grade_lbl = f"G{cls_num}" if cls_num else raw_grade
                 ch_lbl = str(q.get("chapter_name") or meta.get("chapter_name") or cid).strip()
                 sol_text = str(q.get("solution") or q.get("answer") or "").strip()
                 src_tag = f"mathperfect_{rel_folder}"
@@ -578,10 +578,19 @@ def load_data():
 
     def extract_class_label(row):
         s = str(row.get("source", ""))
-        m = re.search(r"(?:Class|Grade)\s*0?(\d+)", s, re.IGNORECASE)
+        m = re.search(r"(?:Class|Grade|\bG)\s*0?(\d+)", s, re.IGNORECASE)
         if m:
-            return f"Class {int(m.group(1)):02d}"
-        return str(row.get("Grade", "General"))
+            return f"G{int(m.group(1))}"
+        g_txt = str(row.get("Grade", ""))
+        if "11–12" in g_txt or "11-12" in g_txt:
+            return "G11–G12"
+        if "9–10" in g_txt or "9-10" in g_txt:
+            return "G9–G10"
+        if "6–8" in g_txt or "6-8" in g_txt:
+            return "G6–G8"
+        if "1–5" in g_txt or "1-5" in g_txt:
+            return "G1–G5"
+        return g_txt or "General"
 
     def extract_chapter_label(row):
         parts = [p.strip() for p in str(row.get("source", "")).split("|") if p.strip()]
@@ -605,7 +614,6 @@ st.markdown(f"""
 </div>
 """, unsafe_allow_html=True)
 
-# Top Bank Switcher & Dynamic Filters
 numina_all = df[df["Bank_Type"] == "NuminaMath"]
 tb_all = df[df["Bank_Type"] == "Textbook"]
 oly_all = df[df["Bank_Type"] == "Olympiad"]
@@ -622,60 +630,88 @@ bank_choice = st.radio(
 )
 
 if bank_choice.startswith("📖"):
+    active_mode = "tb"
     base_bank = tb_all.copy()
+    all_g_codes = [f"G{i}" for i in range(1, 13)]
+    present_g = sorted(base_bank["Class_Label"].unique().tolist(), key=lambda x: int(re.sub(r"\D", "", x) or 99))
+    g_options = ["All Grades (G1–G12)"] + all_g_codes + [g for g in present_g if g not in all_g_codes]
     col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([1.8, 2.2, 2, 1.1, 1.1, 1.1])
     with col_f1:
-        cls_opts = ["All Classes"] + sorted(base_bank["Class_Label"].unique().tolist())
-        sel_cls = st.selectbox("🏫 Class (1–12)", cls_opts)
-    if sel_cls != "All Classes":
-        base_bank = base_bank[base_bank["Class_Label"] == sel_cls]
+        sel_g = st.selectbox("🎯 Grade (G1–G12)", g_options, key="sel_g_tb")
+    if sel_g != "All Grades (G1–G12)":
+        base_bank = base_bank[base_bank["Class_Label"] == sel_g]
     with col_f2:
         ch_opts = ["All Chapters"] + sorted(base_bank["Chapter_Label"].unique().tolist())
-        sel_ch = st.selectbox("📑 Chapter / Topic", ch_opts)
+        sel_ch = st.selectbox("📑 Chapter", ch_opts, key="sel_ch_tb")
     if sel_ch != "All Chapters":
         base_bank = base_bank[base_bank["Chapter_Label"] == sel_ch]
     with col_f3:
-        search = st.text_input("🔎 Search Concept", placeholder="e.g., fraction, perimeter, triangle...")
+        search = st.text_input("🔎 Search Concept", placeholder="e.g., G2, G8, fraction, area...", key="q_tb")
     if search:
-        base_bank = base_bank[base_bank["problem"].str.contains(search, case=False, na=False, regex=False)]
+        base_bank = base_bank[
+            base_bank["problem"].str.contains(search, case=False, na=False, regex=False)
+            | base_bank["Class_Label"].str.contains(search, case=False, na=False, regex=False)
+            | base_bank["Chapter_Label"].str.contains(search, case=False, na=False, regex=False)
+        ]
     filtered = base_bank
-    selected_grade = sel_cls if sel_cls != "All Classes" else "All Grades"
+    selected_grade = sel_g if sel_g != "All Grades (G1–G12)" else "All Grades"
 
 elif bank_choice.startswith("🏆"):
+    active_mode = "oly"
     base_bank = oly_all.copy()
+    all_g_codes = [f"G{i}" for i in range(1, 13)]
+    present_g = sorted(base_bank["Class_Label"].unique().tolist(), key=lambda x: int(re.sub(r"\D", "", x) or 99))
+    g_options = ["All Grades (G1–G12)"] + all_g_codes + [g for g in present_g if g not in all_g_codes]
     col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([1.8, 2.2, 2, 1.1, 1.1, 1.1])
     with col_f1:
-        cls_opts = ["All Classes"] + sorted(base_bank["Class_Label"].unique().tolist())
-        sel_cls = st.selectbox("🏫 Class (1–12)", cls_opts)
-    if sel_cls != "All Classes":
-        base_bank = base_bank[base_bank["Class_Label"] == sel_cls]
+        sel_g = st.selectbox("🎯 Grade (G1–G12)", g_options, key="sel_g_oly")
+    if sel_g != "All Grades (G1–G12)":
+        base_bank = base_bank[base_bank["Class_Label"] == sel_g]
     with col_f2:
-        selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(base_bank["Topic"].unique().tolist()))
+        selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(base_bank["Topic"].unique().tolist()), key="top_oly")
     if selected_topic != "All Topics":
         base_bank = base_bank[base_bank["Topic"] == selected_topic]
     with col_f3:
-        search = st.text_input("🔎 Search Concept", placeholder="e.g., prime, sequence, geometry...")
+        search = st.text_input("🔎 Search Concept", placeholder="e.g., G8, prime, geometry...", key="q_oly")
     if search:
-        base_bank = base_bank[base_bank["problem"].str.contains(search, case=False, na=False, regex=False)]
+        base_bank = base_bank[
+            base_bank["problem"].str.contains(search, case=False, na=False, regex=False)
+            | base_bank["Class_Label"].str.contains(search, case=False, na=False, regex=False)
+        ]
     filtered = base_bank
-    selected_grade = sel_cls if sel_cls != "All Classes" else "All Grades"
+    selected_grade = sel_g if sel_g != "All Grades (G1–G12)" else "All Grades"
 
 else:
+    active_mode = "numina"
     base_bank = numina_all.copy()
     col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([2, 2, 2, 1.1, 1.1, 1.1])
+    grade_choices = ["All Grades", "🌱 Grade 6–8 (Foundation)", "📘 Grade 9–10 (High School)", "🎓 Grade 11–12 (Senior)"]
+    if not base_bank.empty:
+        extra_g = [g for g in sorted(base_bank["Grade"].unique().tolist()) if g not in grade_choices]
+        grade_choices += extra_g
     with col_f1:
-        selected_grade = st.selectbox("🎯 Grade Level", ["All Grades"] + sorted(base_bank["Grade"].unique().tolist()))
+        selected_grade = st.selectbox("🎯 Grade Level", grade_choices, key="sel_g_num")
     with col_f2:
-        selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(base_bank["Topic"].unique().tolist()))
+        selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(base_bank["Topic"].unique().tolist()), key="top_num")
     with col_f3:
-        search = st.text_input("🔎 Search Concept", placeholder="e.g., triangle, prime, quadratic...")
+        search = st.text_input("🔎 Search Concept", placeholder="e.g., G9, G10, G11, G12, triangle...", key="q_num")
     filtered = base_bank
     if selected_grade != "All Grades":
         filtered = filtered[filtered["Grade"] == selected_grade]
     if selected_topic != "All Topics":
         filtered = filtered[filtered["Topic"] == selected_topic]
     if search:
-        filtered = filtered[filtered["problem"].str.contains(search, case=False, na=False, regex=False)]
+        q_up = search.strip().upper()
+        if re.fullmatch(r"G([1-9]|1[0-2])", q_up):
+            g_num = int(q_up[1:])
+            if g_num <= 8:
+                filtered = filtered[filtered["Grade"].str.contains("6–8|6-8", na=False)]
+            elif g_num <= 10:
+                filtered = filtered[filtered["Grade"].str.contains("9–10|9-10", na=False)]
+            else:
+                filtered = filtered[filtered["Grade"].str.contains("11–12|11-12", na=False)]
+        else:
+            filtered = filtered[filtered["problem"].str.contains(search, case=False, na=False, regex=False)]
 
 with col_m1:
     st.metric("MATCHING", len(filtered))
@@ -694,20 +730,23 @@ tab1, tab2, tab3 = st.tabs([
 
 with tab1:
     if filtered.empty:
-        st.info("No problems match your current filter selection. Try choosing 'All Classes' or clearing the search box.")
+        if active_mode == "numina" and numina_all.empty:
+            st.warning("NuminaMath Parquet has 0 rows on the cloud container right now. Switch to **📖 Textbook Bank** or **🏆 Olympiad Bank**, or re-sync `numina_filtered.parquet` into Git without LFS.")
+        else:
+            st.info("No problems match this grade/filter yet. Choose **All Grades** or another grade code (`G1`–`G12`) above.")
     else:
         c1, c2, c3 = st.columns([3, 1.3, 1.3])
         with c1:
-            st.caption("Browse freely and select problems across any bank to build a custom Math Perfect Education worksheet.")
+            st.caption("Browse freely and select problems to build a custom Math Perfect Education worksheet.")
         with c2:
-            if st.button("⚡ Quick-Pick 5 Problems", type="primary", use_container_width=True):
+            if st.button("⚡ Quick-Pick 5 Problems", key=f"qp5_{active_mode}", type="primary", use_container_width=True):
                 picks = filtered["id"].sample(min(5, len(filtered))).tolist()
                 for pid in picks:
                     if pid not in st.session_state.ws_ids:
                         st.session_state.ws_ids.append(pid)
                 st.rerun()
         with c3:
-            if st.button("🎯 Quick-Pick 10 Problems", use_container_width=True):
+            if st.button("🎯 Quick-Pick 10 Problems", key=f"qp10_{active_mode}", use_container_width=True):
                 picks = filtered["id"].sample(min(10, len(filtered))).tolist()
                 for pid in picks:
                     if pid not in st.session_state.ws_ids:
@@ -716,7 +755,8 @@ with tab1:
 
         per_page = 10
         total_pages = max(1, (len(filtered) - 1) // per_page + 1)
-        page = st.number_input("📄 Page", min_value=1, max_value=total_pages, value=1, step=1)
+        page_key = f"pg_{active_mode}_{selected_grade}_{len(filtered)}"
+        page = st.number_input("📄 Page", min_value=1, max_value=total_pages, value=1, step=1, key=page_key)
         start_idx = (page - 1) * per_page
         page_df = filtered.iloc[start_idx:start_idx + per_page]
 
@@ -737,7 +777,7 @@ with tab1:
                     st.markdown(format_math_web(row["solution"]))
             in_ws = row["id"] in st.session_state.ws_ids
             btn_label = "✅ Added to Worksheet" if in_ws else "➕ Add"
-            if st.button(btn_label, key=f"add_{row['id']}", disabled=in_ws):
+            if st.button(btn_label, key=f"add_{active_mode}_{row['id']}", disabled=in_ws):
                 st.session_state.ws_ids.append(row["id"])
                 st.rerun()
             st.divider()
