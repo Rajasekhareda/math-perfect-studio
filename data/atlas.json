@@ -1,0 +1,744 @@
+{
+  "version": "1.0",
+  "tracks": {
+    "textbook": "Textbook & Everyday Math",
+    "olympiad": "Kids Olympiad (Foundation & Competitive)",
+    "numina_special": "Numina-Math Special (Elite Competition)"
+  },
+  "schema_contract": {
+    "mandatory_fields": [
+      "id",
+      "track",
+      "grade",
+      "chapter_id",
+      "chapter",
+      "topic",
+      "q_type",
+      "blooms_level",
+      "difficulty",
+      "marks",
+      "question_text"
+    ],
+    "allowed_q_types": [
+      "MCQ",
+      "FIB",
+      "TF",
+      "Short",
+      "Long",
+      "Match",
+      "Visual_Activity"
+    ],
+    "allowed_blooms": [
+      "Remember",
+      "Understand",
+      "Apply",
+      "Analyze",
+      "Evaluate",
+      "Create"
+    ],
+    "allowed_difficulty": [
+      "Foundation",
+      "Standard",
+      "HOTS",
+      "Olympiad"
+    ],
+    "optional_fields": [
+      "options",
+      "answer",
+      "solution",
+      "source"
+    ]
+  },
+  "grades": {
+    "Class 1": {
+      "grade_num": 1,
+      "stage": "Primary (Grades 1-5)",
+      "textbook_file": "data/textbook/class-01.json",
+      "olympiad_file": "data/olympiad/class-01.json",
+      "chapters": [
+        {
+          "chapter_id": "C01-CH01",
+          "chapter": "Numbers 1 to 100 & Place Value",
+          "topic": "Numbers",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C01-CH02",
+          "chapter": "Addition & Subtraction (Single & Two-Digit)",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C01-CH03",
+          "chapter": "Basic Shapes & Spatial Understanding",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C01-CH04",
+          "chapter": "Patterns, Time & Money",
+          "topic": "Everyday Math",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 2": {
+      "grade_num": 2,
+      "stage": "Primary (Grades 1-5)",
+      "textbook_file": "data/textbook/class-02.json",
+      "olympiad_file": "data/olympiad/class-02.json",
+      "chapters": [
+        {
+          "chapter_id": "C02-CH01",
+          "chapter": "Numbers up to 1000",
+          "topic": "Numbers",
+          "counts": {
+            "textbook": 22,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C02-CH02",
+          "chapter": "Addition & Subtraction with Regrouping",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 1,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C02-CH03",
+          "chapter": "Introduction to Multiplication & Division",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C02-CH04",
+          "chapter": "Measurement, Shapes & Patterns",
+          "topic": "Geometry & Measurement",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 3": {
+      "grade_num": 3,
+      "stage": "Primary (Grades 1-5)",
+      "textbook_file": "data/textbook/class-03.json",
+      "olympiad_file": "data/olympiad/class-03.json",
+      "chapters": [
+        {
+          "chapter_id": "C03-CH01",
+          "chapter": "4-Digit Numbers & Roman Numerals",
+          "topic": "Numbers",
+          "counts": {
+            "textbook": 15,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C03-CH02",
+          "chapter": "Multiplication & Division Facts",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C03-CH03",
+          "chapter": "Basic Fractions",
+          "topic": "Fractions",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C03-CH04",
+          "chapter": "Time, Money, Length, Weight & Capacity",
+          "topic": "Measurement",
+          "counts": {
+            "textbook": 2,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C03-CH05",
+          "chapter": "Shapes, Symmetry & Data Handling",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 4": {
+      "grade_num": 4,
+      "stage": "Primary (Grades 1-5)",
+      "textbook_file": "data/textbook/class-04.json",
+      "olympiad_file": "data/olympiad/class-04.json",
+      "chapters": [
+        {
+          "chapter_id": "C04-CH01",
+          "chapter": "Large Numbers & Place Value",
+          "topic": "Numbers",
+          "counts": {
+            "textbook": 14,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C04-CH02",
+          "chapter": "Four Fundamental Operations",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 3,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C04-CH03",
+          "chapter": "Factors, Multiples & Fractions",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 4,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C04-CH04",
+          "chapter": "Perimeter, Area & Geometry",
+          "topic": "Mensuration",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C04-CH05",
+          "chapter": "Time, Measurement & Pictographs",
+          "topic": "Data Handling",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 5": {
+      "grade_num": 5,
+      "stage": "Primary (Grades 1-5)",
+      "textbook_file": "data/textbook/class-05.json",
+      "olympiad_file": "data/olympiad/class-05.json",
+      "chapters": [
+        {
+          "chapter_id": "C05-CH01",
+          "chapter": "Numbers Beyond 100,000",
+          "topic": "Numbers",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C05-CH02",
+          "chapter": "Factors, Multiples, HCF & LCM",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 16,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C05-CH03",
+          "chapter": "Fractions, Decimals & Percentages",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 2,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C05-CH04",
+          "chapter": "Angles, Triangles, Area & Volume",
+          "topic": "Geometry & Mensuration",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C05-CH05",
+          "chapter": "Patterns, Symmetry & Data Charts",
+          "topic": "Data Handling",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 6": {
+      "grade_num": 6,
+      "stage": "Middle (Grades 6-8)",
+      "textbook_file": "data/textbook/class-06.json",
+      "olympiad_file": "data/olympiad/class-06.json",
+      "chapters": [
+        {
+          "chapter_id": "C06-CH01",
+          "chapter": "Knowing Our Numbers & Whole Numbers",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C06-CH02",
+          "chapter": "Playing with Numbers (Primes, HCF, LCM)",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 28,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C06-CH03",
+          "chapter": "Integers, Fractions & Decimals",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C06-CH04",
+          "chapter": "Basic Geometrical Ideas & Elementary Shapes",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 27,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C06-CH05",
+          "chapter": "Mensuration, Ratio & Proportion",
+          "topic": "Mensuration",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C06-CH06",
+          "chapter": "Introduction to Algebra & Data Handling",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 7": {
+      "grade_num": 7,
+      "stage": "Middle (Grades 6-8)",
+      "textbook_file": "data/textbook/class-07.json",
+      "olympiad_file": "data/olympiad/class-07.json",
+      "chapters": [
+        {
+          "chapter_id": "C07-CH01",
+          "chapter": "Integers, Fractions & Rational Numbers",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 37,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C07-CH02",
+          "chapter": "Simple Linear Equations & Algebraic Expressions",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 27,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C07-CH03",
+          "chapter": "Exponents and Powers",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C07-CH04",
+          "chapter": "Lines, Angles & Properties of Triangles",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C07-CH05",
+          "chapter": "Comparing Quantities (Percentage, Profit & Loss)",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C07-CH06",
+          "chapter": "Perimeter, Area & Data Handling",
+          "topic": "Mensuration",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 8": {
+      "grade_num": 8,
+      "stage": "Middle (Grades 6-8)",
+      "textbook_file": "data/textbook/class-08.json",
+      "olympiad_file": "data/olympiad/class-08.json",
+      "chapters": [
+        {
+          "chapter_id": "C08-CH01",
+          "chapter": "Rational Numbers, Squares & Cubes",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 47,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C08-CH02",
+          "chapter": "Linear Equations in One Variable",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 25
+          }
+        },
+        {
+          "chapter_id": "C08-CH03",
+          "chapter": "Algebraic Identities & Factorization",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C08-CH04",
+          "chapter": "Understanding Quadrilaterals & Practical Geometry",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C08-CH05",
+          "chapter": "Mensuration (2D & 3D Surface Area/Volume)",
+          "topic": "Mensuration",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C08-CH06",
+          "chapter": "Exponents, Direct/Inverse Proportion & Data",
+          "topic": "Arithmetic",
+          "counts": {
+            "textbook": 11,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 9": {
+      "grade_num": 9,
+      "stage": "Secondary & Senior (Grades 9-12)",
+      "textbook_file": "data/textbook/class-09.json",
+      "olympiad_file": "data/olympiad/class-09.json",
+      "chapters": [
+        {
+          "chapter_id": "C09-CH01",
+          "chapter": "Number Systems (Real & Irrational Numbers)",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C09-CH02",
+          "chapter": "Polynomials & Linear Equations in Two Variables",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C09-CH03",
+          "chapter": "Coordinate Geometry & Euclid's Geometry",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 11,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C09-CH04",
+          "chapter": "Lines, Angles, Triangles & Quadrilaterals",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C09-CH05",
+          "chapter": "Circles & Heron's Formula",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C09-CH06",
+          "chapter": "Surface Areas, Volumes, Statistics & Probability",
+          "topic": "Mensuration & Stats",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 10": {
+      "grade_num": 10,
+      "stage": "Secondary & Senior (Grades 9-12)",
+      "textbook_file": "data/textbook/class-10.json",
+      "olympiad_file": "data/olympiad/class-10.json",
+      "chapters": [
+        {
+          "chapter_id": "C10-CH01",
+          "chapter": "Real Numbers & Euclid's Division",
+          "topic": "Number Theory",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C10-CH02",
+          "chapter": "Polynomials, Pair of Linear & Quadratic Equations",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C10-CH03",
+          "chapter": "Arithmetic Progressions (AP)",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C10-CH04",
+          "chapter": "Similar Triangles, Circles & Coordinate Geometry",
+          "topic": "Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C10-CH05",
+          "chapter": "Introduction to Trigonometry & Applications",
+          "topic": "Trigonometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C10-CH06",
+          "chapter": "Areas Related to Circles, Surface Areas & Volumes",
+          "topic": "Mensuration",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C10-CH07",
+          "chapter": "Statistics & Probability",
+          "topic": "Statistics",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 11": {
+      "grade_num": 11,
+      "stage": "Secondary & Senior (Grades 9-12)",
+      "textbook_file": "data/textbook/class-11.json",
+      "olympiad_file": "data/olympiad/class-11.json",
+      "chapters": [
+        {
+          "chapter_id": "C11-CH01",
+          "chapter": "Sets, Relations & Functions",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C11-CH02",
+          "chapter": "Trigonometric Functions",
+          "topic": "Trigonometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C11-CH03",
+          "chapter": "Complex Numbers & Quadratic Equations",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C11-CH04",
+          "chapter": "Permutations, Combinations & Binomial Theorem",
+          "topic": "Combinatorics",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C11-CH05",
+          "chapter": "Sequences, Series & Conic Sections",
+          "topic": "Coordinate Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C11-CH06",
+          "chapter": "Limits, Derivatives, Statistics & Probability",
+          "topic": "Calculus",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    },
+    "Class 12": {
+      "grade_num": 12,
+      "stage": "Secondary & Senior (Grades 9-12)",
+      "textbook_file": "data/textbook/class-12.json",
+      "olympiad_file": "data/olympiad/class-12.json",
+      "chapters": [
+        {
+          "chapter_id": "C12-CH01",
+          "chapter": "Relations, Functions & Inverse Trigonometry",
+          "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C12-CH02",
+          "chapter": "Matrices & Determinants",
+          "topic": "Linear Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C12-CH03",
+          "chapter": "Continuity, Differentiability & Applications",
+          "topic": "Calculus",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C12-CH04",
+          "chapter": "Integrals & Differential Equations",
+          "topic": "Calculus",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C12-CH05",
+          "chapter": "Vectors & Three-Dimensional Geometry",
+          "topic": "3D Geometry",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "chapter_id": "C12-CH06",
+          "chapter": "Linear Programming & Conditional Probability",
+          "topic": "Probability",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        }
+      ]
+    }
+  }
+}
