@@ -1,0 +1,5 @@
+﻿.streamlit/secrets.toml
+analytics_data/
+worksheets/
+*.xlsx
+app_backup_*.py
