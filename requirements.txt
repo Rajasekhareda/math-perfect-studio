@@ -5,3 +5,5 @@ playwright
 openpyxl
 gspread
 google-auth
+
+python-docx

@@ -403,6 +403,91 @@ def render_mathjax_pdf(html_content: str, footer_text: str) -> bytes:
         browser.close()
         return pdf_bytes
 
+
+def build_worksheet_docx(ws_df, brand_title, sub_title, space_label, include_solutions=True):
+    from io import BytesIO
+    from docx import Document
+    from docx.shared import Pt, Inches, RGBColor
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+
+    doc = Document()
+    for section in doc.sections:
+        section.top_margin = Inches(0.7)
+        section.bottom_margin = Inches(0.7)
+        section.left_margin = Inches(0.75)
+        section.right_margin = Inches(0.75)
+        footer = section.footer
+        fp = footer.paragraphs[0]
+        fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        fr = fp.add_run(f"{brand_title}  |  www.mathperfect.in")
+        fr.font.size = Pt(9)
+        fr.font.color.rgb = RGBColor(100, 116, 139)
+
+    h1 = doc.add_paragraph()
+    h1.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    r1 = h1.add_run(brand_title)
+    r1.bold = True
+    r1.font.size = Pt(16)
+    r1.font.color.rgb = RGBColor(30, 58, 138)
+
+    h2 = doc.add_paragraph()
+    h2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    r2 = h2.add_run(sub_title)
+    r2.bold = True
+    r2.font.size = Pt(12)
+
+    meta_p = doc.add_paragraph("Name: _____________________________     Class / Sec: __________     Date: ______________")
+    meta_p.paragraph_format.space_after = Pt(12)
+
+    blank_lines = 1
+    if "1.5" in space_label:
+        blank_lines = 4
+    elif "2.5" in space_label:
+        blank_lines = 7
+    elif "3.5" in space_label:
+        blank_lines = 10
+    elif "4.5" in space_label:
+        blank_lines = 13
+
+    for idx, (_, row) in enumerate(ws_df.iterrows(), 1):
+        qp = doc.add_paragraph()
+        qp.paragraph_format.keep_with_next = True
+        qr_num = qp.add_run(f"Q{idx}. ")
+        qr_num.bold = True
+        qr_num.font.size = Pt(11)
+        clean_q = re.sub(r"\$+", "", str(row["problem"])).strip()
+        qr_txt = qp.add_run(clean_q)
+        qr_txt.font.size = Pt(11)
+        for _ in range(blank_lines):
+            doc.add_paragraph("")
+
+    if include_solutions:
+        doc.add_page_break()
+        sh = doc.add_paragraph()
+        sh.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        sr = sh.add_run("ANSWER KEY & STEP-BY-STEP SOLUTIONS")
+        sr.bold = True
+        sr.font.size = Pt(14)
+        sr.font.color.rgb = RGBColor(30, 58, 138)
+
+        for idx, (_, row) in enumerate(ws_df.iterrows(), 1):
+            sol_raw = str(row.get("solution", "")).strip()
+            if not sol_raw:
+                continue
+            sp = doc.add_paragraph()
+            sp.alignment = WD_ALIGN_PARAGRAPH.LEFT
+            sr_num = sp.add_run(f"Q{idx} Solution: ")
+            sr_num.bold = True
+            sr_num.font.size = Pt(10.5)
+            clean_s = re.sub(r"\$+", "", sol_raw).strip()
+            sr_txt = sp.add_run(clean_s)
+            sr_txt.font.size = Pt(10.5)
+
+    buf = BytesIO()
+    doc.save(buf)
+    buf.seek(0)
+    return buf.getvalue()
+
 @st.cache_data
 def load_data():
     import glob, json
@@ -446,6 +531,8 @@ def load_data():
                 continue
             q_list = payload if isinstance(payload, list) else payload.get("questions", []) if isinstance(payload, dict) else []
             rel_folder = os.path.basename(os.path.dirname(fp)).lower()
+            file_cls_m = re.search(r"class[-_ ]?0?(\d+)", bn, re.IGNORECASE)
+            file_cls_num = int(file_cls_m.group(1)) if file_cls_m else None
             for q in q_list:
                 if not isinstance(q, dict):
                     continue
@@ -454,7 +541,12 @@ def load_data():
                     continue
                 cid = str(q.get("chapter_id") or q.get("code") or "").strip()
                 meta = chapter_meta.get(cid, {})
-                grade_lbl = str(q.get("grade") or meta.get("grade") or "").strip()
+                raw_grade = str(q.get("grade") or meta.get("grade") or "").strip()
+                g_m = re.search(r"(?:grade|class)\s*0?(\d+)", raw_grade, re.IGNORECASE)
+                if not g_m and cid:
+                    g_m = re.search(r"^C0?(\d+)-", cid, re.IGNORECASE)
+                cls_num = int(g_m.group(1)) if g_m else file_cls_num
+                grade_lbl = f"Class {cls_num:02d}" if cls_num else raw_grade
                 ch_lbl = str(q.get("chapter_name") or meta.get("chapter_name") or cid).strip()
                 sol_text = str(q.get("solution") or q.get("answer") or "").strip()
                 src_tag = f"mathperfect_{rel_folder}"
@@ -478,23 +570,28 @@ def load_data():
     df["id"] = df.index + 1
     def classify_bank(row):
         s = str(row.get("source", "")).lower()
-        if "textbook" in s:
+        if "mathperfect_textbook" in s:
             return "Textbook"
-        if "olympiad" in s:
+        if "mathperfect_olympiad" in s:
             return "Olympiad"
-        return "General"
+        return "NuminaMath"
 
     def extract_class_label(row):
         s = str(row.get("source", ""))
-        m = re.search(r"Grade\s*0?(\d+)", s, re.IGNORECASE)
+        m = re.search(r"(?:Class|Grade)\s*0?(\d+)", s, re.IGNORECASE)
         if m:
             return f"Class {int(m.group(1)):02d}"
         return str(row.get("Grade", "General"))
+
+    def extract_chapter_label(row):
+        parts = [p.strip() for p in str(row.get("source", "")).split("|") if p.strip()]
+        return parts[2] if len(parts) >= 3 else "All Chapters"
 
     df["Grade"] = df.apply(classify_grade, axis=1)
     df["Topic"] = df["problem"].apply(classify_topic)
     df["Bank_Type"] = df.apply(classify_bank, axis=1)
     df["Class_Label"] = df.apply(extract_class_label, axis=1)
+    df["Chapter_Label"] = df.apply(extract_chapter_label, axis=1)
     return df
 
 df = load_data()
@@ -508,124 +605,146 @@ st.markdown(f"""
 </div>
 """, unsafe_allow_html=True)
 
-# Top Filter Controls & Live Metrics (Includes Passive Visit Counter)
-col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([2, 2, 2, 1.1, 1.1, 1.1])
-with col_f1:
-    selected_grade = st.selectbox("🎯 Grade Level", ["All Grades"] + sorted(df["Grade"].unique()))
-with col_f2:
-    selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(df["Topic"].unique()))
-with col_f3:
-    search = st.text_input("🔎 Search Concept", placeholder="e.g., triangle, prime, quadratic...")
+# Top Bank Switcher & Dynamic Filters
+if "active_bank_view" not in st.session_state:
+    st.session_state.active_bank_view = "📚 NuminaMath Bank"
 
-filtered = df.copy()
-if selected_grade != "All Grades":
-    filtered = filtered[filtered["Grade"] == selected_grade]
-if selected_topic != "All Topics":
-    filtered = filtered[filtered["Topic"] == selected_topic]
-if search:
-    # regex=False prevents ReDoS (Regular Expression Denial of Service) attacks
-    filtered = filtered[filtered["problem"].str.contains(search, case=False, na=False, regex=False)]
+numina_all = df[df["Bank_Type"] == "NuminaMath"]
+tb_all = df[df["Bank_Type"] == "Textbook"]
+oly_all = df[df["Bank_Type"] == "Olympiad"]
+
+bank_choice = st.radio(
+    "🗂️ Select Question Bank",
+    [
+        f"📚 NuminaMath Bank ({len(numina_all)})",
+        f"📖 Textbook Bank ({len(tb_all)})",
+        f"🏆 Olympiad Bank ({len(oly_all)})"
+    ],
+    horizontal=True,
+    label_visibility="collapsed"
+)
+
+if bank_choice.startswith("📖"):
+    base_bank = tb_all.copy()
+    col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([1.8, 2.2, 2, 1.1, 1.1, 1.1])
+    with col_f1:
+        cls_opts = ["All Classes"] + sorted(base_bank["Class_Label"].unique().tolist())
+        sel_cls = st.selectbox("🏫 Class (1–12)", cls_opts)
+    if sel_cls != "All Classes":
+        base_bank = base_bank[base_bank["Class_Label"] == sel_cls]
+    with col_f2:
+        ch_opts = ["All Chapters"] + sorted(base_bank["Chapter_Label"].unique().tolist())
+        sel_ch = st.selectbox("📑 Chapter / Topic", ch_opts)
+    if sel_ch != "All Chapters":
+        base_bank = base_bank[base_bank["Chapter_Label"] == sel_ch]
+    with col_f3:
+        search = st.text_input("🔎 Search Concept", placeholder="e.g., fraction, perimeter, triangle...")
+    if search:
+        base_bank = base_bank[base_bank["problem"].str.contains(search, case=False, na=False, regex=False)]
+    filtered = base_bank
+    selected_grade = sel_cls if sel_cls != "All Classes" else "All Grades"
+
+elif bank_choice.startswith("🏆"):
+    base_bank = oly_all.copy()
+    col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([1.8, 2.2, 2, 1.1, 1.1, 1.1])
+    with col_f1:
+        cls_opts = ["All Classes"] + sorted(base_bank["Class_Label"].unique().tolist())
+        sel_cls = st.selectbox("🏫 Class (1–12)", cls_opts)
+    if sel_cls != "All Classes":
+        base_bank = base_bank[base_bank["Class_Label"] == sel_cls]
+    with col_f2:
+        selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(base_bank["Topic"].unique().tolist()))
+    if selected_topic != "All Topics":
+        base_bank = base_bank[base_bank["Topic"] == selected_topic]
+    with col_f3:
+        search = st.text_input("🔎 Search Concept", placeholder="e.g., prime, sequence, geometry...")
+    if search:
+        base_bank = base_bank[base_bank["problem"].str.contains(search, case=False, na=False, regex=False)]
+    filtered = base_bank
+    selected_grade = sel_cls if sel_cls != "All Classes" else "All Grades"
+
+else:
+    # Exact original NuminaMath layout & Grade/Domain filters
+    base_bank = numina_all.copy()
+    col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([2, 2, 2, 1.1, 1.1, 1.1])
+    with col_f1:
+        selected_grade = st.selectbox("🎯 Grade Level", ["All Grades"] + sorted(base_bank["Grade"].unique().tolist()))
+    with col_f2:
+        selected_topic = st.selectbox("🧭 Math Domain", ["All Topics"] + sorted(base_bank["Topic"].unique().tolist()))
+    with col_f3:
+        search = st.text_input("🔎 Search Concept", placeholder="e.g., triangle, prime, quadratic...")
+    filtered = base_bank
+    if selected_grade != "All Grades":
+        filtered = filtered[filtered["Grade"] == selected_grade]
+    if selected_topic != "All Topics":
+        filtered = filtered[filtered["Topic"] == selected_topic]
+    if search:
+        filtered = filtered[filtered["problem"].str.contains(search, case=False, na=False, regex=False)]
 
 with col_m1:
-    st.markdown(f"<div class='stat-card'><div class='stat-num'>{len(filtered)}</div><div class='stat-lbl'>Matching</div></div>", unsafe_allow_html=True)
+    st.metric("MATCHING", len(filtered))
 with col_m2:
-    st.markdown(f"<div class='stat-card'><div class='stat-num' style='color:#fbbf24;'>{len(st.session_state.ws_ids)}</div><div class='stat-lbl'>Worksheet</div></div>", unsafe_allow_html=True)
+    st.metric("WORKSHEET", len(st.session_state.ws_ids))
 with col_m3:
-    st.markdown(f"<div class='stat-card'><div class='stat-num' style='color:#34d399;'>{total_visits}</div><div class='stat-lbl'>Site Visits</div></div>", unsafe_allow_html=True)
+    st.metric("SITE VISITS", total_visits)
 
 st.write("")
 
-textbook_df = filtered[filtered["Bank_Type"] == "Textbook"]
-olympiad_df = filtered[filtered["Bank_Type"] == "Olympiad"]
-
-tab_tb, tab_oly, tab_all, tab2, tab3 = st.tabs([
-    f"📖 Textbook Bank ({len(textbook_df)})",
-    f"🏆 Olympiad Bank ({len(olympiad_df)})",
-    f"📚 All Problems ({len(filtered)})",
+tab1, tab2, tab3 = st.tabs([
+    f"📚 Browse Bank ({len(filtered)})",
     f"📝 Active Worksheet ({len(st.session_state.ws_ids)})",
-    "🖨️ Branded PDF Studio & Auto-Save"
+    "🖨️ Branded PDF & DOCX Studio"
 ])
 
-def render_bank_tab(sub_df, tab_key, empty_msg, show_class_filter=False):
-    if show_class_filter and not sub_df.empty:
-        classes = ["All Classes"] + sorted(sub_df["Class_Label"].unique().tolist())
-        sel_cls = st.selectbox("🏫 Filter by Class", classes, key=f"cls_{tab_key}")
-        if sel_cls != "All Classes":
-            sub_df = sub_df[sub_df["Class_Label"] == sel_cls]
+with tab1:
+    if filtered.empty:
+        st.info("No problems match your current filter selection. Try choosing 'All Classes' or clearing the search box.")
+    else:
+        c1, c2, c3 = st.columns([3, 1.3, 1.3])
+        with c1:
+            st.caption("Browse freely and select problems across any bank to build a custom Math Perfect Education worksheet.")
+        with c2:
+            if st.button("⚡ Quick-Pick 5 Problems", type="primary", use_container_width=True):
+                picks = filtered["id"].sample(min(5, len(filtered))).tolist()
+                for pid in picks:
+                    if pid not in st.session_state.ws_ids:
+                        st.session_state.ws_ids.append(pid)
+                st.rerun()
+        with c3:
+            if st.button("🎯 Quick-Pick 10 Problems", use_container_width=True):
+                picks = filtered["id"].sample(min(10, len(filtered))).tolist()
+                for pid in picks:
+                    if pid not in st.session_state.ws_ids:
+                        st.session_state.ws_ids.append(pid)
+                st.rerun()
 
-    if sub_df.empty:
-        st.info(empty_msg)
-        return
+        per_page = 10
+        total_pages = max(1, (len(filtered) - 1) // per_page + 1)
+        page = st.number_input("📄 Page", min_value=1, max_value=total_pages, value=1, step=1)
+        start_idx = (page - 1) * per_page
+        page_df = filtered.iloc[start_idx:start_idx + per_page]
 
-    c1, c2, c3 = st.columns([3, 1.3, 1.3])
-    with c1:
-        st.caption(f"Showing {len(sub_df)} problems. Click **+ Add** to include in your Math Perfect worksheet.")
-    with c2:
-        if st.button("⚡ Quick-Pick 5 Problems", key=f"qp5_{tab_key}", type="primary", use_container_width=True):
-            picks = sub_df["id"].sample(min(5, len(sub_df))).tolist()
-            for pid in picks:
-                if pid not in st.session_state.ws_ids:
-                    st.session_state.ws_ids.append(pid)
-            st.rerun()
-    with c3:
-        if st.button("🎯 Quick-Pick 10 Problems", key=f"qp10_{tab_key}", use_container_width=True):
-            picks = sub_df["id"].sample(min(10, len(sub_df))).tolist()
-            for pid in picks:
-                if pid not in st.session_state.ws_ids:
-                    st.session_state.ws_ids.append(pid)
-            st.rerun()
-
-    per_page = 10
-    total_pages = max(1, (len(sub_df) - 1) // per_page + 1)
-    page = st.number_input("📄 Page", min_value=1, max_value=total_pages, value=1, step=1, key=f"pg_{tab_key}")
-    start_idx = (page - 1) * per_page
-    page_df = sub_df.iloc[start_idx:start_idx + per_page]
-
-    for _, row in page_df.iterrows():
-        src_parts = [p.strip() for p in str(row.get("source", "")).split("|") if p.strip()]
-        chapter_badge = f"<span class='badge-topic'>{src_parts[-1]}</span>" if len(src_parts) >= 3 else ""
-        st.markdown(f"""
-        <div class="problem-box">
-            <span class="badge-id">#{row['id']}</span>
-            <span class="badge-grade">{row['Class_Label']}</span>
-            <span class="badge-topic">{row['Topic']}</span>
-            {chapter_badge}
-        </div>
-        """, unsafe_allow_html=True)
-        st.markdown(format_math_web(row["problem"]))
-        if str(row.get("solution", "")).strip():
-            with st.expander("💡 Reveal Step-by-Step Solution"):
-                st.markdown(format_math_web(row["solution"]))
-        in_ws = row["id"] in st.session_state.ws_ids
-        btn_label = "✅ Added to Worksheet" if in_ws else "➕ Add"
-        if st.button(btn_label, key=f"add_{tab_key}_{row['id']}", disabled=in_ws):
-            st.session_state.ws_ids.append(row["id"])
-            st.rerun()
-        st.divider()
-
-with tab_tb:
-    render_bank_tab(
-        textbook_df,
-        "tb",
-        "No Textbook problems match your current filters. Reset Grade Level or Math Domain above.",
-        show_class_filter=True
-    )
-
-with tab_oly:
-    render_bank_tab(
-        olympiad_df,
-        "oly",
-        "No Olympiad problems match your current filters. Reset Grade Level or Math Domain above.",
-        show_class_filter=True
-    )
-
-with tab_all:
-    render_bank_tab(
-        filtered,
-        "all",
-        "No problems match your current filters.",
-        show_class_filter=False
-    )
+        for _, row in page_df.iterrows():
+            is_numina = (row["Bank_Type"] == "NuminaMath")
+            badge_1 = row["Grade"] if is_numina else row["Class_Label"]
+            badge_2 = row["Topic"] if is_numina else row["Chapter_Label"]
+            st.markdown(f"""
+            <div class="problem-box">
+                <span class="badge-id">#{row['id']}</span>
+                <span class="badge-grade">{badge_1}</span>
+                <span class="badge-topic">{badge_2}</span>
+            </div>
+            """, unsafe_allow_html=True)
+            st.markdown(format_math_web(row["problem"]))
+            if str(row.get("solution", "")).strip():
+                with st.expander("💡 Reveal Step-by-Step Solution"):
+                    st.markdown(format_math_web(row["solution"]))
+            in_ws = row["id"] in st.session_state.ws_ids
+            btn_label = "✅ Added to Worksheet" if in_ws else "➕ Add"
+            if st.button(btn_label, key=f"add_{row['id']}", disabled=in_ws):
+                st.session_state.ws_ids.append(row["id"])
+                st.rerun()
+            st.divider()
 
 # --- TAB 2: ACTIVE WORKSHEET ---
 with tab2:
@@ -938,7 +1057,21 @@ with tab3:
             with col_act2:
                 if "last_pdf_bytes" in st.session_state:
                     st.download_button(
-                        label=f"📥 Download Branded PDF ({st.session_state['last_pdf_name']})",
+                        label=f"📥 Download Branded PDF ({st.session_state['last_pdf_name']})
+                docx_bytes = build_worksheet_docx(
+                    ws_df,
+                    brand_name,
+                    worksheet_sub,
+                    work_space,
+                    include_solutions=True
+                )
+                st.download_button(
+                    label="📝 Download Editable Word (.docx)",
+                    data=docx_bytes,
+                    file_name=st.session_state["last_pdf_name"].replace(".pdf", ".docx"),
+                    mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                    use_container_width=True
+                )",
                         data=st.session_state["last_pdf_bytes"],
                         file_name=st.session_state["last_pdf_name"],
                         mime="application/pdf",
