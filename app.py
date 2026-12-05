@@ -606,9 +606,6 @@ st.markdown(f"""
 """, unsafe_allow_html=True)
 
 # Top Bank Switcher & Dynamic Filters
-if "active_bank_view" not in st.session_state:
-    st.session_state.active_bank_view = "📚 NuminaMath Bank"
-
 numina_all = df[df["Bank_Type"] == "NuminaMath"]
 tb_all = df[df["Bank_Type"] == "Textbook"]
 oly_all = df[df["Bank_Type"] == "Olympiad"]
@@ -664,7 +661,6 @@ elif bank_choice.startswith("🏆"):
     selected_grade = sel_cls if sel_cls != "All Classes" else "All Grades"
 
 else:
-    # Exact original NuminaMath layout & Grade/Domain filters
     base_bank = numina_all.copy()
     col_f1, col_f2, col_f3, col_m1, col_m2, col_m3 = st.columns([2, 2, 2, 1.1, 1.1, 1.1])
     with col_f1:
@@ -1057,24 +1053,24 @@ with tab3:
             with col_act2:
                 if "last_pdf_bytes" in st.session_state:
                     st.download_button(
-                        label=f"📥 Download Branded PDF ({st.session_state['last_pdf_name']})
-                docx_bytes = build_worksheet_docx(
-                    ws_df,
-                    brand_name,
-                    worksheet_sub,
-                    work_space,
-                    include_solutions=True
-                )
-                st.download_button(
-                    label="📝 Download Editable Word (.docx)",
-                    data=docx_bytes,
-                    file_name=st.session_state["last_pdf_name"].replace(".pdf", ".docx"),
-                    mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    use_container_width=True
-                )",
+                        label=f"📥 Download Branded PDF ({st.session_state['last_pdf_name']})",
                         data=st.session_state["last_pdf_bytes"],
                         file_name=st.session_state["last_pdf_name"],
                         mime="application/pdf",
+                        use_container_width=True
+                    )
+                    docx_bytes = build_worksheet_docx(
+                        ws_df,
+                        brand_name,
+                        worksheet_sub,
+                        work_space,
+                        include_solutions=True
+                    )
+                    st.download_button(
+                        label="📝 Download Editable Word (.docx)",
+                        data=docx_bytes,
+                        file_name=st.session_state["last_pdf_name"].replace(".pdf", ".docx"),
+                        mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
                         use_container_width=True
                     )
                 else:
