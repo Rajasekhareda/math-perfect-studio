@@ -44,7 +44,23 @@ SUPPORT_EMAIL = "info@mathperfect.in"
 def is_english_ascii(text: str) -> bool:
     if not isinstance(text, str):
         return False
-    return all(ord(ch) < 128 for ch in text)
+    # Allow ASCII + standard math operators, superscripts/subscripts, Greek math symbols, currency, punctuation
+    for ch in text:
+        code = ord(ch)
+        if code < 128:
+            continue
+        if (
+            0x00A0 <= code <= 0x024F    # Latin-1 Supplement & Extended (×, ÷, ±, °, ², ³, ½, ¼)
+            or 0x0370 <= code <= 0x03FF # Greek symbols (π, θ, α, β, Δ, λ, Σ)
+            or 0x2000 <= code <= 0x206F # General punctuation (–, —, ‘, ’, “, ”, …)
+            or 0x2070 <= code <= 0x209F # Superscripts & Subscripts
+            or 0x20A0 <= code <= 0x20CF # Currency symbols (, €, £)
+            or 0x2150 <= code <= 0x218F # Number forms & fractions
+            or 0x2190 <= code <= 0x2BFF # Arrows, Mathematical Operators (≤, ≥, ≠, √, ∞, ∠, △, ⊥, ∥) & Geometric Shapes
+        ):
+            continue
+        return False
+    return True
 
 def sanitize_html_input(text: str, max_len: int = 200) -> str:
     """Prevents HTML/Script injection in Playwright PDF generation."""
@@ -319,8 +335,20 @@ with st.sidebar:
         st.error("Invalid Webmaster Password")
 
 def classify_grade(row):
-    text = row["problem"].lower()
-    length = len(row["problem"])
+    src_tag = str(row.get("source", "")).lower()
+    m = re.search(r"grade\s*0?(\d+)", src_tag)
+    if m:
+        g = int(m.group(1))
+        if 1 <= g <= 5:
+            return "🧸 Grade 1–5 (Primary)"
+        elif 6 <= g <= 8:
+            return "🌱 Grade 6–8 (Foundation)"
+        elif 9 <= g <= 10:
+            return "📘 Grade 9–10 (High School)"
+        elif 11 <= g <= 12:
+            return "🎓 Grade 11–12 (Senior)"
+    text = str(row["problem"]).lower()
+    length = len(str(row["problem"]))
     if any(w in text for w in ["derivative", "integral", "limit", "logarithm", "complex", "matrix", "induction"]):
         return "🎓 Grade 11–12 (Senior)"
     elif any(w in text for w in ["polynomial", "quadratic", "trigonometry", "sin", "cos", "circle", "probability"]) or length > 220:
@@ -378,6 +406,7 @@ def render_mathjax_pdf(html_content: str, footer_text: str) -> bytes:
 @st.cache_data
 def load_data():
     df = pd.read_parquet(os.path.join(BASE_DIR, "numina_filtered.parquet")).copy()
+    df['solution'] = df['solution'].fillna('')
     df = df[df['problem'].apply(is_english_ascii) & df['solution'].apply(is_english_ascii)].reset_index(drop=True)
     df["id"] = df.index + 1
     df["Grade"] = df.apply(classify_grade, axis=1)
