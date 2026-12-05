@@ -476,8 +476,25 @@ def load_data():
     df = df[df["_norm_q"] != ""].drop_duplicates(subset=["_norm_q"], keep="last").drop(columns=["_norm_q"])
     df = df[df["problem"].apply(is_english_ascii) & df["solution"].apply(is_english_ascii)].reset_index(drop=True)
     df["id"] = df.index + 1
+    def classify_bank(row):
+        s = str(row.get("source", "")).lower()
+        if "textbook" in s:
+            return "Textbook"
+        if "olympiad" in s:
+            return "Olympiad"
+        return "General"
+
+    def extract_class_label(row):
+        s = str(row.get("source", ""))
+        m = re.search(r"Grade\s*0?(\d+)", s, re.IGNORECASE)
+        if m:
+            return f"Class {int(m.group(1)):02d}"
+        return str(row.get("Grade", "General"))
+
     df["Grade"] = df.apply(classify_grade, axis=1)
     df["Topic"] = df["problem"].apply(classify_topic)
+    df["Bank_Type"] = df.apply(classify_bank, axis=1)
+    df["Class_Label"] = df.apply(extract_class_label, axis=1)
     return df
 
 df = load_data()
@@ -518,62 +535,97 @@ with col_m3:
 
 st.write("")
 
-tab1, tab2, tab3 = st.tabs([
-    f"📚 Grade-Wise Bank ({len(filtered)})",
+textbook_df = filtered[filtered["Bank_Type"] == "Textbook"]
+olympiad_df = filtered[filtered["Bank_Type"] == "Olympiad"]
+
+tab_tb, tab_oly, tab_all, tab2, tab3 = st.tabs([
+    f"📖 Textbook Bank ({len(textbook_df)})",
+    f"🏆 Olympiad Bank ({len(olympiad_df)})",
+    f"📚 All Problems ({len(filtered)})",
     f"📝 Active Worksheet ({len(st.session_state.ws_ids)})",
     "🖨️ Branded PDF Studio & Auto-Save"
 ])
 
-# --- TAB 1: GRADE-WISE BANK (FREE TO BROWSE) ---
-with tab1:
+def render_bank_tab(sub_df, tab_key, empty_msg, show_class_filter=False):
+    if show_class_filter and not sub_df.empty:
+        classes = ["All Classes"] + sorted(sub_df["Class_Label"].unique().tolist())
+        sel_cls = st.selectbox("🏫 Filter by Class", classes, key=f"cls_{tab_key}")
+        if sel_cls != "All Classes":
+            sub_df = sub_df[sub_df["Class_Label"] == sel_cls]
+
+    if sub_df.empty:
+        st.info(empty_msg)
+        return
+
     c1, c2, c3 = st.columns([3, 1.3, 1.3])
     with c1:
-        st.caption("Browse freely and select problems to build a custom Math Perfect Education practice sheet.")
+        st.caption(f"Showing {len(sub_df)} problems. Click **+ Add** to include in your Math Perfect worksheet.")
     with c2:
-        if st.button("⚡ Quick-Pick 5 Problems", type="primary", use_container_width=True):
-            picks = filtered["id"].sample(min(5, len(filtered))).tolist()
+        if st.button("⚡ Quick-Pick 5 Problems", key=f"qp5_{tab_key}", type="primary", use_container_width=True):
+            picks = sub_df["id"].sample(min(5, len(sub_df))).tolist()
             for pid in picks:
                 if pid not in st.session_state.ws_ids:
                     st.session_state.ws_ids.append(pid)
             st.rerun()
     with c3:
-        if st.button("🎯 Quick-Pick 10 Problems", use_container_width=True):
-            picks = filtered["id"].sample(min(10, len(filtered))).tolist()
+        if st.button("🎯 Quick-Pick 10 Problems", key=f"qp10_{tab_key}", use_container_width=True):
+            picks = sub_df["id"].sample(min(10, len(sub_df))).tolist()
             for pid in picks:
                 if pid not in st.session_state.ws_ids:
                     st.session_state.ws_ids.append(pid)
             st.rerun()
 
-    page_size = 8
-    total_pages = max(1, (len(filtered) - 1) // page_size + 1)
-    page = st.number_input("📄 Page", min_value=1, max_value=total_pages, value=1)
-    subset = filtered.iloc[(page - 1) * page_size : page * page_size]
+    per_page = 10
+    total_pages = max(1, (len(sub_df) - 1) // per_page + 1)
+    page = st.number_input("📄 Page", min_value=1, max_value=total_pages, value=1, step=1, key=f"pg_{tab_key}")
+    start_idx = (page - 1) * per_page
+    page_df = sub_df.iloc[start_idx:start_idx + per_page]
 
-    for _, row in subset.iterrows():
-        col_left, col_right = st.columns([5.2, 1])
-        with col_left:
-            st.markdown(f"""
-            <div class="problem-box">
-                <span class="badge-id">#{row['id']}</span>
-                <span class="badge-grade">{row['Grade']}</span>
-                <span class="badge-topic">{row['Topic']}</span>
-            </div>
-            """, unsafe_allow_html=True)
-            st.markdown(format_math_web(row["problem"]))
+    for _, row in page_df.iterrows():
+        src_parts = [p.strip() for p in str(row.get("source", "")).split("|") if p.strip()]
+        chapter_badge = f"<span class='badge-topic'>{src_parts[-1]}</span>" if len(src_parts) >= 3 else ""
+        st.markdown(f"""
+        <div class="problem-box">
+            <span class="badge-id">#{row['id']}</span>
+            <span class="badge-grade">{row['Class_Label']}</span>
+            <span class="badge-topic">{row['Topic']}</span>
+            {chapter_badge}
+        </div>
+        """, unsafe_allow_html=True)
+        st.markdown(format_math_web(row["problem"]))
+        if str(row.get("solution", "")).strip():
             with st.expander("💡 Reveal Step-by-Step Solution"):
                 st.markdown(format_math_web(row["solution"]))
-        with col_right:
-            st.write("")
-            st.write("")
-            if row["id"] in st.session_state.ws_ids:
-                if st.button("✅ Selected", key=f"rm_{row['id']}", use_container_width=True):
-                    st.session_state.ws_ids.remove(row["id"])
-                    st.rerun()
-            else:
-                if st.button("➕ Add", key=f"ad_{row['id']}", use_container_width=True):
-                    st.session_state.ws_ids.append(row["id"])
-                    st.rerun()
+        in_ws = row["id"] in st.session_state.ws_ids
+        btn_label = "✅ Added to Worksheet" if in_ws else "➕ Add"
+        if st.button(btn_label, key=f"add_{tab_key}_{row['id']}", disabled=in_ws):
+            st.session_state.ws_ids.append(row["id"])
+            st.rerun()
         st.divider()
+
+with tab_tb:
+    render_bank_tab(
+        textbook_df,
+        "tb",
+        "No Textbook problems match your current filters. Reset Grade Level or Math Domain above.",
+        show_class_filter=True
+    )
+
+with tab_oly:
+    render_bank_tab(
+        olympiad_df,
+        "oly",
+        "No Olympiad problems match your current filters. Reset Grade Level or Math Domain above.",
+        show_class_filter=True
+    )
+
+with tab_all:
+    render_bank_tab(
+        filtered,
+        "all",
+        "No problems match your current filters.",
+        show_class_filter=False
+    )
 
 # --- TAB 2: ACTIVE WORKSHEET ---
 with tab2:
