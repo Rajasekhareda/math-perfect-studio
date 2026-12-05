@@ -621,7 +621,7 @@ oly_all = df[df["Bank_Type"] == "Olympiad"]
 bank_choice = st.radio(
     "🗂️ Select Question Bank",
     [
-        f"📚 NuminaMath Bank ({len(numina_all)})",
+        f"🚀 High Level Olympiad ({len(numina_all)})",
         f"📖 Textbook Bank ({len(tb_all)})",
         f"🏆 Olympiad Bank ({len(oly_all)})"
     ],
@@ -731,7 +731,7 @@ tab1, tab2, tab3 = st.tabs([
 with tab1:
     if filtered.empty:
         if active_mode == "numina" and numina_all.empty:
-            st.warning("NuminaMath Parquet has 0 rows on the cloud container right now. Switch to **📖 Textbook Bank** or **🏆 Olympiad Bank**, or re-sync `numina_filtered.parquet` into Git without LFS.")
+            st.warning("High Level Olympiad bank has 0 rows on the cloud container right now. Switch to **📖 Textbook Bank** or **🏆 Olympiad Bank**, or re-sync `numina_filtered.parquet` into Git without LFS.")
         else:
             st.info("No problems match this grade/filter yet. Choose **All Grades** or another grade code (`G1`–`G12`) above.")
     else:
