@@ -618,6 +618,8 @@ numina_all = df[df["Bank_Type"] == "NuminaMath"]
 tb_all = df[df["Bank_Type"] == "Textbook"]
 oly_all = df[df["Bank_Type"] == "Olympiad"]
 
+st.info("🚧 **Work in Progress:** The **Textbook Question Bank** and **Olympiad Bank** are actively being expanded with new chapters across Grades 1–12. In the meantime, explore the full **High Level Olympiad** bank or pick from the currently available chapters!")
+
 bank_choice = st.radio(
     "🗂️ Select Question Bank",
     [
