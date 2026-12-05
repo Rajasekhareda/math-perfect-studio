@@ -405,9 +405,76 @@ def render_mathjax_pdf(html_content: str, footer_text: str) -> bytes:
 
 @st.cache_data
 def load_data():
-    df = pd.read_parquet(os.path.join(BASE_DIR, "numina_filtered.parquet")).copy()
-    df['solution'] = df['solution'].fillna('')
-    df = df[df['problem'].apply(is_english_ascii) & df['solution'].apply(is_english_ascii)].reset_index(drop=True)
+    import glob, json
+    pq_path = os.path.join(BASE_DIR, "numina_filtered.parquet")
+    frames = []
+
+    if os.path.exists(pq_path) and os.path.getsize(pq_path) > 1024:
+        try:
+            frames.append(pd.read_parquet(pq_path).copy())
+        except Exception:
+            pass
+
+    data_dir = os.path.join(BASE_DIR, "data")
+    atlas_path = os.path.join(data_dir, "atlas.json")
+    chapter_meta = {}
+    if os.path.exists(atlas_path):
+        try:
+            with open(atlas_path, "r", encoding="utf-8-sig") as af:
+                atlas = json.load(af)
+            for g_label, g_info in atlas.get("grades", {}).items():
+                for ch in g_info.get("chapters", []):
+                    cid = str(ch.get("chapter_id") or ch.get("code") or ch.get("id") or "")
+                    if cid:
+                        chapter_meta[cid] = {
+                            "grade": g_label,
+                            "chapter_name": ch.get("chapter_name") or ch.get("title") or ch.get("name") or cid,
+                        }
+        except Exception:
+            pass
+
+    json_rows = []
+    if os.path.isdir(data_dir):
+        for fp in sorted(glob.glob(os.path.join(data_dir, "**", "*.json"), recursive=True)):
+            bn = os.path.basename(fp).lower()
+            if "backup_" in fp or bn.startswith("stage_") or bn == "atlas.json":
+                continue
+            try:
+                with open(fp, "r", encoding="utf-8-sig") as jf:
+                    payload = json.load(jf)
+            except Exception:
+                continue
+            q_list = payload if isinstance(payload, list) else payload.get("questions", []) if isinstance(payload, dict) else []
+            rel_folder = os.path.basename(os.path.dirname(fp)).lower()
+            for q in q_list:
+                if not isinstance(q, dict):
+                    continue
+                q_text = str(q.get("question_text") or q.get("question") or q.get("problem") or "").strip()
+                if not q_text:
+                    continue
+                cid = str(q.get("chapter_id") or q.get("code") or "").strip()
+                meta = chapter_meta.get(cid, {})
+                grade_lbl = str(q.get("grade") or meta.get("grade") or "").strip()
+                ch_lbl = str(q.get("chapter_name") or meta.get("chapter_name") or cid).strip()
+                sol_text = str(q.get("solution") or q.get("answer") or "").strip()
+                src_tag = f"mathperfect_{rel_folder}"
+                if grade_lbl:
+                    src_tag += f" | {grade_lbl}"
+                if ch_lbl:
+                    src_tag += f" | {ch_lbl}"
+                json_rows.append({"source": src_tag, "problem": q_text, "solution": sol_text})
+
+    if json_rows:
+        frames.append(pd.DataFrame(json_rows))
+
+    if not frames:
+        return pd.DataFrame(columns=["id", "source", "problem", "solution", "Grade", "Topic"])
+
+    df = pd.concat(frames, ignore_index=True)
+    df["solution"] = df["solution"].fillna("")
+    df["_norm_q"] = df["problem"].astype(str).str.strip().str.lower()
+    df = df[df["_norm_q"] != ""].drop_duplicates(subset=["_norm_q"], keep="last").drop(columns=["_norm_q"])
+    df = df[df["problem"].apply(is_english_ascii) & df["solution"].apply(is_english_ascii)].reset_index(drop=True)
     df["id"] = df.index + 1
     df["Grade"] = df.apply(classify_grade, axis=1)
     df["Topic"] = df["problem"].apply(classify_topic)
