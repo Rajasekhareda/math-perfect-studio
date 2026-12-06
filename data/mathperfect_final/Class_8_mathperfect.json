@@ -1,0 +1,42 @@
+[
+  {
+    "qid": "MP-G08-MEN-0001-6313",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the sector of a circle has radius of 21 cm and central angle 120 o . find its perimeter ?",
+    "options": [
+      "(A) 91.5 cm",
+      "(B) 11.5 cm",
+      "(C) 91.8 cm",
+      "(D) 86 cm",
+      "(E) 99.5 cm"
+    ],
+    "a": "Option (D)",
+    "verified": true
+  },
+  {
+    "qid": "MP-G08-ALG-FCA2AF",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Positive integers $x$ and $y$ have a product of 56 and $x < y$. Seven times the reciprocal of the smaller integer plus 14 times the reciprocal of the larger integer equals 4. What is the value of $x$?",
+    "options": [
+      "(A) 13",
+      "(B) 14",
+      "(C) 1",
+      "(D) 2"
+    ],
+    "a": "(D) 2",
+    "solution": "",
+    "verified": true
+  }
+]

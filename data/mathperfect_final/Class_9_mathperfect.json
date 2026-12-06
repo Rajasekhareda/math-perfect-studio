@@ -1,0 +1,21 @@
+[
+  {
+    "qid": "MP-G09-ALG-0001-1D4A",
+    "grade": "Class 9",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Two numbers added together are 19. Their product is 70. What are the two numbers?",
+    "options": [
+      "(A) 5, 14",
+      "(B) 7, 10",
+      "(C) 4, 15",
+      "(D) 3, 16"
+    ],
+    "a": "(A) 5, 14",
+    "verified": true
+  }
+]

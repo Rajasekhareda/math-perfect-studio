@@ -1,0 +1,614 @@
+[
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Write 7 over 33 as a decimal.",
+    "options": [
+      "(A) 0.021 repeating",
+      "(B) 0.21 Repeating",
+      "(C) 0.22 Repeating",
+      "(D) 0.2121"
+    ],
+    "a": "(B) 0.21 Repeating",
+    "verified": true,
+    "qid": "MP-G05-FRC-C5B2A8"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "What is the supplement of a 40° angle?",
+    "options": [
+      "(A) 50°",
+      "(B) 130°",
+      "(C) 140°",
+      "(D) 220°"
+    ],
+    "a": "(C) 140°",
+    "verified": true,
+    "qid": "MP-G05-GEO-B0710F"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "What is the measure, in degrees, of an angle that is equivalent to 1/360 of a circle?",
+    "options": [
+      "(A) 1",
+      "(B) 90",
+      "(C) 180",
+      "(D) 360"
+    ],
+    "a": "(A) 1",
+    "verified": true,
+    "qid": "MP-G05-GEO-0D040D"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "What is the measure of an angle that turns through 3/4 of a complete circle?",
+    "options": [
+      "(A) 34°",
+      "(B) 43°",
+      "(C) 75°",
+      "(D) 270°"
+    ],
+    "a": "(D) 270°",
+    "verified": true,
+    "qid": "MP-G05-GEO-DE0D2A"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "An 8.5-by-11-inch piece of paper is folded in half repeatedly (never being unfolded), each time shortening what was then the longer side. What is the length of the longest side, in inches, immediately after the second fold? Express your answer as a decimal to the nearest tenth.",
+    "options": [
+      "(A) 4.5",
+      "(B) 1",
+      "(C) 5.5",
+      "(D) 5"
+    ],
+    "a": "(C) 5.5",
+    "verified": true,
+    "qid": "MP-G05-FRC-EB26EE"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "What is the second number in the row of Pascal's triangle that has 43 numbers?",
+    "options": [
+      "(A) 43",
+      "(B) 16",
+      "(C) 42",
+      "(D) 44"
+    ],
+    "a": "(C) 42",
+    "verified": true,
+    "qid": "MP-G05-GEO-CD22D7"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Which of the following could NOT be the sides of an isosceles triangle?",
+    "options": [
+      "(A) 2,2,3",
+      "(B) 2,2,4",
+      "(C) 4,12,12",
+      "(D) 5,5,5"
+    ],
+    "a": "(B) 2,2,4",
+    "verified": true,
+    "qid": "MP-G05-GEO-8560E7"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "What is the smallest positive integer $n$ such that $\\frac{1}{n}$ is a terminating decimal and $n$ contains the digit 9?",
+    "options": [
+      "(A) 32",
+      "(B) 64",
+      "(C) 4096",
+      "(D) 256"
+    ],
+    "a": "(C) 4096",
+    "verified": true,
+    "qid": "MP-G05-FRC-AD5095"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the angle between the hands of a clock when time is 10 : 20 ?",
+    "options": [
+      "(A) 90 deg",
+      "(B) 75 deg",
+      "(C) 45 deg",
+      "(D) 15 deg",
+      "(E) 30 deg"
+    ],
+    "a": "Option (A)",
+    "verified": true,
+    "qid": "MP-G05-GEO-28E968"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the length of rectangle is thrice its breadth and its perimeter is 40 m , find the area of the rectangle ?",
+    "options": [
+      "(A) 432",
+      "(B) 212",
+      "(C) 75",
+      "(D) 992",
+      "(E) 212"
+    ],
+    "a": "Option (C)",
+    "verified": true,
+    "qid": "MP-G05-MEN-EDFF69"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the sector of a circle has radius of 21 cm and central angle 120 o . find its perimeter ?",
+    "options": [
+      "(A) 91.5 cm",
+      "(B) 11.5 cm",
+      "(C) 91.8 cm",
+      "(D) 86 cm",
+      "(E) 99.5 cm"
+    ],
+    "a": "Option (D)",
+    "verified": true,
+    "qid": "MP-G05-MEN-631313"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a square mirror has a 20 - inch diagonal , what is the approximate perimeter e of the mirror , in inches ?",
+    "options": [
+      "(A) 40', '",
+      "(B) 60', '",
+      "(C) 80', '",
+      "(D) 100', '",
+      "(E) 120']"
+    ],
+    "a": "Option (B)",
+    "verified": true,
+    "qid": "MP-G05-MEN-BCA7E1"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the parameter of a square is equal to the perimeter of a rectangle of length 16 cm and breadth 14 cm . find the circumference of a semicircle whose diameter is equal to the side of the square . ( round off your answer to two decimal places )",
+    "options": [
+      "(A) 77.14 cm', '",
+      "(B) 47.14 cm', '",
+      "(C) 84.92 cm', '",
+      "(D) 94.94 cm', '",
+      "(E) 23.57 cm']"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G05-FRC-18EBE1"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the diagonal of a rectangle is 41 cm and its area is 20 sq . cm . the perimeter of the rectangle must be :",
+    "options": [
+      "(A) 18 cm', '",
+      "(B) 28 cm', '",
+      "(C) 30 cm', '",
+      "(D) 38 cm', '",
+      "(E) 42 cm']"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G05-MEN-0D46DB"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Equivalent & Comparing",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a graduate physics course , 60 percent of the students are male and 30 percent of the students are married . if two - sevenths of the male students are married , what fraction of the female students is single ?",
+    "options": [
+      "(A) 2 / 7",
+      "(B) 17 / 30",
+      "(C) 1 / 2",
+      "(D) 27 / 40",
+      "(E) 5 / 7"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G05-FRC-A6FE83"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if the perimeter of a rectangular garden is 600 m , its length when its breadth is 150 m is ?",
+    "options": [
+      "(A) 150 m",
+      "(B) 899 m",
+      "(C) 200 m",
+      "(D) 166 m",
+      "(E) 187 m"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G05-MEN-9BDE03"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 225 / 999 = 0.225 , what is the 81 st digit to the right of the decimal point in the decimal equivalent of the fraction ?",
+    "options": [
+      "(A) 9",
+      "(B) 8",
+      "(C) 7",
+      "(D) 6",
+      "(E) 5"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G05-FRC-295C11"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Equivalent & Comparing",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "real - estate salesman z is selling a house at a 20 percent discount from its retail price . real - estate salesman x vows to match this price , and then offers an additional 20 percent discount . real - estate salesman y decides to average the prices of salesmen z and x , then offer an additional 20 percent discount . salesman y ' s final price is what fraction of salesman x ' s final price ?",
+    "options": [
+      "(A) 29 / 32",
+      "(B) 28 / 31",
+      "(C) 30 / 31",
+      "(D) 40 / 41",
+      "(E) 34 / 15"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G05-FRC-9F985B"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if the perimeter of a rectangular park is 1000 m , its length when its breadth is 200 m is ?",
+    "options": [
+      "(A) 50",
+      "(B) 100",
+      "(C) 200",
+      "(D) 300",
+      "(E) 400"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G05-MEN-D9AF99"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the radius of a semi circle is 6.6 cm then its perimeter is ?",
+    "options": [
+      "(A) 32.7",
+      "(B) 32.4",
+      "(C) 22.4",
+      "(D) 33.9",
+      "(E) 32.1"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G05-MEN-880FE1"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Equivalent & Comparing",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a total of $ 20,000 was invested in two certificates of deposit at simple annual interest rates of 3 percent and 6 percent , respectively . if the total interest on the two certificates was $ 1,440 at the end of one year , what fractional part of the $ 20.000 was invested at the higher rate ?",
+    "options": [
+      "(A) 3 / 8",
+      "(B) 21 / 25",
+      "(C) 1 / 2",
+      "(D) 3 / 5",
+      "(E) 3 / 4"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G05-FRC-46AF3C"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a semicircle has a radius of 9 . what is the approximate perimeter of the semicircle ?",
+    "options": [
+      "(A) 16",
+      "(B) 25",
+      "(C) 33",
+      "(D) 46",
+      "(E) 58"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G05-MEN-E6FF2E"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the length of a side of a hexagon is 10 inches . what is the perimeter ?",
+    "options": [
+      "(A) 10",
+      "(B) 20",
+      "(C) 30",
+      "(D) 40",
+      "(E) 60"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G05-MEN-F407A0"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Equivalent & Comparing",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "last month , john rejected 0.7 % of the products that he inspected and jane rejected 0.8 percent of the products that she inspected . if total of 0.75 percent of the products produced last month were rejected , what fraction of the products did jane inspect ?",
+    "options": [
+      "(A) 1 / 6",
+      "(B) 1 / 2",
+      "(C) 5 / 8",
+      "(D) 5 / 6",
+      "(E) 15 / 16"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G05-FRC-F7491E"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if n = 2.0254 and n * is the decimal obtained by rounding n to the nearest hundredth , what is the value of n * – n ?",
+    "options": [
+      "(A) - 0.0053",
+      "(B) - 0.0003",
+      "(C) 0.0007",
+      "(D) 0.0046",
+      "(E) 0.0153"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G05-FRC-BB5D93"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the decimal equivalent of ( 1 / 6 ) ^ 2 ?",
+    "options": [
+      "(A) 0.0016",
+      "(B) 0.0625",
+      "(C) 0.16",
+      "(D) 0.278",
+      "(E) 0.5"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G05-FRC-0A381D"
+  },
+  {
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the 23 th digit to the right of the decimal point in the decimal form of 36 / 66 ?",
+    "options": [
+      "(A) 3",
+      "(B) 4",
+      "(C) 8",
+      "(D) 9",
+      "(E) 6"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G05-FRC-56E08D"
+  },
+  {
+    "qid": "MP-G05-MEN-09C6C5",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the sector of a circle has radius of 35 cm and central angle 135 o . find its perimeter ?",
+    "options": [
+      "(A) 91.5 cm",
+      "(B) 92.2 cm",
+      "(C) 152.5 cm",
+      "(D) 29.2 cm",
+      "(E) 98.2 cm"
+    ],
+    "a": "(C) 152.5 cm",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-B59B81",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the parameter of a square is equal to the perimeter of a rectangle of length 22 cm and breadth 16 cm . find the circumference of a semicircle whose diameter is equal to the side of the square . ( round off your answer to two decimal places )",
+    "options": [
+      "(A) 77.14 cm",
+      "(B) 47.14 cm",
+      "(C) 84.92 cm",
+      "(D) 29.85 cm",
+      "(E) 23.57 cm"
+    ],
+    "a": "(D) 29.85 cm",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-GEO-287764",
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the angle between the minute hand and the hour hand when the time is 1540 hours ?",
+    "options": [
+      "(A) 150",
+      "(B) 160",
+      "(C) 140",
+      "(D) 130",
+      "(E) none"
+    ],
+    "a": "(D) 130",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-84FFF1",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if the diagonals of a rhombus are 24 cm and 10 cm , what will be its perimeter",
+    "options": [
+      "(A) 42 cm', '",
+      "(B) 64 cm', '",
+      "(C) 56 cm', '",
+      "(D) 52 cm', '",
+      "(E) none of these']"
+    ],
+    "a": "(D) 52 cm', '",
+    "verified": false
+  }
+]

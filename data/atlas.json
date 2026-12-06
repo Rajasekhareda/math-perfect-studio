@@ -273,7 +273,7 @@
           "chapter": "Fractions, Decimals & Percentages",
           "topic": "Arithmetic",
           "counts": {
-            "textbook": 2,
+            "textbook": 8,
             "olympiad": 0
           }
         },
@@ -352,6 +352,18 @@
           "chapter_id": "C06-CH06",
           "chapter": "Introduction to Algebra & Data Handling",
           "topic": "Algebra",
+          "counts": {
+            "textbook": 0,
+            "olympiad": 0
+          }
+        },
+        {
+          "sno": 7,
+          "code": "G06-CH07",
+          "chapter_id": "g06_ch07",
+          "title": "Integers",
+          "chapter_name": "Integers",
+          "topic": "General",
           "counts": {
             "textbook": 0,
             "olympiad": 0
@@ -689,7 +701,7 @@
           "chapter": "Relations, Functions & Inverse Trigonometry",
           "topic": "Algebra",
           "counts": {
-            "textbook": 0,
+            "textbook": 23,
             "olympiad": 0
           }
         },
@@ -716,7 +728,7 @@
           "chapter": "Integrals & Differential Equations",
           "topic": "Calculus",
           "counts": {
-            "textbook": 0,
+            "textbook": 4,
             "olympiad": 0
           }
         },
@@ -725,7 +737,7 @@
           "chapter": "Vectors & Three-Dimensional Geometry",
           "topic": "3D Geometry",
           "counts": {
-            "textbook": 0,
+            "textbook": 1,
             "olympiad": 0
           }
         },
@@ -734,7 +746,7 @@
           "chapter": "Linear Programming & Conditional Probability",
           "topic": "Probability",
           "counts": {
-            "textbook": 0,
+            "textbook": 1,
             "olympiad": 0
           }
         }

@@ -1,0 +1,1628 @@
+[
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "At breakfast, lunch, and dinner, Joe randomly chooses with equal probabilities either an apple, an orange, or a banana to eat. On a given day, what is the probability that Joe will eat at least two different kinds of fruit?",
+    "options": [
+      "(A) \\frac{7}{9}",
+      "(B) \\frac{8}{9}",
+      "(C) \\frac{5}{9}",
+      "(D) \\frac{9}{11}"
+    ],
+    "a": "(B) \\frac{8}{9}",
+    "verified": false,
+    "qid": "MP-G09-DAT-CCF81C"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "We roll a fair 6-sided die 5 times. What is the probability that we get a 6 in at most 2 of the rolls?",
+    "options": [
+      "(A) \\frac{125}{648}",
+      "(B) \\frac{25}{648}",
+      "(C) \\frac{625}{648}",
+      "(D) \\frac{1}{648}"
+    ],
+    "a": "(C) \\frac{625}{648}",
+    "verified": false,
+    "qid": "MP-G09-DAT-E10380"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "A box contains 4 white balls and 4 black balls. I draw them out of the box, one at a time. What is the probability that all of my draws alternate colors?",
+    "options": [
+      "(A) \\frac{1}{8}",
+      "(B) \\frac{1}{7}",
+      "(C) \\frac{1}{40}",
+      "(D) \\frac{1}{35}"
+    ],
+    "a": "(D) \\frac{1}{35}",
+    "verified": false,
+    "qid": "MP-G09-DAT-9734C4"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Suppose 5 different integers are randomly chosen from between 20 and 69, inclusive. What is the probability that they each have a different tens digit?",
+    "options": [
+      "(A) \\frac{1}{4}",
+      "(B) \\frac{1}{3}",
+      "(C) \\frac{1000}{52969}",
+      "(D) \\frac{2500}{52969}"
+    ],
+    "a": "(D) \\frac{2500}{52969}",
+    "verified": false,
+    "qid": "MP-G09-DAT-17EF11"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "A point in space $(x,y,z)$ is randomly selected so that $-1\\le x \\le 1$,$-1\\le y \\le 1$,$-1\\le z \\le 1$. What is the probability that $x^2+y^2+z^2\\le 1$?",
+    "options": [
+      "(A) \\frac{\\pi}{24}",
+      "(B) \\frac{\\pi}{12}",
+      "(C) \\frac{\\pi}{6}",
+      "(D) \\frac{\\pi}{3}"
+    ],
+    "a": "(C) \\frac{\\pi}{6}",
+    "verified": false,
+    "qid": "MP-G09-DAT-6514FE"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Juan rolls a fair regular octahedral die marked with the numbers 1 through 8. Then Amal rolls a fair six-sided die. What is the probability that the product of the two rolls is a multiple of 3?",
+    "options": [
+      "(A) \\frac{1}{2}",
+      "(B) \\frac{1}{4}",
+      "(C) \\frac{1}{144}",
+      "(D) \\frac{1}{288}"
+    ],
+    "a": "(A) \\frac{1}{2}",
+    "verified": false,
+    "qid": "MP-G09-DAT-E880A9"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "3 cards are chosen at random from a standard 52-card deck. What is the probability that they form a pair? (A 3-card hand is a 'pair' if two of the cards match in rank but the third card is different. For example, 668 is a pair, but 999 is not.)",
+    "options": [
+      "(A) \\frac{1}{8}",
+      "(B) \\frac{1}{36}",
+      "(C) \\frac{1}{78}",
+      "(D) \\frac{72}{425}"
+    ],
+    "a": "(D) \\frac{72}{425}",
+    "verified": false,
+    "qid": "MP-G09-DAT-9C2BE4"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "If I roll 5 standard 6-sided dice and multiply the number on the face of each die, what is the probability that the result is a composite number?",
+    "options": [
+      "(A) \\frac{485}{486}",
+      "(B) \\frac{16}{7776}",
+      "(C) \\frac{4}{7776}",
+      "(D) \\frac{2}{7776}"
+    ],
+    "a": "(A) \\frac{485}{486}",
+    "verified": false,
+    "qid": "MP-G09-DAT-89E5E4"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Six 6-sided dice are rolled. What is the probability that three of the dice show prime numbers and the rest show composite numbers?",
+    "options": [
+      "(A) \\frac{125}{2916}",
+      "(B) \\frac{5}{16}",
+      "(C) \\frac{5}{54}",
+      "(D) \\frac{5}{55}"
+    ],
+    "a": "(C) \\frac{5}{54}",
+    "verified": false,
+    "qid": "MP-G09-DAT-91F2AE"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Ben rolls four fair 20-sided dice, and each of the dice has faces numbered from 1 to 20. What is the probability that exactly two of the dice show an even number?",
+    "options": [
+      "(A) \\frac{5}{24}",
+      "(B) \\frac{5}{16}",
+      "(C) \\frac{3}{8}",
+      "(D) \\frac{5}{8}"
+    ],
+    "a": "(C) \\frac{3}{8}",
+    "verified": false,
+    "qid": "MP-G09-DAT-946A80"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "When three standard dice are tossed, the numbers $a,b,c$ are obtained. Find the probability that $abc = 180$.",
+    "options": [
+      "(A) \\frac{1}{30}",
+      "(B) \\frac{1}{72}",
+      "(C) \\frac{1}{71}",
+      "(D) \\frac{1}{70}"
+    ],
+    "a": "(B) \\frac{1}{72}",
+    "verified": false,
+    "qid": "MP-G09-DAT-0B7547"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "A bag has 4 red and 6 blue marbles. A marble is selected and not replaced, then a second is selected. What is the probability that both are the same color?",
+    "options": [
+      "(A) \\frac{1}{8}",
+      "(B) \\frac{8}{15}",
+      "(C) \\frac{1}{15}",
+      "(D) \\frac{7}{15}"
+    ],
+    "a": "(D) \\frac{7}{15}",
+    "verified": false,
+    "qid": "MP-G09-DAT-F618AE"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "John has five children. What is the probability that at least half of them are girls? (We can assume a boy is equally likely to be born as is a girl, and vice-versa.)",
+    "options": [
+      "(A) \\frac{1}{2}",
+      "(B) \\frac{1}{4}",
+      "(C) \\frac{1}{8}",
+      "(D) \\frac{3}{5}"
+    ],
+    "a": "(A) \\frac{1}{2}",
+    "verified": false,
+    "qid": "MP-G09-DAT-A43143"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Suppose that we roll two fair 6-sided dice. What is the probability that the two numbers rolled sum to 4?",
+    "options": [
+      "(A) \\frac{1}{4}",
+      "(B) \\frac{1}{12}",
+      "(C) \\frac{1}{3}",
+      "(D) \\frac{1}{9}"
+    ],
+    "a": "(B) \\frac{1}{12}",
+    "verified": false,
+    "qid": "MP-G09-DAT-F69545"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a box of 8 pens , a total of 3 are defective . if a customer buys 2 pens selected at random from the box , what is the probability that neither pen will be defective ?",
+    "options": [
+      "(A) 2 / 10",
+      "(B) 3 / 11",
+      "(C) 4 / 13",
+      "(D) 5 / 14",
+      "(E) 6 / 17"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-87B1F4"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a gardener is going to plant 2 red rosebushes and 2 white rosebushes . if the gardener is to select each of the bushes at random , one at a time , and plant them in a row , what is the probability that the 2 rosebushes in the middle of the row will be the red rosebushes ?",
+    "options": [
+      "(A) 1 / 12",
+      "(B) 1 / 6",
+      "(C) 1 / 5",
+      "(D) 1 / 3",
+      "(E) ½"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-1E2611"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "there are 2 available positions and 50 candidates , one half of whom are democrats and another half are republicans . if it was decided that the positions would be filled at random , then what is the probability e that the both positions will be taken by members of just one party ?",
+    "options": [
+      "(A) 1 / 25",
+      "(B) 12 / 49",
+      "(C) 1 / 4",
+      "(D) 24 / 49",
+      "(E) 1 / 2"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-14F758"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a fair 2 sided coin is flipped 3 times . what is the probability that tails will be the result at least twice , but not more than 3 times ?",
+    "options": [
+      "(A) 5 / 8",
+      "(B) 3 / 4",
+      "(C) 3 / 8",
+      "(D) 7 / 4",
+      "(E) 5 / 6"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-74E074"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a throw of dice what is the probability of ge æ « ng number greater than 3",
+    "options": [
+      "(A) 1 / 2",
+      "(B) 1 / 3",
+      "(C) 1 / 5",
+      "(D) 1 / 6",
+      "(E) none of these"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-699CF2"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "tickets numbered from 1 to 26 are mixed and then a ticket is selected randomly . what is the probability that the selected ticket bears a number which is a multiple of 3 ?",
+    "options": [
+      "(A) 1 / 5",
+      "(B) 2 / 5",
+      "(C) 3 / 10",
+      "(D) 4 / 13",
+      "(E) 1 / 7"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-1102E1"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if an integer n is to be chosen at random from the integers 1 to 92 , inclusive , what is the probability that n ( n + 1 ) ( n + 2 ) will be divisible by 8 ?",
+    "options": [
+      "(A) 1 / 4",
+      "(B) 3 / 8",
+      "(C) 1 / 2",
+      "(D) 29 / 46",
+      "(E) 3 / 4"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-6F4B45"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a = { 0 , 1 , - 3 , 6 , - 8 } b = { - 1 , 2 , - 4 , 7 } if a is a number that is randomly selected from set a , and b is a number that is randomly selected from set b , what is the probability that ab > 0 ?",
+    "options": [
+      "(A) 1 / 4",
+      "(B) 1 / 3",
+      "(C) 2 / 5",
+      "(D) 4 / 9",
+      "(E) 1 / 2"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-7E57D7"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "given a bag with 2 red balls and 3 yellow balls , you randomly select one of them , in order . if the second ball you take is yellow , what is the probability that the first one was also yellow ?",
+    "options": [
+      "(A) 1 / 2",
+      "(B) 1 / 5",
+      "(C) 3 / 4",
+      "(D) 1 / 3",
+      "(E) 3 / 5"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-321F14"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag contains 3 blue and 5 white marbles . one by one , marbles are drawn out randomly until only two are left in the bag . what is the probability that out of the two , one is white and one is blue ?",
+    "options": [
+      "(A) 15 / 56",
+      "(B) 41 / 56",
+      "(C) 13 / 28",
+      "(D) 15 / 28",
+      "(E) 5 / 14"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-BBF889"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the probability that event a occurs is 0.4 , and the probability that events a and b both occur is 0.25 . if the probability that either event a or event b occurs is 0.6 , what is the probability that event b will occur ?",
+    "options": [
+      "(A) 0.05",
+      "(B) 0.15",
+      "(C) 0.45",
+      "(D) 0.5",
+      "(E) 0.55"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-2A77F4"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "two thirds of the roads from a to b are at least 5 miles long , and 3 / 4 of the roads from b to c are at least 5 miles long . if you randomly pick a road from a to b and then randomly pick a road from b to c , what is the probability that at least one of the roads you pick is at least 5 miles long ?",
+    "options": [
+      "(A) 1 / 6",
+      "(B) 1 / 4",
+      "(C) 2 / 3",
+      "(D) 3 / 4",
+      "(E) 11 / 12"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-4185FE"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a coin is tossed 4 times . what is the probability of getting exactly 3 heads ?",
+    "options": [
+      "(A) 1 / 2",
+      "(B) 1 / 4",
+      "(C) 1 / 8",
+      "(D) 1 / 16",
+      "(E) 3 / 16"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-08664D"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a number is selected at random from the first 30 natural numbers . what is the probability that the number is a multiple of either 5 or 12 ?",
+    "options": [
+      "(A) 17 / 30",
+      "(B) 2 / 5",
+      "(C) 7 / 15",
+      "(D) 4 / 15",
+      "(E) 11 / 30"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-15A77C"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a certain roller coaster has 4 cars , and a passenger is equally likely to ride in any 1 of the 4 cars each time that passenger rides the roller coaster . if a certain passenger is to ride the roller coaster 4 times , what is the probability that the passenger will ride in each of the 4 cars ?",
+    "options": [
+      "(A) 0",
+      "(B) 1 / 9",
+      "(C) 2 / 9",
+      "(D) 3 / 32",
+      "(E) 1"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-798913"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag contains 6 red , 5 blue and 2 green balls . if 2 ballsare picked at random , what is the probability that both are red ?",
+    "options": [
+      "(A) 2 / 13",
+      "(B) 3 / 17",
+      "(C) 5 / 26",
+      "(D) 5 / 21",
+      "(E) 7 / 15"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-DB554A"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "james and david work at a grocery shop with 6 other workers . for an internal review , 2 of the 6 workers will be randomly chosen to be interviewed . what is the probability that james and david will both be chosen ?",
+    "options": [
+      "(A) 1 / 20",
+      "(B) 1 / 22",
+      "(C) 1 / 23",
+      "(D) 1 / 25",
+      "(E) 1 / 15"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-BCA357"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a card is drawn from a well shuffled pack of cards , the probability of drawing a spade or a king is -",
+    "options": [
+      "(A) 8 / 13",
+      "(B) 6 / 13",
+      "(C) 3 / 13",
+      "(D) 4 / 13",
+      "(E) 1 / 13"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-119A75"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a certain junior class has 1000 students and a certain senior class has 900 students . among these students , there are 60 siblings pairs each consisting of 1 junior and 1 senior . if 1 student is to be selected at random from each class , what is the probability that the 2 students selected will be a sibling pair ?",
+    "options": [
+      "(A) 3 / 40000",
+      "(B) 2 / 30000",
+      "(C) 9 / 2000",
+      "(D) 1 / 60",
+      "(E) 1 / 15"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-C3E0E3"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the probability that the sum of two dice will yield a 9 , and then when both are thrown again , their sum will again yield a 9 ? assume that each die has 8 sides with faces numbered 1 to 8 .",
+    "options": [
+      "(A) 1 / 64",
+      "(B) 1 / 36",
+      "(C) 1 / 12",
+      "(D) 1 / 6",
+      "(E) 1 / 3"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-802128"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if the numbers 1 to 95 are written on 95 pieces of paper , ( one on each ) and one piece is picked at random , then what is the probability that the number drawn is neither prime nor composite ?",
+    "options": [
+      "(A) 1 / 50",
+      "(B) 1 / 25",
+      "(C) 1 / 95",
+      "(D) 1",
+      "(E) 2"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-4578B0"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "an integer n between 1 and 100 , inclusive , is to be chosen at random . what is the probability that n ( n + 1 ) will be divisible by 5 ?",
+    "options": [
+      "(A) 1 / 9",
+      "(B) 1 / 3",
+      "(C) 1 / 2",
+      "(D) 2 / 3",
+      "(E) 2 / 5"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-BBB57F"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a couple decides to have 2 children . if they succeed in having 2 children and each child is equally likely to be a boy or a girl , what is the probability that they will have exactly 1 girl and 1 boy ?",
+    "options": [
+      "(A) 1 / 2",
+      "(B) 3 / 4",
+      "(C) 1",
+      "(D) 2",
+      "(E) 3"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-C1EAA3"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "4 dice are thrown simultaneously on the board . find the probability show the same face .",
+    "options": [
+      "(A) 1 / 213",
+      "(B) 1 / 215",
+      "(C) 1 / 216",
+      "(D) 2 / 113",
+      "(E) 3 / 114"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-49716F"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "an integer n between 1 and 99 , inclusive , is to be chosen at random . what is the probability that n ( n + 2 ) will be divisible by 3 ?",
+    "options": [
+      "(A) 1 / 9",
+      "(B) 1 / 3",
+      "(C) 1 / 2",
+      "(D) 2 / 3",
+      "(E) 5 / 6"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-4CFD2C"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "into a room you store 38 black bottles and 4 green bottles , and you turn off the light . if you ask to someone look for 2 bottles without turn on the light , what is the probability of both the selected bottles will be green ?",
+    "options": [
+      "(A) 1 / 574",
+      "(B) 2 / 574",
+      "(C) 1 / 287",
+      "(D) 2 / 287",
+      "(E) 3 / 287"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-6FC298"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "from a pack of 52 cards , 1 card is drawn at random . what is the probability that a jack , queen , or king is drawn ?",
+    "options": [
+      "(A) 1 / 4",
+      "(B) 1 / 12",
+      "(C) 2 / 13",
+      "(D) 3 / 13",
+      "(E) 3 / 26"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-DA79E0"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a throw of dice what is the probability of ge æ « ng number greater than 1",
+    "options": [
+      "(A) 1 / 2",
+      "(B) 1 / 3",
+      "(C) 1 / 5",
+      "(D) 5 / 6",
+      "(E) none of these"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-56DA62"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "there are 18 balls in a jar . you take out 3 blue balls without putting them back inside , and now the probability of pulling out a blue ball is 1 / 5 . how many blue balls were there in the beginning ?",
+    "options": [
+      "(A) 12",
+      "(B) 9",
+      "(C) 8",
+      "(D) 7",
+      "(E) 6"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-B682AF"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "s = { 2 , 3 , 4 , 5 } b = { 4 , 5 , 6 , 7 , 8 } two integers will be randomly selected from the sets above , one integer from set s and one integer from set b . what is the probability that the sum of the two integers will equal 9 ?",
+    "options": [
+      "(A) 0.15",
+      "(B) 0.20",
+      "(C) 0.25",
+      "(D) 0.30",
+      "(E) 0.33"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-0AA4D3"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if two dice are thrown together , the probability of getting an even number on one die and an odd number on the other is - .",
+    "options": [
+      "(A) 1 / 3",
+      "(B) 1 / 2",
+      "(C) 7 / 8",
+      "(D) 3 / 4",
+      "(E) 7 / 3"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-C821D8"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "there are 14 slate rocks , 20 pumice rocks , and 10 granite rocks randomly distributed in a certain field . if 2 rocks are chosen at random and without replacement , what is the probability that both rocks will be slate rocks ?",
+    "options": [
+      "(A) 1 / 5",
+      "(B) 11 / 22",
+      "(C) 81 / 724",
+      "(D) 91 / 946",
+      "(E) 101 / 987"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-76F788"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag contains 3 red , 6 yellow and 8 green balls . 3 balls are drawn randomly . what is the probability that the balls drawn contain balls of different colours ?",
+    "options": [
+      "(A) 2 / 7",
+      "(B) 3 / 5",
+      "(C) 3 / 11",
+      "(D) 18 / 85",
+      "(E) 7 / 16"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-2F5476"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "an urn contains 5 red , 6 blue and 8 green balls . 3 balls are randomly selected from the urn , find the probability that the drawn ball are 2 blue and 1 red ?",
+    "options": [
+      "(A) 25 / 323",
+      "(B) 21 / 969",
+      "(C) 28 / 989",
+      "(D) 74 / 879",
+      "(E) 23 / 589"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-74408B"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if an integer n is to be chosen at random from the integers 1 to 96 , inclusive , what is the probability that n ( n + 1 ) ( n + 2 ) will be divisible by 16 ?",
+    "options": [
+      "(A) 1 / 4",
+      "(B) 3 / 8",
+      "(C) 1 / 2",
+      "(D) 9 / 16",
+      "(E) 3 / 4"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-BDEC1B"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "3 students appear at an examination of mathematics . the probability of their success are 1 / 2 , 1 / 4 , 1 / 5 respectively . find the probability of success of at least two .",
+    "options": [
+      "(A) 1 / 60",
+      "(B) 2 / 50",
+      "(C) 9 / 40",
+      "(D) 3 / 40",
+      "(E) 4 / 50"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-98F404"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a certain animal population , for each of the first 3 months of life , the probability that an animal will die during that month is 1 / 6 . for a group of 200 newborn members of the population , approximately how many would be expected to survive the first 3 months of life ?",
+    "options": [
+      "(A) 116",
+      "(B) 146",
+      "(C) 152",
+      "(D) 162",
+      "(E) 170"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-77DA86"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a certain lottery , the probability that a number between 12 and 20 , inclusive , is drawn is 1 / 5 . if the probability that a number 12 or larger is drawn is 2 / 3 , what is the probability that a number less than or equal to 20 is drawn ?",
+    "options": [
+      "(A) 8 / 15",
+      "(B) 1 / 6",
+      "(C) 1 / 3",
+      "(D) 1 / 2",
+      "(E) 5 / 6"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-74B961"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many diagonals does a 61 - sided convex polygon have ?",
+    "options": [
+      "(A) 1182",
+      "(B) 1769",
+      "(C) 2456",
+      "(D) 3538",
+      "(E) 4209"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-GEO-6557D8"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a jar contains only red , yellow , and orange marbles . if there are 3 red , 6 yellow , and 4 orange marbles , and 3 marbles are chosen from the jar at random without replacing any of them , what is the probability that 2 yellow , 1 red , and no orange marbles will be chosen ?",
+    "options": [
+      "(A) 1 / 60",
+      "(B) 1 / 45",
+      "(C) 2 / 45",
+      "(D) 3 / 22",
+      "(E) 5 / 22"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-D5D9E5"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 2 cards are selected at random from the deck of 52 cards then what is the probability of one of the selected cards will be king and other will be 10 ? a deck of cards has a total of 52 cards , consisting of 4 suits ; ( spades ( black ) , hearts ( red ) , diamond ( red ) s , and clubs ( black ) ) ; and 13 cards including 1 king , 1 queen and 1 jack in each suit",
+    "options": [
+      "(A) 8 / 2652",
+      "(B) 18 / 2652",
+      "(C) 1 / 2652",
+      "(D) 12 / 2652",
+      "(E) 16 / 2652"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-8312F2"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a room with 7 people , 4 people have exactly 1 friend in the room and 3 people have exactly 2 friends in the room ( assuming that friendship is a mutual relationship , i . e . if jane is paul ' s friend , paul is jane ' s friend ) . if two individuals are selected from the room at random , what is the probability that those two individuals are not friends ?",
+    "options": [
+      "(A) 5 / 21",
+      "(B) 3 / 7",
+      "(C) 4 / 7",
+      "(D) 5 / 7",
+      "(E) 16 / 21"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-4BAC53"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a card is drawn from a pack of 52 cards . the probability of getting a queen of spade or an ace of club is :",
+    "options": [
+      "(A) 1 / 13",
+      "(B) 1 / 26",
+      "(C) 2 / 13",
+      "(D) 1 / 52",
+      "(E) 1 / 48"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-6EA6D2"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag contains 6 green and 8 white balls . if two balls are drawn simultaneously , the probability that both are of the same colour is",
+    "options": [
+      "(A) 8 / 15",
+      "(B) 2 / 5",
+      "(C) 3 / 5",
+      "(D) 11 / 15",
+      "(E) 43 / 91"
+    ],
+    "a": "Option (E)",
+    "verified": false,
+    "qid": "MP-G09-DAT-980D28"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if the numbers 1 to 97 are written on 97 pieces of paper , ( one on each ) and one piece is picked at random , then what is the probability that the number drawn is neither prime nor composite ?",
+    "options": [
+      "(A) 1 / 50",
+      "(B) 1 / 25",
+      "(C) 1 / 97",
+      "(D) 1",
+      "(E) 2"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-FE0472"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "when 3 fair coins are tossed together , what is the probability of getting 2 tails ?",
+    "options": [
+      "(A) 1 / 2",
+      "(B) 1 / 3",
+      "(C) 1 / 4",
+      "(D) 3 / 4",
+      "(E) 2 / 3"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-E1984F"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag holds 3 red marbles and 3 green marbles . if you removed two randomly selected marbles from the bag , without replacement , what is the probability that both would be red ?",
+    "options": [
+      "(A) 1 / 10",
+      "(B) 1 / 5",
+      "(C) 3 / 10",
+      "(D) 2 / 5",
+      "(E) 1 / 2"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-BD7369"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "set # 1 = { a , b } set # 2 = { k , l , m , n , o , p } there are these two sets of letters , and you are going to pick exactly one letter from each set . what is the probability of picking at least one vowel ?",
+    "options": [
+      "(A) 1 / 6",
+      "(B) 1 / 3",
+      "(C) 7 / 12",
+      "(D) 2 / 3",
+      "(E) 5 / 6"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-45C906"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if an integer n is to be chosen at random from the integers 1 to 84 , inclusive , what is the probability that n ( n + 1 ) ( n + 2 ) will be divisible by 8 ?",
+    "options": [
+      "(A) 9 / 14",
+      "(B) 3 / 8",
+      "(C) 1 / 2",
+      "(D) 5 / 8",
+      "(E) 3 / 4"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-5D6F25"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "xavier , yvonne , and zelda each try independently to solve a problem . if their individual probabilities for success are 1 / 5 , 1 / 2 and 5 / 8 , respectively , what is the probability that xavier and yvonne , but not zelda , will solve the problem ?",
+    "options": [
+      "(A) 11 / 8",
+      "(B) 3 / 80",
+      "(C) 9 / 64",
+      "(D) 5 / 64",
+      "(E) 3 / 64"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-D4F783"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag contains 3 blue and 5 white marbles . one by one , marbles are drawn out randomly until only two are left in the bag . what is the probability x that out of the two , one is white and one is blue ?",
+    "options": [
+      "(A) 15 / 56",
+      "(B) 41 / 56",
+      "(C) 13 / 28",
+      "(D) 15 / 28",
+      "(E) 5 / 14"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-6742D7"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 4 people are selected from a group of 6 married couples , what is the probability that none of them would be married to each other ?",
+    "options": [
+      "(A) 1 / 33",
+      "(B) 2 / 33",
+      "(C) 1 / 3",
+      "(D) 16 / 33",
+      "(E) 11 / 12"
+    ],
+    "a": "Option (D)",
+    "verified": false,
+    "qid": "MP-G09-DAT-E2E6BF"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag contains 7 green balls and 7 white balls . if two balls are drawn simultaneously , what is the probability that both balls are the same colour ?",
+    "options": [
+      "(A) 4 / 13",
+      "(B) 6 / 13",
+      "(C) 8 / 21",
+      "(D) 11 / 21",
+      "(E) 17 / 42"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-DAT-495A0C"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a randomly selected positive single digit multiple of 3 is multiplied by a randomly selected prime number less than 20 , what is the probability t that this product will be a multiple of 45 ?",
+    "options": [
+      "(A) 1 / 32",
+      "(B) 1 / 28",
+      "(C) 1 / 24",
+      "(D) 1 / 16",
+      "(E) 1 / 14"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-1760A4"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a throw of a coin find the probability of getting a tail ?",
+    "options": [
+      "(A) 1 / 2",
+      "(B) 1 / 3",
+      "(C) 1 / 4",
+      "(D) 2 / 5",
+      "(E) 2 / 7"
+    ],
+    "a": "Option (A)",
+    "verified": false,
+    "qid": "MP-G09-DAT-BF82D4"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a jar contains 20 red , 20 blue , 6 yellow and 4 pink balls . if two balls are to be selected at random and without replacement , approximately what is the probability both of them to be the same colour ?",
+    "options": [
+      "(A) 1 / 25",
+      "(B) 1 / 15",
+      "(C) 1 / 3",
+      "(D) 1 / 2",
+      "(E) 1"
+    ],
+    "a": "Option (C)",
+    "verified": false,
+    "qid": "MP-G09-DAT-67AE0D"
+  },
+  {
+    "grade": "Class 9",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many diagonals does a polygon with 17 sides have , if one of its vertices does not connect to any diagonal ?",
+    "options": [
+      "(A) 102",
+      "(B) 104",
+      "(C) 110",
+      "(D) 90",
+      "(E) 84"
+    ],
+    "a": "Option (B)",
+    "verified": false,
+    "qid": "MP-G09-GEO-DA500F"
+  },
+  {
+    "qid": "MP-G09-DAT-E88003",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a consignment of 20 picture tubes contains 5 defectives . two tubes are selected one after the other at random . the probability that both are defective assuming that the first tube is not replaced before drawing the second , would be :",
+    "options": [
+      "(A) 1 / 16",
+      "(B) 1 / 19",
+      "(C) 1 / 4",
+      "(D) 1 / 3",
+      "(E) none of these"
+    ],
+    "a": "(B) 1 / 19",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-B7DBF3",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a simultaneous throw of a pair of dice , find the probability of getting a total more than 10",
+    "options": [
+      "(A) 5 / 13",
+      "(B) 2 / 15",
+      "(C) 1 / 12",
+      "(D) 3 / 17",
+      "(E) 6 / 19"
+    ],
+    "a": "(C) 1 / 12",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-54CE1E",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a certain club has 10 members , including parry . one of the 10 members is chosen at random to be the president , one of the remaining 9 members is to be chosen at random to be the secretary , and one of the remaining 8 members is to be chosen at random to be the treasurer . what is the probability that parry will be either the member chose to be secretary or the member chose to be treasurer ?",
+    "options": [
+      "(A) 1 / 720",
+      "(B) 1 / 80",
+      "(C) 1 / 10",
+      "(D) 1 / 9",
+      "(E) 1 / 5"
+    ],
+    "a": "(E) 1 / 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-778290",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a room with 10 people , 6 people have exactly 1 friend in the room and 5 people have exactly 2 friends in the room ( assuming that friendship is a mutual relationship , i . e . if jane is paul ' s friend , paul is jane ' s friend ) . if two individuals are selected from the room at random , what is the probability that those two individuals are not friends ?",
+    "options": [
+      "(A) 5 / 21",
+      "(B) 3 / 7",
+      "(C) 4 / 5",
+      "(D) 5 / 7",
+      "(E) 16 / 21"
+    ],
+    "a": "(C) 4 / 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-BF3DBE",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the probability that a computer company will get a computer hardware contract is 3 / 4 and the probability that it will not get a software contract is 3 / 5 . if the probability of getting at least one contract is 5 / 6 , what is the probability that it will get both the contracts ?",
+    "options": [
+      "(A) 7 / 30",
+      "(B) 11 / 40",
+      "(C) 17 / 50",
+      "(D) 19 / 60",
+      "(E) 33 / 80"
+    ],
+    "a": "(D) 19 / 60",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-5CB928",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "kim has 8 pairs of shoes ; each pair is a different color . if kim randomly selects 2 shoes without replacement from the 16 shoes , what is the probability that she will select 2 shoes of the same color ?",
+    "options": [
+      "(A) 2 / 5",
+      "(B) 1 / 5",
+      "(C) 1 / 9",
+      "(D) 1 / 10",
+      "(E) 1 / 15"
+    ],
+    "a": "(E) 1 / 15",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-0D983A",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag holds 4 red marbles and 3 green marbles . if you removed two randomly selected marbles from the bag , without replacement , what is the probability that both would be red ?",
+    "options": [
+      "(A) 4 / 14",
+      "(B) 1 / 5",
+      "(C) 3 / 10",
+      "(D) 2 / 5",
+      "(E) 1 / 2"
+    ],
+    "a": "(A) 4 / 14",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-73609E",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a number is selected at random from the first 30 natural numbers . what is the probability that the number is a multiple of either 2 or 19 ?",
+    "options": [
+      "(A) 17 / 30",
+      "(B) 2 / 5",
+      "(C) 7 / 15",
+      "(D) 8 / 15",
+      "(E) 11 / 30"
+    ],
+    "a": "(D) 8 / 15",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-084F86",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a randomly selected non - negative single digit integer is added to { 2 , 3 , 4 , 8 } . what is the probability that the median of the set will increase but the range still remains the same ?",
+    "options": [
+      "(A) 0.2",
+      "(B) 0.3",
+      "(C) 0.4",
+      "(D) 0.5",
+      "(E) 0.6"
+    ],
+    "a": "(D) 0.5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-9EF750",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a bag contains 20 red jellybeans and 20 blue jellybeans . if 3 jellybeans are removed one at a time , at random and are not replaced , what is the probability that all 3 jellybeans removed from the bag are blue ?",
+    "options": [
+      "(A) 9 / 100",
+      "(B) 2 / 19",
+      "(C) 1 / 8",
+      "(D) 3 / 20",
+      "(E) 3 / 10"
+    ],
+    "a": "(D) 3 / 20",
+    "verified": false
+  },
+  {
+    "qid": "MP-G09-DAT-3401E2",
+    "grade": "Class 9",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "kim has 9 pairs of shoes ; each pair is a different color . if kim randomly selects 2 shoes without replacement from the 18 shoes , what is the probability that she will select 2 shoes of the same color ?",
+    "options": [
+      "(A) 2 / 5",
+      "(B) 11 / 5",
+      "(C) 1 / 9",
+      "(D) 1 / 17",
+      "(E) 1 / 5"
+    ],
+    "a": "(D) 1 / 17",
+    "verified": false
+  }
+]

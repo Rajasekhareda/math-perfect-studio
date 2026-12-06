@@ -1,0 +1,21 @@
+[
+  {
+    "qid": "MP-G04-NUM-0001-27B7",
+    "grade": "Class 4",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Ms. Perez drove a total of 40 miles in 5 days. She drove the same number of miles each day. How many miles did Ms. Perez drive each day?",
+    "options": [
+      "(A) 5",
+      "(B) 7",
+      "(C) 8",
+      "(D) 9"
+    ],
+    "a": "(C) 8",
+    "verified": true
+  }
+]

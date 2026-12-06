@@ -1,0 +1,40 @@
+[
+  {
+    "qid": "MP-G06-ALG-0001-8AD0",
+    "grade": "Class 6",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "What is the value of p in 24 = 2p?",
+    "options": [
+      "(A) p = 4",
+      "(B) p = 8",
+      "(C) p = 12",
+      "(D) p = 24"
+    ],
+    "a": "(C) p = 12",
+    "verified": true
+  },
+  {
+    "qid": "MP-G06-NUM-0002-1D40",
+    "grade": "Class 6",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Find the quotient of −40 ÷ (−8).",
+    "options": [
+      "(A) 1 over 5",
+      "(B) −5",
+      "(C) −1 over 5",
+      "(D) 5"
+    ],
+    "a": "(D) 5",
+    "verified": true
+  }
+]

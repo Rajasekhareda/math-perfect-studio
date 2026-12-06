@@ -1,0 +1,97 @@
+[
+  {
+    "grade": "Class 10",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "The polynomial which results from the expansion of $(x^2+5x+6)^2+(px+q)(x^3+7x^2+3x)$ has degree $2$. Find $p+q$.",
+    "options": [
+      "(A) -2",
+      "(B) -4",
+      "(C) -1",
+      "(D) 1"
+    ],
+    "a": "(B) -4",
+    "verified": false,
+    "qid": "MP-G10-ALG-93ED5F"
+  },
+  {
+    "grade": "Class 10",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Suppose that $f(x)$ is a polynomial that has degree $6$ and $g(x)$ is a polynomial that has degree $3$. If $h(x)$ is also a polynomial such that $f(g(x)) + g(h(x)) + h(f(x))$ is a polynomial of degree $36$, then what is the degree of the polynomial $h$?",
+    "options": [
+      "(A) 72",
+      "(B) 6",
+      "(C) 18",
+      "(D) 12"
+    ],
+    "a": "(B) 6",
+    "verified": false,
+    "qid": "MP-G10-ALG-E89E2C"
+  },
+  {
+    "grade": "Class 10",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "The coefficient of the (x – 8)2 term in the Taylor polynomial for y = x2/3 around x = 8 is",
+    "options": [
+      "(A) -1/144",
+      "(B) -1/72",
+      "(C) 1/144",
+      "(D) 1/6"
+    ],
+    "a": "(A) -1/144",
+    "verified": false,
+    "qid": "MP-G10-ALG-2B1116"
+  },
+  {
+    "grade": "Class 10",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "Simplify the following expression: $(9x^9+7x^8+4x^7) + (x^{11}+x^9+2x^7+3x^3+5x+8).$ Express your answer as a polynomial with the degrees of the terms in decreasing order.",
+    "options": [
+      "(A) x^{11}+2x^9+2x^8",
+      "(B) x^{11}-6x^8+6x^7+3x^3+5x+8",
+      "(C) x^11 + 10x^9 + 7x^8+6x^73x^3+5x+8",
+      "(D) x^{11}+10x^9+7x^8+6x^7+3x^3+5x+8"
+    ],
+    "a": "(D) x^{11}+10x^9+7x^8+6x^7+3x^3+5x+8",
+    "verified": false,
+    "qid": "MP-G10-ALG-6133DE"
+  },
+  {
+    "grade": "Class 10",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "The quadratic $2x^2+5x+12=19-7x$ has two solutions. What is the positive difference between these solutions?",
+    "options": [
+      "(A) 2",
+      "(B) \\sqrt{2}",
+      "(C) 5\\sqrt{2}",
+      "(D) 5"
+    ],
+    "a": "(C) 5\\sqrt{2}",
+    "verified": false,
+    "qid": "MP-G10-ALG-6C9D32"
+  }
+]
