@@ -950,5 +950,905 @@
     ],
     "a": "(D) 4",
     "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-A1868C",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the unit digit in the product ( 293 * 567 * 917 * 343 ) is :",
+    "options": [
+      "(A) 2",
+      "(B) 1",
+      "(C) 6",
+      "(D) 8",
+      "(E) 10"
+    ],
+    "a": "(B) 1",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-935070",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the unit digit in the product ( 445 * 534 * 999 * 234 ) is :",
+    "options": [
+      "(A) 2",
+      "(B) 0",
+      "(C) 6",
+      "(D) 5",
+      "(E) 1"
+    ],
+    "a": "(B) 0",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-966FAA",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "which no . need to add to 859622 to get a no . exactly divisible by 456 ?",
+    "options": [
+      "(A) 546577",
+      "(B) 674645",
+      "(C) 566578",
+      "(D) 465766",
+      "(E) 859622"
+    ],
+    "a": "(E) 859622",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-96ABF4",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many digits 2 ^ 400 has ?",
+    "options": [
+      "(A) 31",
+      "(B) 35",
+      "(C) 50",
+      "(D) 99",
+      "(E) 121"
+    ],
+    "a": "(E) 121",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-47C564",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many three digit numbers n are divisible by 78 or 91 ?",
+    "options": [
+      "(A) 17",
+      "(B) 19",
+      "(C) 20",
+      "(D) 21",
+      "(E) 22"
+    ],
+    "a": "(B) 19",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-C4221B",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find last digits of ( 1023 ^ 3923 ) + ( 3081 ^ 3921 )",
+    "options": [
+      "(A) 8",
+      "(B) 9",
+      "(C) 10",
+      "(D) 11",
+      "(E) 12"
+    ],
+    "a": "(A) 8",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-6711DD",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the tens digit of 36 ^ 30 ?",
+    "options": [
+      "(A) 1",
+      "(B) 7",
+      "(C) 5",
+      "(D) 3",
+      "(E) 9"
+    ],
+    "a": "(B) 7",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-DF54EB",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the unit digit in the product ( 115 * 297 * 196 * 108 ) is :",
+    "options": [
+      "(A) 2",
+      "(B) 7",
+      "(C) 6",
+      "(D) 0",
+      "(E) 8"
+    ],
+    "a": "(D) 0",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-02F7A7",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find the sum of all 3 digit natural numbers , which are divisible by 8",
+    "options": [
+      "(A) 61376",
+      "(B) 54411",
+      "(C) 612314",
+      "(D) 64170",
+      "(E) 64171"
+    ],
+    "a": "(A) 61376",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-946CC0",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what number is obtained by adding the units digits of 734 ^ 98 and 347 ^ 81 ?",
+    "options": [
+      "(A) 10",
+      "(B) 11",
+      "(C) 12",
+      "(D) 13",
+      "(E) 14"
+    ],
+    "a": "(D) 13",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-6D7C57",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the units digit of 2222 ^ ( 333 ) * 3333 ^ ( 444 ) ?",
+    "options": [
+      "(A) 0",
+      "(B) 2",
+      "(C) 4",
+      "(D) 6",
+      "(E) 8"
+    ],
+    "a": "(C) 4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-122860",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what should be the least number to be added to the 1202 number to make it divisible by 4 ?",
+    "options": [
+      "(A) 12",
+      "(B) 17",
+      "(C) 18",
+      "(D) 77",
+      "(E) 2"
+    ],
+    "a": "(E) 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-DF8FAE",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Factors, LCM & HCF",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many 3 - digit numerals end with a digit that represents a prime number ?",
+    "options": [
+      "(A) 16",
+      "(B) 80",
+      "(C) 160",
+      "(D) 180",
+      "(E) 400"
+    ],
+    "a": "(E) 400",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-04970C",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what are the last two digits of ( 301 * 402 * 503 * 604 * 645 * 547 * 448 * 349 ) ^ 2",
+    "options": [
+      "(A) 96",
+      "(B) 76",
+      "(C) 56",
+      "(D) 36",
+      "(E) 00"
+    ],
+    "a": "(E) 00",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-75C717",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what least number must be added to 1170 , so that the sum is completely divisible by 23 ?",
+    "options": [
+      "(A) 3",
+      "(B) 5",
+      "(C) 7",
+      "(D) 9",
+      "(E) 11"
+    ],
+    "a": "(A) 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-CABA36",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many 4 digits number contain the number 2 .",
+    "options": [
+      "(A) 3170",
+      "(B) 3172",
+      "(C) 3174",
+      "(D) 3168",
+      "(E) 3167"
+    ],
+    "a": "(D) 3168",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-F40D66",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the smallest 5 digit number exactly divisible by 41 is ?",
+    "options": [
+      "(A) 10003",
+      "(B) 10004",
+      "(C) 10007",
+      "(D) 10009",
+      "(E) 10010"
+    ],
+    "a": "(B) 10004",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-186BEC",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the sum of the digits of integer k , if k = ( 10 ^ 30 - 54 )",
+    "options": [
+      "(A) 251",
+      "(B) 261",
+      "(C) 262",
+      "(D) 269",
+      "(E) 278"
+    ],
+    "a": "(C) 262",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-1BC84D",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many times will the digit 5 be written when listing the integers from 1 to 1000 ?",
+    "options": [
+      "(A) 300",
+      "(B) 380",
+      "(C) 180",
+      "(D) 415",
+      "(E) 264"
+    ],
+    "a": "(A) 300",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-766839",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the units digit of ( 3 ^ 11 ) ( 4 ^ 13 ) ?",
+    "options": [
+      "(A) 2",
+      "(B) 4",
+      "(C) 6",
+      "(D) 7",
+      "(E) 8"
+    ],
+    "a": "(A) 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-4E3F4B",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the sum of all digits for the number 10 ^ 28 - 44 ?",
+    "options": [
+      "(A) 233",
+      "(B) 245",
+      "(C) 257",
+      "(D) 270",
+      "(E) 285"
+    ],
+    "a": "(B) 245",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-E6591E",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what should be the least number to be added to the 11002 number to make it divisible by 11 ?",
+    "options": [
+      "(A) 12",
+      "(B) 9",
+      "(C) 18",
+      "(D) 77",
+      "(E) 26"
+    ],
+    "a": "(B) 9",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-F261C7",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many integers between 324,700 and 448,600 have tens digit 1 and units digit 3 ?",
+    "options": [
+      "(A) 10,300",
+      "(B) 8,030",
+      "(C) 1,253",
+      "(D) 1,252",
+      "(E) 1,239"
+    ],
+    "a": "(E) 1,239",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-C99D15",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many integers between 1 and 10 ^ 18 are such that the sum of their digits is 2 ?",
+    "options": [
+      "(A) 161",
+      "(B) 171",
+      "(C) 181",
+      "(D) 191",
+      "(E) 201"
+    ],
+    "a": "(B) 171",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-188E71",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if log 1087.5 = 1.9421 , then the number of digits in ( 875 ) 10 is ?",
+    "options": [
+      "(A) 30",
+      "(B) 28",
+      "(C) 27",
+      "(D) 26",
+      "(E) 25"
+    ],
+    "a": "(A) 30",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-371827",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many two - digit numbers yield a remainder of 2 when divided by both 7 and 16 ?",
+    "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) 2",
+      "(D) 3",
+      "(E) 4"
+    ],
+    "a": "(A) 0",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-30212E",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many digits are required to number a book containing 260 pages ?",
+    "options": [
+      "(A) 784",
+      "(B) 672",
+      "(C) 492",
+      "(D) 372",
+      "(E) 300"
+    ],
+    "a": "(B) 672",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-ECC108",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "log 3 n + log 15 n what is 3 digit number n that will be whole number",
+    "options": [
+      "(A) 3375",
+      "(B) 7292",
+      "(C) 8291",
+      "(D) 3929",
+      "(E) 2727"
+    ],
+    "a": "(A) 3375",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-742EF6",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many integers between 362855 and 852755 have tens digit 1 and units digit 3 ?",
+    "options": [
+      "(A) 4,888",
+      "(B) 4,898",
+      "(C) 4,889",
+      "(D) 4,869",
+      "(E) 4,896"
+    ],
+    "a": "(C) 4,889",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-C7AD06",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what are the last two digits of ( 301 * 401 * 503 * 604 * 646 * 547 * 448 * 349 ) ^ 2",
+    "options": [
+      "(A) 96",
+      "(B) 76",
+      "(C) 56",
+      "(D) 44",
+      "(E) 16"
+    ],
+    "a": "(D) 44",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-BD7783",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "log 3 n + log 6 n what is 3 digit number n that will be whole number",
+    "options": [
+      "(A) 629",
+      "(B) 729",
+      "(C) 829",
+      "(D) 929",
+      "(E) 216"
+    ],
+    "a": "(E) 216",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-4AB2B2",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many integers between 324,700 and 468,600 have tens digit 1 and units digit 3 ?",
+    "options": [
+      "(A) 10,300",
+      "(B) 10,030",
+      "(C) 1,353",
+      "(D) 1,352",
+      "(E) 1,439"
+    ],
+    "a": "(E) 1,439",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-63C43D",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the unit digit in 12 ^ 100 ?",
+    "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) 2",
+      "(D) 4",
+      "(E) 6"
+    ],
+    "a": "(E) 6",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-9A5565",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the product between the place values of two 8 ' s in the numeral 780.38",
+    "options": [
+      "(A) 0.16",
+      "(B) 0.64",
+      "(C) 80.08",
+      "(D) 64",
+      "(E) 6.4"
+    ],
+    "a": "(E) 6.4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-0C6ABA",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what least number should be added to 1053 , so that the sum is completely divisible by 23",
+    "options": [
+      "(A) 4",
+      "(B) 1",
+      "(C) 2",
+      "(D) 3",
+      "(E) 5"
+    ],
+    "a": "(E) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-C2F5AA",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find the largest 3 digit number which is exactly divisible by 88 ?",
+    "options": [
+      "(A) 765",
+      "(B) 907",
+      "(C) 944",
+      "(D) 954",
+      "(E) 968"
+    ],
+    "a": "(E) 968",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-AB89B0",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many positive integers less than 1960 are such that the product of their digits is 10 .",
+    "options": [
+      "(A) 220",
+      "(B) 230",
+      "(C) 280",
+      "(D) 220",
+      "(E) 240"
+    ],
+    "a": "(C) 280",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-CF03E9",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many six - digit numbers that do not contain the digits 5 or 8 are there ?",
+    "options": [
+      "(A) 483224",
+      "(B) 156444",
+      "(C) 229376",
+      "(D) 816416",
+      "(E) 316544"
+    ],
+    "a": "(C) 229376",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-8FAFAB",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the unit digit in the product 1457 * 7863 * 4575 * 9719 is ?",
+    "options": [
+      "(A) 5",
+      "(B) 1",
+      "(C) 2",
+      "(D) 3",
+      "(E) 4"
+    ],
+    "a": "(A) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-C3DB38",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the unit digit in the product ( 124 * 812 * 816 * 467 ) is :",
+    "options": [
+      "(A) 2",
+      "(B) 7",
+      "(C) 6",
+      "(D) 8",
+      "(E) 1"
+    ],
+    "a": "(C) 6",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-36BCB2",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the tens digit of 6 ^ 18 ?",
+    "options": [
+      "(A) 1",
+      "(B) 3",
+      "(C) 5",
+      "(D) 7",
+      "(E) 9"
+    ],
+    "a": "(A) 1",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-A833F4",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "81 * 82 * 83 * 84 * 85 * 86 * 87 * 89 . what should be in the unit place in this product ?",
+    "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) 2",
+      "(D) 3",
+      "(E) 4"
+    ],
+    "a": "(A) 0",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-88FD93",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the greatest number of 4 digits which is divisible by 15 , 25 , 40 and 75 ?",
+    "options": [
+      "(A) 9800",
+      "(B) 9600",
+      "(C) 9400",
+      "(D) 9500",
+      "(E) 9200"
+    ],
+    "a": "(B) 9600",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-D23C97",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the difference between the place values of 7 and 3 in the number 527435 is",
+    "options": [
+      "(A) 4",
+      "(B) 5",
+      "(C) 45",
+      "(D) 6970",
+      "(E) none"
+    ],
+    "a": "(D) 6970",
+    "verified": false
+  },
+  {
+    "qid": "MP-G03-NUM-3629C7",
+    "grade": "Class 3",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find how many 4 digits no . is less then 1239 such that all 4 digits are distinct .",
+    "options": [
+      "(A) 68",
+      "(B) 69",
+      "(C) 70",
+      "(D) 71",
+      "(E) 72"
+    ],
+    "a": "(B) 69",
+    "verified": false
   }
 ]

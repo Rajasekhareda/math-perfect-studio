@@ -7959,5 +7959,1905 @@
     ],
     "a": "(A) 5440",
     "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-059B0B",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "when positive integer x is divided by positive integer y , the remainder is 9 . if x / y = 86.12 , what is the value of y ?",
+    "options": [
+      "(A) 96",
+      "(B) 87",
+      "(C) 75",
+      "(D) 25",
+      "(E) 12"
+    ],
+    "a": "(C) 75",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-D3078A",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in assembling a bluetooth device , a factory uses one of two kinds of modules . one module costs $ 8 and the other one , that is cheaper , costs $ 3 . the factory holds a $ 100 worth stock of 25 modules . how many of the modules in the stock are of the cheaper kind ?",
+    "options": [
+      "(A) 21",
+      "(B) 20",
+      "(C) 22",
+      "(D) 23",
+      "(E) 24"
+    ],
+    "a": "(B) 20",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-A9EC71",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a train covers a distance of 12 km in 10 min . if it takes 12 sec to pass a telegraph post , then the length of the train is ?",
+    "options": [
+      "(A) 298 m",
+      "(B) 188 m",
+      "(C) 240 m",
+      "(D) 178 m",
+      "(E) 189 m"
+    ],
+    "a": "(C) 240 m",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-9F5FF8",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the height of the wall is 6 times its width and lenght of the wall is 7 times its height . if the volume of the wall be 16128 cu . m . its width is",
+    "options": [
+      "(A) 4 m', '",
+      "(B) 5 m', '",
+      "(C) 6 m', '",
+      "(D) 7 m', '",
+      "(E) 8 m']"
+    ],
+    "a": "(A) 4 m', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-DEC783",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the value of x + x ( x ^ x ) when x = 10 is",
+    "options": [
+      "(A) 100000000010",
+      "(B) 10000000010",
+      "(C) 10000000000",
+      "(D) 1200000000",
+      "(E) 12000000010"
+    ],
+    "a": "(A) 100000000010",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-5F21CC",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the h . c . f . of two numbers is 63 and the other two factors of their l . c . m . are 11 and 17 . the larger of the two numbers is :",
+    "options": [
+      "(A) 3421",
+      "(B) 2132",
+      "(C) 1111",
+      "(D) 4323",
+      "(E) 1071"
+    ],
+    "a": "(E) 1071",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-B8E069",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "solve the given equation 9 ^ y = 3 ^ 12 , what is y ?",
+    "options": [
+      "(A) 1",
+      "(B) 3",
+      "(C) 4",
+      "(D) 5",
+      "(E) 6"
+    ],
+    "a": "(E) 6",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-C93E9D",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "integer m has 4 different prime factors and n has 3 different prime factors . if m and n has the greatest common factor of 15 , how many different prime factors does mn have ?",
+    "options": [
+      "(A) 4",
+      "(B) 5",
+      "(C) 6",
+      "(D) 7",
+      "(E) 8"
+    ],
+    "a": "(B) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-FFD7A7",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 3 ^ x * 4 ^ y = 4 , 782,969 and x – y = 14 , then x = ?",
+    "options": [
+      "(A) 10",
+      "(B) 11",
+      "(C) 12",
+      "(D) 13",
+      "(E) 14"
+    ],
+    "a": "(E) 14",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-24C614",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x , y , and z are positive real numbers such that x + y - z = 100 , y - z + x = 120 , and z - x + y = 50 , then find the x + y + z value ?",
+    "options": [
+      "(A) 100",
+      "(B) 120",
+      "(C) 150",
+      "(D) 200",
+      "(E) 160"
+    ],
+    "a": "(B) 120",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-EB409E",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the volume of a cube is 3375 cc . find its surface .",
+    "options": [
+      "(A) 1350",
+      "(B) 1150",
+      "(C) 1456",
+      "(D) 1254",
+      "(E) 1489"
+    ],
+    "a": "(A) 1350",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-F73AC0",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if both 5 ^ 2 and 3 ^ 3 are factors of n x ( 2 ^ 5 ) x ( 6 ^ 2 ) x ( 7 ^ 3 ) , what is the smallest possible positive value of n ? .",
+    "options": [
+      "(A) 25",
+      "(B) 27",
+      "(C) 45",
+      "(D) 75",
+      "(E) 125"
+    ],
+    "a": "(D) 75",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-C7F472",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the h . c . f . of two numbers is 23 and the other two factors of their l . c . m . are 13 and 19 . the larger of the two numbers is :",
+    "options": [
+      "(A) 437",
+      "(B) 299",
+      "(C) 322",
+      "(D) 345",
+      "(E) 355"
+    ],
+    "a": "(A) 437",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-44DDC4",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the height of cylinder is 14 cm and its diameter is 10 cm . the volume of the cylinder is :",
+    "options": [
+      "(A) 4400', '",
+      "(B) 2200', '",
+      "(C) 5500', '",
+      "(D) 1100', '",
+      "(E) 3300']"
+    ],
+    "a": "(D) 1100', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-B6C7F7",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the volume of a cube is 343 cc . find its surface .",
+    "options": [
+      "(A) 864",
+      "(B) 556",
+      "(C) 294",
+      "(D) 287",
+      "(E) 267"
+    ],
+    "a": "(C) 294",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-1AD4D9",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x = - 5 and y = 8 , what is the value of 2 ( x - y ) ^ 2 - xy ?",
+    "options": [
+      "(A) 358",
+      "(B) 348",
+      "(C) 368",
+      "(D) 388",
+      "(E) 378"
+    ],
+    "a": "(E) 378",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-FB924F",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "5 x + y = 19 , and x + 3 y = 1 . find the value of 3 x + 2 y",
+    "options": [
+      "(A) 20",
+      "(B) 18",
+      "(C) 11",
+      "(D) 10",
+      "(E) 5"
+    ],
+    "a": "(D) 10",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-C9A56B",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the prime factors ’ number of 48 ?",
+    "options": [
+      "(A) 2",
+      "(B) 3",
+      "(C) 4",
+      "(D) 5",
+      "(E) 6"
+    ],
+    "a": "(D) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-E87B88",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if xy > 0 , 1 / x + 1 / y = 4 , and 1 / xy = 6 , then ( x + y ) / 2 = ?",
+    "options": [
+      "(A) 1 / 25",
+      "(B) 1 / 6",
+      "(C) 1 / 5",
+      "(D) 1 / 3",
+      "(E) 6"
+    ],
+    "a": "(D) 1 / 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-A3D2F9",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "for what values of k will the pair of equations 3 ( 3 x + 4 y ) = 36 and kx + 12 y = 30 does not have a unique solution ?",
+    "options": [
+      "(A) 12",
+      "(B) 9",
+      "(C) 3",
+      "(D) 7.5",
+      "(E) 2.5"
+    ],
+    "a": "(B) 9",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-509FBF",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x and y are positive integers and 25 x = 10 y what is the least possible value of xy ?",
+    "options": [
+      "(A) 14",
+      "(B) 25",
+      "(C) 63",
+      "(D) 84",
+      "(E) 252"
+    ],
+    "a": "(B) 25",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-0830D7",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "solve the equation for x : 8 ( x + y + 2 ) = 8 y - 8",
+    "options": [
+      "(A) - 3",
+      "(B) - 2",
+      "(C) - 1",
+      "(D) 1",
+      "(E) 2"
+    ],
+    "a": "(A) - 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-62C0B2",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the perimeter of one face of a cube is 32 cm . its volume will be :",
+    "options": [
+      "(A) 125 cm 3",
+      "(B) 400 cm 3",
+      "(C) 512 cm 3",
+      "(D) 625 cm 3",
+      "(E) none of these"
+    ],
+    "a": "(C) 512 cm 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-F007BC",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "one millisecond is 0.001 of a second . the costs for a single run of a computer program are $ 1.07 for operating - system overhead , $ 0.023 per millisecond of computer time , and $ 5.35 for the mounting of a data tape . what is the total of these 3 costs for 1 run of a program that requires 1.5 seconds of computer time ?",
+    "options": [
+      "(A) $ 7.15",
+      "(B) $ 8.87",
+      "(C) $ 28.96",
+      "(D) $ 35.57",
+      "(E) $ 40.92"
+    ],
+    "a": "(E) $ 40.92",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-6EDB19",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 4 x + y = 34 , 2 x - y = 20 , for integers of x and y , y ^ 2 = ?",
+    "options": [
+      "(A) 2",
+      "(B) 4",
+      "(C) 0",
+      "(D) 10",
+      "(E) 3"
+    ],
+    "a": "(B) 4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-CF6830",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the sum of mean and median of 17 , 45 , 59 , 113 , 76 , 95 , 59 , 35 , 1236 ?",
+    "options": [
+      "(A) 50.2",
+      "(B) 45.8",
+      "(C) 54.7",
+      "(D) 61.8",
+      "(E) 10.5"
+    ],
+    "a": "(C) 54.7",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-A8356A",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a rectangular room measures 9 meters by 5 meters by 4 meters , what is the volume of the room in cubic centimeters ? ( 1 meter = 100 centimeters )",
+    "options": [
+      "(A) 24,000",
+      "(B) 240,000",
+      "(C) 18 , 000,000",
+      "(D) 24 , 000,000",
+      "(E) 240 , 000,000"
+    ],
+    "a": "(C) 18 , 000,000",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-EF0270",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the value of 3 x ^ 2 − 1.8 x + 0.6 for x = 0.6 ?",
+    "options": [
+      "(A) − 0.3",
+      "(B) 0.6",
+      "(C) 0.3",
+      "(D) 1.08",
+      "(E) 2.46"
+    ],
+    "a": "(B) 0.6",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-E73F31",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many positive integer solutions does the equation 5 x + 10 y = 100 have ?",
+    "options": [
+      "(A) 2",
+      "(B) 33",
+      "(C) 38",
+      "(D) 35",
+      "(E) 14"
+    ],
+    "a": "(A) 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-496B43",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a train covers a distance of 12 km in 10 minutes . if it takes 7 seconds to pass a telegraph post , then the length of the train is",
+    "options": [
+      "(A) 100 m",
+      "(B) 120 m",
+      "(C) 140 m",
+      "(D) 160 m",
+      "(E) 170 cm"
+    ],
+    "a": "(C) 140 m",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-4E6DF6",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x = - 12 / 5 and y = - 6 / 7 , what is the value of the expression - 2 x – y ^ 2 ?",
+    "options": [
+      "(A) 741 / 357",
+      "(B) 456 / 789",
+      "(C) 636 / 735",
+      "(D) 564 / 263",
+      "(E) - 636 / 735"
+    ],
+    "a": "(C) 636 / 735",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-5386C5",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if | x | = 4 x - 1 , then x = ?",
+    "options": [
+      "(A) 3",
+      "(B) 1 / 2",
+      "(C) 1 and 1 / 2",
+      "(D) - 1 / 2",
+      "(E) - 1"
+    ],
+    "a": "(A) 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-8EEE4C",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x and y are integers such that x ^ 2 = 3 y and xy = 36 , then x – y = ?",
+    "options": [
+      "(A) - 30",
+      "(B) - 20",
+      "(C) - 5",
+      "(D) 5",
+      "(E) 0"
+    ],
+    "a": "(E) 0",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-EF3015",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "two trains of equal lengths take 12 sec and 15 sec respectively to cross a telegraph post . if the length of each train be 120 m , in what time will they cross other travelling in opposite direction ?",
+    "options": [
+      "(A) 22",
+      "(B) 13",
+      "(C) 77",
+      "(D) 99",
+      "(E) 21"
+    ],
+    "a": "(B) 13",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-D00AC8",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the function g ( a ) is defined for integers a such that if a is even , g ( a ) = a / 2 and if a is odd , g ( a ) = a + 5 . given that g ( g ( g ( g ( g ( a ) ) ) ) ) = 19 , how many possible values for a would satisfy this equation ?",
+    "options": [
+      "(A) 1",
+      "(B) 5",
+      "(C) 7",
+      "(D) 8",
+      "(E) 11"
+    ],
+    "a": "(D) 8",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-309968",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a and b are both odd prime numbers and a < b , then how many different positive integer factors does 2 ab have ?",
+    "options": [
+      "(A) 3",
+      "(B) 4",
+      "(C) 6",
+      "(D) 8",
+      "(E) 12"
+    ],
+    "a": "(D) 8",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-0243D4",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x , y , and z are positive integers , and 2 x = 5 y = 6 z , then the least possible value of x + y + z is",
+    "options": [
+      "(A) 15",
+      "(B) 26",
+      "(C) 37",
+      "(D) 42",
+      "(E) 60"
+    ],
+    "a": "(B) 26",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-385D33",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "9873 + x = 13800 , then x is ?",
+    "options": [
+      "(A) 3327",
+      "(B) 3237",
+      "(C) 3927",
+      "(D) 2337",
+      "(E) none of these"
+    ],
+    "a": "(C) 3927",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-FB96DF",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many of the positive factors of 42 , 104 and how many common factors are there in numbers ?",
+    "options": [
+      "(A) 4",
+      "(B) 2",
+      "(C) 3",
+      "(D) 5",
+      "(E) 1"
+    ],
+    "a": "(B) 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-41AAC3",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many different positive integers are factors of 125 ?",
+    "options": [
+      "(A) 1",
+      "(B) 2",
+      "(C) 3",
+      "(D) 4",
+      "(E) 5"
+    ],
+    "a": "(B) 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-5586DC",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x and y are positive integers and 20 x = 10 y what is the least possible value of xy ?",
+    "options": [
+      "(A) 14",
+      "(B) 28",
+      "(C) 63",
+      "(D) 84",
+      "(E) 100"
+    ],
+    "a": "(E) 100",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-EF09E5",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in n is a positive integer less than 200 , and 14 n / 60 is an integer , then n has how many different positive prime factors r ?",
+    "options": [
+      "(A) 2",
+      "(B) 3",
+      "(C) 5",
+      "(D) 6",
+      "(E) 8"
+    ],
+    "a": "(B) 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-A9026A",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x / 4 + 24 / x = 5 , what are the values of 3 x - 4 ?",
+    "options": [
+      "(A) 8 and 9",
+      "(B) 20 and 32",
+      "(C) 17 and 19",
+      "(D) 12 and 29",
+      "(E) 17 and 29"
+    ],
+    "a": "(B) 20 and 32",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-279C3E",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x + y = 2 x + z , x - 2 y = 4 z and x + y + z = 21 , what is the value of y / z ?",
+    "options": [
+      "(A) - 4.5 .",
+      "(B) - 2 .",
+      "(C) - 1.7 .",
+      "(D) 3 .",
+      "(E) 6 ."
+    ],
+    "a": "(E) 6 .",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-9611ED",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the volume of a cube is 1331 cc . find its surface .",
+    "options": [
+      "(A) 864",
+      "(B) 726",
+      "(C) 255",
+      "(D) 287",
+      "(E) 267"
+    ],
+    "a": "(B) 726",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-F7949F",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 49 ( 7 ^ x ) = 1 then x =",
+    "options": [
+      "(A) – 2",
+      "(B) – 1",
+      "(C) 0",
+      "(D) 1",
+      "(E) 2"
+    ],
+    "a": "(A) – 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-55152E",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the perimeter of one face of a cube is 20 cm . its volume will be :",
+    "options": [
+      "(A) 125 cm 3",
+      "(B) 400 cm 3",
+      "(C) 250 cm 3",
+      "(D) 625 cm 3",
+      "(E) none of these"
+    ],
+    "a": "(A) 125 cm 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-FE1335",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a = 2 ^ 15 - 625 ^ 3 and a / x is an integer , where x is a positive integer greater than 1 , such that it does not have a factor p such that 1 < p < x , then how many different values for x are possible ?",
+    "options": [
+      "(A) none",
+      "(B) one",
+      "(C) two",
+      "(D) three",
+      "(E) four"
+    ],
+    "a": "(B) one",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-328BD9",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "solve for x and check : - 200 x = 1600",
+    "options": [
+      "(A) 2000",
+      "(B) 2573",
+      "(C) 1600",
+      "(D) 2950",
+      "(E) none of these"
+    ],
+    "a": "(C) 1600",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-70E852",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 16 ^ y = 4 ^ 16 , what is y ?",
+    "options": [
+      "(A) 2",
+      "(B) 4",
+      "(C) 8",
+      "(D) 12",
+      "(E) 16"
+    ],
+    "a": "(C) 8",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-62C751",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if integer k is equal to the sum of all even multiples of 25 between 200 and 600 , what is the greatest prime factor of k ?",
+    "options": [
+      "(A) 5",
+      "(B) 7",
+      "(C) 11",
+      "(D) 13",
+      "(E) 17"
+    ],
+    "a": "(D) 13",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-ECF1D0",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "for how many integer values of n will the value of the expression 4 n + 7 be an integer greater than 1 and less than 60 ?",
+    "options": [
+      "(A) 10",
+      "(B) 15",
+      "(C) 8",
+      "(D) 12",
+      "(E) 20"
+    ],
+    "a": "(B) 15",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-35C005",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x = - 5 / 4 and y = - 3 / 2 , what is the value of the expression - 2 x – y ^ 2 ?",
+    "options": [
+      "(A) 1 / 4",
+      "(B) - 1",
+      "(C) 5 / 4",
+      "(D) 3 / 2",
+      "(E) 3 / 4"
+    ],
+    "a": "(A) 1 / 4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-3180C9",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "which expression is the greatest",
+    "options": [
+      "(A) 3252 / 3257",
+      "(B) 3456 / 3461",
+      "(C) 3591 / 3596",
+      "(D) 3641 / 3656",
+      "(E) 3453 / 3458"
+    ],
+    "a": "(D) 3641 / 3656",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-297D9D",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "set x consists of 10 integers and has median of 30 and a range of 30 . what is the value of the greatest possible integer that can be present in the set ?",
+    "options": [
+      "(A) 32",
+      "(B) 37",
+      "(C) c . 40",
+      "(D) 43",
+      "(E) 50"
+    ],
+    "a": "(E) 50",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-4E9786",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "for how many unique pairs of nonnegative integers { a , b } is the equation a ^ 2 - b ^ 2 = 45 true ?",
+    "options": [
+      "(A) 1",
+      "(B) 3",
+      "(C) 5",
+      "(D) 7",
+      "(E) 9"
+    ],
+    "a": "(B) 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-57A95B",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the radius of a cylinder is 12 m , height 21 m . the lateral surface area of the cylinder is :",
+    "options": [
+      "(A) 1584', '",
+      "(B) 1854', '",
+      "(C) 1458', '",
+      "(D) 1485', '",
+      "(E) none of them']"
+    ],
+    "a": "(A) 1584', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-69A6A9",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many of the positive factors of 19 are not factors of 29 ?",
+    "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) 2",
+      "(D) 3",
+      "(E) 4"
+    ],
+    "a": "(B) 1",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-22769C",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a cylinder with base radius of 8 cm and height of 2 cm is melted to form a cone of height 6 cm . the radius of the cone will be :",
+    "options": [
+      "(A) 8 cm', '",
+      "(B) 9 cm', '",
+      "(C) 10 cm', '",
+      "(D) 11 cm', '",
+      "(E) none']"
+    ],
+    "a": "(A) 8 cm', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-7ED8F7",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the greatest positive integer x such that 3 ^ x is a factor of 9 ^ 7 ?",
+    "options": [
+      "(A) 5",
+      "(B) 14",
+      "(C) 10",
+      "(D) 20",
+      "(E) 30"
+    ],
+    "a": "(B) 14",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-61D7E1",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "0.009 / x = 0.025 . find the value of x",
+    "options": [
+      "(A) 0.0003",
+      "(B) 0.36",
+      "(C) 0.3",
+      "(D) 36",
+      "(E) 90"
+    ],
+    "a": "(C) 0.3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-6B795F",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "solve the equation for x : 8 x - 40 + 2 x = 5 + 10 - x",
+    "options": [
+      "(A) 4",
+      "(B) 10",
+      "(C) 7",
+      "(D) 5",
+      "(E) 3"
+    ],
+    "a": "(D) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-2AF08C",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if - 3 x + 2 y = 28 and 3 x + 6 y = 84 , what is the product of x and y ?",
+    "options": [
+      "(A) 264 .",
+      "(B) 428",
+      "(C) 0",
+      "(D) 462",
+      "(E) 642"
+    ],
+    "a": "(C) 0",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-5A1891",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x + y = 2 and x 2 y 3 + y 2 x 3 = 32 , what is the value of xy ?",
+    "options": [
+      "(A) 1",
+      "(B) 2",
+      "(C) 3",
+      "(D) 4",
+      "(E) 5"
+    ],
+    "a": "(D) 4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-32F71F",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the class mean score on a test was 60 , and the standard deviation was 5 . if jack ' s score was within 2 standard deviations of the mean , what is the lowest score he could have received ?",
+    "options": [
+      "(A) 30",
+      "(B) 31",
+      "(C) 45",
+      "(D) 40",
+      "(E) 89"
+    ],
+    "a": "(D) 40",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-C19A21",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "each factor of 210 is inscribed on its own plastic ball , and all of the balls are placed in a jar . if a ball is randomly selected from the jar , what is the probability that the ball is inscribed with a multiple of 45 ?",
+    "options": [
+      "(A) 1 / 16",
+      "(B) 5 / 42",
+      "(C) 1 / 8",
+      "(D) 3 / 16",
+      "(E) 1 / 4"
+    ],
+    "a": "(B) 5 / 42",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-585EB5",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "fog + fog + fog + fog = 1464 . if f , o and g are digits in a 3 - digit number in the preceding equation the f + o + g = ?",
+    "options": [
+      "(A) 11",
+      "(B) 12",
+      "(C) 13",
+      "(D) 14",
+      "(E) 15"
+    ],
+    "a": "(E) 15",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-8BA71D",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 2 ^ 4 , 3 ^ 3 , and 10 ^ 3 are factors of the product of 1,452 and w , where w is a positive integer , what is the smallest possible value of w ?",
+    "options": [
+      "(A) 198",
+      "(B) 288",
+      "(C) 363",
+      "(D) 360",
+      "(E) 484"
+    ],
+    "a": "(D) 360",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-AEB3BA",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "after an ice began to melt out from the freezer , in the first hour lost 3 / 4 , in the second hour lost 3 / 4 of its remaining . if after two hours , the volume is 0.25 cubic inches , what is the original volume of the cubic ice , in cubic inches ?",
+    "options": [
+      "(A) 2.5",
+      "(B) 3.0",
+      "(C) 4.0",
+      "(D) 6.5",
+      "(E) 8.0"
+    ],
+    "a": "(C) 4.0",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-4B341E",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if { x } is the product of all even integers from 1 to x inclusive , what is the greatest prime factor of { 26 } + { 24 } ?",
+    "options": [
+      "(A) 23",
+      "(B) 20",
+      "(C) 27",
+      "(D) 5",
+      "(E) 2"
+    ],
+    "a": "(C) 27",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-62E000",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x is the median of the set { 9 / 2 , 10 / 3 , 27 / 9 , 21 / 5 , x } , x could be",
+    "options": [
+      "(A) 16 / 5",
+      "(B) 17 / 5",
+      "(C) 28 / 7",
+      "(D) 30 / 7",
+      "(E) 31 / 7"
+    ],
+    "a": "(C) 28 / 7",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-6C7B34",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "x , a , z , and b are single digit positive integers . x = 1 / 8 a . z = 1 / 8 b . ( 10 a + b ) – ( 10 x + z ) could not equal",
+    "options": [
+      "(A) 28",
+      "(B) 35",
+      "(C) 49",
+      "(D) 63",
+      "(E) 55"
+    ],
+    "a": "(E) 55",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-A7FDFE",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many integers from 1 to 100 ( both inclusive ) have odd number of factors ?",
+    "options": [
+      "(A) 7",
+      "(B) 8",
+      "(C) 9",
+      "(D) 10",
+      "(E) greater than 10"
+    ],
+    "a": "(D) 10",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-2A0B4D",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "right triangle abc is the base of the prism in the figure above . if ab = ac = √ 2 and the height of the prism is 3 , what is the volume of the prism ?",
+    "options": [
+      "(A) 1', '",
+      "(B) 3 / 2', '",
+      "(C) 2', '",
+      "(D) 3', '",
+      "(E) 6']"
+    ],
+    "a": "(D) 3', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-ADB3A2",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "3 people have $ 28 , $ 72 , and $ 98 , respectively . if they pool their money then redistribute it among them , what is the maximum value for the median amount of money ?",
+    "options": [
+      "(A) $ 72",
+      "(B) $ 85",
+      "(C) $ 99",
+      "(D) $ 101",
+      "(E) $ 202"
+    ],
+    "a": "(C) $ 99",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-7165BC",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "solve the equation for x : 2 x - 21 + 3 x = 4 + 9 - x",
+    "options": [
+      "(A) 4",
+      "(B) 5",
+      "(C) 5.6",
+      "(D) 9.2",
+      "(E) 3.1"
+    ],
+    "a": "(C) 5.6",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-184AB8",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "for the positive integers x , x + 2 , x + 4 , x + 7 , and x + 32 , the mean is how much greater than the median ?",
+    "options": [
+      "(A) 0",
+      "(B) 1",
+      "(C) 2",
+      "(D) 4",
+      "(E) 5"
+    ],
+    "a": "(E) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-6E9073",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 4 x = 6 y = z , what is x + y , in terms of z ?",
+    "options": [
+      "(A) z / 2",
+      "(B) 5 z / 12",
+      "(C) z / 3",
+      "(D) 3 z / 5",
+      "(E) z / 9"
+    ],
+    "a": "(B) 5 z / 12",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-7AFC76",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the arithmetic mean and standard deviation of a certain normal distribution are 17.5 and 2.5 , respectively . what value is exactly 2 standard deviations less than the mean ?",
+    "options": [
+      "(A) 10.5",
+      "(B) 11",
+      "(C) 11.5",
+      "(D) 12",
+      "(E) 12.5"
+    ],
+    "a": "(E) 12.5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-370BA9",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a = { 17 , 27 , 31 , 53 , 61 } , what is the sum of mean and median of the numbers in a ?",
+    "options": [
+      "(A) 69",
+      "(B) 75",
+      "(C) 82",
+      "(D) 91",
+      "(E) 56"
+    ],
+    "a": "(A) 69",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-8AA897",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the standard deviation of a normal distribution of data is 2 , and 3 standard deviations below the mean is greater than 45 . what is a possible value for the mean of the distribution ?",
+    "options": [
+      "(A) 52",
+      "(B) 47",
+      "(C) 48",
+      "(D) 49",
+      "(E) 50"
+    ],
+    "a": "(A) 52",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-A6E850",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if x , y , and z are positive real numbers such that x + y - z = 62 , y - z + x = 82 , and z - x + y = 100 , then find the x + y + z value ?",
+    "options": [
+      "(A) 80",
+      "(B) 91",
+      "(C) 62",
+      "(D) 74",
+      "(E) 82"
+    ],
+    "a": "(E) 82",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-A02085",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "two cars start from the opposite places of a main road , 150 km apart . first car runs for 30 km and takes a right turn and then runs 15 km . it then turns left and then runs for another 25 km and then takes the direction back to reach the main road . in the mean time , due to minor break down the other car has run only 35 km along the main road . what would be the distance between two cars at this point ?",
+    "options": [
+      "(A) 65",
+      "(B) 38",
+      "(C) 60",
+      "(D) 28",
+      "(E) 21"
+    ],
+    "a": "(C) 60",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-0BFBF8",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a volume of 10940 l water is in a container of sphere . how many hemisphere of volume 4 l each will be required to transfer all the water into the small hemispheres ?",
+    "options": [
+      "(A) 2812",
+      "(B) 8231",
+      "(C) 2734",
+      "(D) 2735",
+      "(E) 4254"
+    ],
+    "a": "(D) 2735",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-895FB0",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the radius of a cone is 10 m , height 21 m . the volume of the cone is :",
+    "options": [
+      "(A) 2200', '",
+      "(B) 1100', '",
+      "(C) 5500', '",
+      "(D) 3300', '",
+      "(E) 1050']"
+    ],
+    "a": "(A) 2200', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-MEN-8A48E5",
+    "grade": "Class 8",
+    "chapter": "Mensuration",
+    "subtopic": "Surface Area & Volume",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a rectangular room measures 10 meters by 5 meters by 4 meters , what is the volume of the room in cubic centimeters ? ( 1 meter = 100 centimeters )",
+    "options": [
+      "(A) 24,000",
+      "(B) 240,000",
+      "(C) 2 , 400,000",
+      "(D) 200 , 000,000",
+      "(E) 240 , 000,000"
+    ],
+    "a": "(D) 200 , 000,000",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-CB7F8A",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Probability & Tally",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a train covers a distance of 14 km in 10 min . if it takes 6 sec to pass a telegraph post , then the length of the train is ?",
+    "options": [
+      "(A) m",
+      "(B) m",
+      "(C) m",
+      "(D) m",
+      "(E) m"
+    ],
+    "a": "(C) m",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-48EBA4",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if ( m - 8 ) is a factor of m ^ 2 - km - 24 , then k =",
+    "options": [
+      "(A) 3",
+      "(B) 5",
+      "(C) 6",
+      "(D) 11",
+      "(E) 16"
+    ],
+    "a": "(B) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-568C7C",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if m = 3 ^ n , what is the greatest value of n for which m is a factor of 25 !",
+    "options": [
+      "(A) 8",
+      "(B) 10",
+      "(C) 12",
+      "(D) 14",
+      "(E) 16"
+    ],
+    "a": "(B) 10",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-77EE19",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find the value of x , y by solving the below equations x + y = 15 x - y = 5",
+    "options": [
+      "(A) 10 , 5",
+      "(B) 8 , 7",
+      "(C) 9 , 6",
+      "(D) 11 , 4",
+      "(E) 12 , 3"
+    ],
+    "a": "(A) 10 , 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-5A64E8",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many of the positive factors of 56 , 96 and how many common factors are there in numbers ?",
+    "options": [
+      "(A) 2",
+      "(B) 4",
+      "(C) 3",
+      "(D) 5",
+      "(E) 1"
+    ],
+    "a": "(C) 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-D2FC17",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the h . c . f . of two numbers is 23 and the other two factors of their l . c . m . are 13 and 17 . the larger of the two numbers is :",
+    "options": [
+      "(A) 276",
+      "(B) 299",
+      "(C) 391",
+      "(D) 345",
+      "(E) 355"
+    ],
+    "a": "(C) 391",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-96A343",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a factory produces 4340 toys per week . if the workers at this factory work 2 days a week and if these workers make the same number of toys everyday , how many toys are produced each day ?",
+    "options": [
+      "(A) 1375 toys",
+      "(B) 2170 toys",
+      "(C) 2375 toys",
+      "(D) 2175 toys",
+      "(E) 5375 toys"
+    ],
+    "a": "(B) 2170 toys",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-DAT-CD394A",
+    "grade": "Class 8",
+    "chapter": "Data Handling",
+    "subtopic": "Mean, Median & Mode",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the mean of 50 observations was 36 . it was found later that an observation 34 was wrongly taken as 23 . the corrected new mean is :",
+    "options": [
+      "(A) 36.0",
+      "(B) 36.5",
+      "(C) 36.24",
+      "(D) 36.12",
+      "(E) 36.22"
+    ],
+    "a": "(E) 36.22",
+    "verified": false
+  },
+  {
+    "qid": "MP-G08-ALG-41F9C7",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Expressions & Simplification",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the h . c . f . of two numbers is 40 and the other two factors of their l . c . m . are 11 and 15 . the larger of the two numbers is :",
+    "options": [
+      "(A) 276",
+      "(B) 600",
+      "(C) 699",
+      "(D) 722",
+      "(E) 745"
+    ],
+    "a": "(B) 600",
+    "verified": false
   }
 ]

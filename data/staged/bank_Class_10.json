@@ -93,5 +93,25 @@
     "a": "(C) 5\\sqrt{2}",
     "verified": false,
     "qid": "MP-G10-ALG-6C9D32"
+  },
+  {
+    "qid": "MP-G10-ALG-D4EF3B",
+    "grade": "Class 10",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in the quadratic equation ax 2 - x - 12 = 0 , if the sum of two roots is 1 , what is the product of the two roots ?",
+    "options": [
+      "(A) - 12",
+      "(B) - 6",
+      "(C) 12",
+      "(D) 6",
+      "(E) 24"
+    ],
+    "a": "(A) - 12",
+    "verified": false
   }
 ]

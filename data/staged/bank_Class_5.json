@@ -610,5 +610,645 @@
     ],
     "a": "(D) 52 cm', '",
     "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-CE64A5",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "square p is inscribed in circle q . if the perimeter of p is 40 , what is the circumference of q ?",
+    "options": [
+      "(A) 11 √ 2 π', '",
+      "(B) 10 √ 2 π', '",
+      "(C) 9 √ 2 π', '",
+      "(D) 8 √ 2 π', '",
+      "(E) 7 √ 2 π']"
+    ],
+    "a": "(B) 10 √ 2 π', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-202B06",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find the perimeter and area of the rectangle of length 15 cm and breadth 11 cm .",
+    "options": [
+      "(A) 71 cm 2",
+      "(B) 121 cm 2",
+      "(C) 165 cm 2",
+      "(D) 171 cm 2",
+      "(E) 221 cm 2"
+    ],
+    "a": "(C) 165 cm 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-5AAB1E",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 21 / 22 = 0 . 95.45 , what is the 57 th digit to the right of the decimal point of the fraction ?",
+    "options": [
+      "(A) 1",
+      "(B) 4",
+      "(C) 5",
+      "(D) 7",
+      "(E) 9"
+    ],
+    "a": "(B) 4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-B34121",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if 525 / 999 = 0.525 , what is the 81 st digit to the right of the decimal point in the decimal equivalent of the fraction ?",
+    "options": [
+      "(A) - 1",
+      "(B) 0",
+      "(C) 3",
+      "(D) 4",
+      "(E) 5"
+    ],
+    "a": "(E) 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-2C43EB",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find the perimeter of a triangle with sides measuring 5 centimeters , 20 centimeters and 30 centimeters .",
+    "options": [
+      "(A) 30 cm",
+      "(B) 40 cm",
+      "(C) 50 cm",
+      "(D) 55 cm",
+      "(E) 60 cm"
+    ],
+    "a": "(D) 55 cm",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-878649",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the decimal 0.1 is how many times greater than the decimal ( 0.01 ) ^ 5 ?",
+    "options": [
+      "(A) 10 ^ 6",
+      "(B) 10 ^ 7",
+      "(C) 10 ^ 8",
+      "(D) 10 ^ 9",
+      "(E) 10 ^ 10"
+    ],
+    "a": "(D) 10 ^ 9",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-1C5C42",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find the perimeter and area of the rectangle of length 17 cm and breadth 13 cm .",
+    "options": [
+      "(A) 221 cm 2",
+      "(B) 211 cm 2",
+      "(C) 231 cm 2",
+      "(D) 236 cm 2",
+      "(E) 241 cm 2"
+    ],
+    "a": "(A) 221 cm 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-GEO-0FB481",
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the angle between the hands of a clock when time is 16 : 40 ?",
+    "options": [
+      "(A) 625 deg",
+      "(B) 420 deg",
+      "(C) 145 deg",
+      "(D) 150 deg",
+      "(E) 300 deg"
+    ],
+    "a": "(B) 420 deg",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-66E1A0",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the 99 th digit after the decimal point in the decimal expansion of 2 / 9 + 3 / 11 ?",
+    "options": [
+      "(A) 1",
+      "(B) 2",
+      "(C) 4",
+      "(D) 7",
+      "(E) 9"
+    ],
+    "a": "(C) 4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-61A42B",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the 20 th digit to the right of the decimal point in the decimal expansion of 1 / 37 ?",
+    "options": [
+      "(A) 0",
+      "(B) 2",
+      "(C) 4",
+      "(D) 7",
+      "(E) 9"
+    ],
+    "a": "(B) 2",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-FF5310",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "find the perimeter and area of a square of side 9 cm .",
+    "options": [
+      "(A) 36",
+      "(B) 49",
+      "(C) 64",
+      "(D) 81",
+      "(E) 100"
+    ],
+    "a": "(D) 81",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-1C02A6",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the length of a side of a hexagon is 5 inches . what is the perimeter ?",
+    "options": [
+      "(A) 116",
+      "(B) 25",
+      "(C) 30",
+      "(D) 24",
+      "(E) 15"
+    ],
+    "a": "(C) 30",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-D20E50",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the sector of a circle has radius of 21 cm and central angle 130 o . find its perimeter ?",
+    "options": [
+      "(A) 89.7",
+      "(B) 91.4",
+      "(C) 91.7",
+      "(D) 91.3",
+      "(E) 91.1"
+    ],
+    "a": "(A) 89.7",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-7DE794",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the radius of a semi circle is 4.8 cm then its perimeter is ?",
+    "options": [
+      "(A) 32.51",
+      "(B) 32.4",
+      "(C) 32.1",
+      "(D) 32.92",
+      "(E) 24.69"
+    ],
+    "a": "(E) 24.69",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-FBB261",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the perimeter of a semi circle is 113 cm then the radius is ?",
+    "options": [
+      "(A) 17",
+      "(B) 28",
+      "(C) 19",
+      "(D) 11",
+      "(E) 22"
+    ],
+    "a": "(E) 22",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-GEO-B9AEBE",
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the angle between the hands of a clock when time is 8 : 40 ?",
+    "options": [
+      "(A) 65 deg",
+      "(B) 75 deg",
+      "(C) 45 deg",
+      "(D) 15 deg",
+      "(E) 100 deg"
+    ],
+    "a": "(E) 100 deg",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-GEO-E1B203",
+    "grade": "Class 5",
+    "chapter": "Geometry",
+    "subtopic": "Lines, Angles & Triangles",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the angle between the hands of a clock when time is 8 : 20 ?",
+    "options": [
+      "(A) 65 deg",
+      "(B) 75 deg",
+      "(C) 50 deg",
+      "(D) 15 deg",
+      "(E) 30 deg"
+    ],
+    "a": "(C) 50 deg",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-5D7EDE",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the sector of a circle has radius of 21 cm and central angle 144 o . find its perimeter ?",
+    "options": [
+      "(A) 80 cm",
+      "(B) 82 cm",
+      "(C) 90 cm",
+      "(D) 94.8 cm",
+      "(E) 95 cm"
+    ],
+    "a": "(D) 94.8 cm",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-FE5646",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the perimeter of a triangle with sides 7 and 5 that has the maximum possible area ?",
+    "options": [
+      "(A) 12 + √ 7', '",
+      "(B) 12 + 4 √ 7', '",
+      "(C) 12 + √ 47', '",
+      "(D) 12 + 4 √ 47', '",
+      "(E) 12 + √ 74']"
+    ],
+    "a": "(E) 12 + √ 74']",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-B87135",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the sector of a circle has radius of 21 cm and central angle 270 o . find its perimeter ?",
+    "options": [
+      "(A) 145 cm",
+      "(B) 135 cm",
+      "(C) 121 cm",
+      "(D) 141 cm",
+      "(E) 151 cm"
+    ],
+    "a": "(D) 141 cm",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-355810",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "what is the 36 th digit to the right of the decimal point in the decimal expansion of 1 / 37 ?",
+    "options": [
+      "(A) 0",
+      "(B) 2",
+      "(C) 4",
+      "(D) 7",
+      "(E) 9"
+    ],
+    "a": "(D) 7",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-54C35F",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Equivalent & Comparing",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a corporation , 50 percent of the male employees and 40 percent of the female employees are at least 35 years old . if 42 percent of all the employees are at least 35 years old , what fraction of the employees in the corporation are females ?",
+    "options": [
+      "(A) 3 / 5",
+      "(B) 2 / 3",
+      "(C) 3 / 4",
+      "(D) 4 / 5",
+      "(E) 5 / 6"
+    ],
+    "a": "(D) 4 / 5",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-FA4734",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "square a is inscribed in circle b . if the perimeter of a is 32 , what is the circumference of b ?",
+    "options": [
+      "(A) 6 √ 2 π', '",
+      "(B) 4 √ 2 π', '",
+      "(C) 8 √ 2 π', '",
+      "(D) 7 √ 2 π', '",
+      "(E) 5']"
+    ],
+    "a": "(C) 8 √ 2 π', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-C1395B",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if the perimeter of a rectangular garden is 600 m , its length when its breadth is 200 m is ?",
+    "options": [
+      "(A) 299 m",
+      "(B) 777 m",
+      "(C) 200 m",
+      "(D) 100 m",
+      "(E) 128 m"
+    ],
+    "a": "(D) 100 m",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-4AA453",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "rounded to 3 decimal places , 1.003 ^ 4 =",
+    "options": [
+      "(A) 1.004",
+      "(B) 1.006",
+      "(C) 1.008",
+      "(D) 1.012",
+      "(E) 1.016"
+    ],
+    "a": "(D) 1.012",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-982DE8",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the sector of a circle has radius of 21 cm and central angle 180 o . find its perimeter ?",
+    "options": [
+      "(A) 91.5",
+      "(B) 92",
+      "(C) 108",
+      "(D) 94",
+      "(E) 95"
+    ],
+    "a": "(C) 108",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-MEN-36F86F",
+    "grade": "Class 5",
+    "chapter": "Mensuration",
+    "subtopic": "Perimeter & Area",
+    "level": "Foundation",
+    "bloom": "Understand",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a rectangular mat has an area of 120 sq . metres and perimeter of 46 m . the length of its diagonal is :",
+    "options": [
+      "(A) 19 m', '",
+      "(B) 17 m', '",
+      "(C) 15 m', '",
+      "(D) 16 m', '",
+      "(E) 20 m']"
+    ],
+    "a": "(B) 17 m', '",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-96EC47",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the average height of 35 boys in a class was calculated as 180 cm . it has later found that the height of one of the boys in the class was wrongly written as 166 cm whereas his actual height was 106 cm . find the actual average height of the boys in the class ( round off your answer to two decimal places ) .",
+    "options": [
+      "(A) 178.89 cm",
+      "(B) 178.29 cm",
+      "(C) 178.79 cm",
+      "(D) 177.89 cm",
+      "(E) 178.69 cm"
+    ],
+    "a": "(B) 178.29 cm",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-CF6E74",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "how many digits will be there to the right of the decimal point in the product of 95 and . 02554 ?",
+    "options": [
+      "(A) 6",
+      "(B) 7",
+      "(C) 4",
+      "(D) 5",
+      "(E) 8"
+    ],
+    "a": "(C) 4",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-C92BD8",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Equivalent & Comparing",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in a graduate physics course , 70 percent of the students are male and 30 percent of the students are married . if one - sevenths of the male students are married , what fraction of the female students is single ?",
+    "options": [
+      "(A) 1 / 3",
+      "(B) 1 / 7",
+      "(C) 1 / 2",
+      "(D) 2 / 3",
+      "(E) 5 / 7"
+    ],
+    "a": "(A) 1 / 3",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-D0887A",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if a number p is prime , and 2 p + 5 = q , where q is also prime , then the decimal expansion of 1 / q will produce a decimal with q - 1 digits . if this method produces a decimal with 166 digits , what is the units digit of the product of p and q ?",
+    "options": [
+      "(A) 1",
+      "(B) 3",
+      "(C) 5",
+      "(D) 7",
+      "(E) 9"
+    ],
+    "a": "(A) 1",
+    "verified": false
+  },
+  {
+    "qid": "MP-G05-FRC-B36584",
+    "grade": "Class 5",
+    "chapter": "Fractions & Decimals",
+    "subtopic": "Decimal Conversions",
+    "level": "HOTS / Olympiad",
+    "bloom": "Analyze",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "let a , b , c be distinct digits . consider a two - digit number ‘ ab ’ and a 3 - digit number ‘ ccb ’ , both defined under the usual decimal number system , if ( ab ) 2 = ccb > 300 , then the value of b is",
+    "options": [
+      "(A) 1",
+      "(B) 0",
+      "(C) 5",
+      "(D) 6",
+      "(E) 7"
+    ],
+    "a": "(A) 1",
+    "verified": false
   }
 ]
