@@ -9859,5 +9859,140 @@
     ],
     "a": "(B) 600",
     "verified": false
+  },
+  {
+    "qid": "MP-G08-NUM-510EA3",
+    "grade": "Class 8",
+    "chapter": "Number System",
+    "subtopic": "Integers & Number Line",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "Short Answer",
+    "portal": "www.mathperfect.in",
+    "q": "Tobias is buying a new pair of shoes that costs $95. He has been saving up his money each month for the past three months. He gets a $5 allowance a month. He also mows lawns and shovels driveways. He charges $15 to mow a lawn and $7 to shovel. After buying the shoes, he has $15 in change. If he mows 4 lawns, how many driveways did he shovel?",
+    "options": [],
+    "a": "5",
+    "solution": "",
+    "verified": true
+  },
+  {
+    "qid": "MP-G08-ALG-A059B9",
+    "grade": "Class 8",
+    "chapter": "Algebra & Equations",
+    "subtopic": "Linear Equations",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "Word Problem",
+    "portal": "www.mathperfect.in",
+    "q": "Randy has 60 mango trees on his farm. He also has 5 less than half as many coconut trees as mango trees. How many trees does Randy have in all on his farm?",
+    "options": [],
+    "a": "85",
+    "solution": "",
+    "verified": true
+  },
+  {
+    "qid": "MP-G08-PCT-F2F29B",
+    "grade": "Class 8",
+    "chapter": "Percentage, Profit & Loss",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "the profit obtained by selling an article for rs . 57 is the same as the loss obtained by selling it for rs . 43 . what is the cost price of the article ?",
+    "options": [
+      "(A) rs . 40",
+      "(B) rs . 50",
+      "(C) rs . 49",
+      "(D) rs . 59",
+      "(E) none of these"
+    ],
+    "a": "(B)",
+    "solution": "",
+    "verified": true
+  },
+  {
+    "qid": "MP-G08-PCT-F936B0",
+    "grade": "Class 8",
+    "chapter": "Percentage, Profit & Loss",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "in 2008 , the profits of company n were 8 percent of revenues . in 2009 , the revenues of company n fell by 20 percent , but profits were 15 percent of revenues . the profits in 2009 were what percent of the profits in 2008 ?",
+    "options": [
+      "(A) 150 %",
+      "(B) 105 %",
+      "(C) 120 %",
+      "(D) 124.2 %",
+      "(E) 138 %"
+    ],
+    "a": "(A)",
+    "solution": "",
+    "verified": true
+  },
+  {
+    "qid": "MP-G08-PCT-2374BF",
+    "grade": "Class 8",
+    "chapter": "Percentage, Profit & Loss",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "if the cost price is 96 % of sp then what is the profit %",
+    "options": [
+      "(A) 4.07 %",
+      "(B) 4 %",
+      "(C) 4.7 %",
+      "(D) 4.17 %",
+      "(E) 4.27 %"
+    ],
+    "a": "(D)",
+    "solution": "",
+    "verified": true
+  },
+  {
+    "qid": "MP-G08-RAT-2741B5",
+    "grade": "Class 8",
+    "chapter": "Ratio & Proportion",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a car gets 27 miles to the gallon . if it is modified to use a solar panel , it will use only 75 percent as much fuel as it does now . if the fuel tank holds 14 gallons , how many more miles will the car be able to travel , per full tank of fuel , after it has been modified ?",
+    "options": [
+      "(A) 120",
+      "(B) 126",
+      "(C) 132",
+      "(D) 138",
+      "(E) 144"
+    ],
+    "a": "(B)",
+    "solution": "",
+    "verified": true
+  },
+  {
+    "qid": "MP-G08-RAT-36B104",
+    "grade": "Class 8",
+    "chapter": "Ratio & Proportion",
+    "subtopic": "Place Value & Rounding",
+    "level": "Standard",
+    "bloom": "Apply",
+    "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
+    "q": "a fort had provision of food for 150 men for 45 days . after 10 days , 25 men left the fort . the number of days for which the remaining food will last , is :",
+    "options": [
+      "(A) 34",
+      "(B) 387",
+      "(C) 42",
+      "(D) 28",
+      "(E) 71"
+    ],
+    "a": "(C)",
+    "solution": "",
+    "verified": true
   }
 ]

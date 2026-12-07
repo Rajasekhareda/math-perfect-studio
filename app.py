@@ -313,7 +313,7 @@ with st.sidebar:
                     data=f.read(),
                     file_name="visitors_log.xlsx",
                     mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                    use_container_width=True
+                    width="stretch"
                 )
     elif admin_pwd:
         st.error("Invalid Webmaster Password")
@@ -341,7 +341,145 @@ def format_math_html(text):
         return ""
     return text.replace("\n", "<br>")
 
+
+def _mp_format_math_html(raw: str) -> str:
+    import html, re
+    if not raw:
+        return ""
+    s = html.unescape(str(raw))
+
+    def _inner_text(fragment: str) -> str:
+        t = re.sub(r"<[^>]+>", " ", fragment)
+        return re.sub(r"\s+", " ", t).strip()
+
+    def _two_children(fragment: str):
+        # Extract top-level child elements inside a MathML tag
+        children = []
+        depth = 0
+        start = None
+        tag_pat = re.compile(r"<(/?)([a-zA-Z0-9]+)([^>]*)>")
+        for m in tag_pat.finditer(fragment):
+            is_close = bool(m.group(1))
+            tname = m.group(2).lower()
+            attrs = m.group(3)
+            self_close = attrs.rstrip().endswith("/")
+            if tname in ("math", "semantics", "annotation", "annotation-xml"):
+                continue
+            if not is_close and not self_close:
+                if depth == 0:
+                    start = m.start()
+                depth += 1
+            elif is_close:
+                depth -= 1
+                if depth == 0 and start is not None:
+                    children.append(fragment[start : m.end()])
+                    start = None
+        if len(children) >= 2:
+            return children[0], children[1]
+        # Fallback to leaf tokens if nested structure wasn't matched
+        leaves = re.findall(r"<(?:mn|mi|mo|mtext)[^>]*>(.*?)</(?:mn|mi|mo|mtext)>", fragment, flags=re.S | re.I)
+        if len(leaves) >= 2:
+            return leaves[0], leaves[1]
+        return None, None
+
+    # Iteratively convert innermost MathML fractions, superscripts, subscripts, and roots
+    for _ in range(8):
+        changed = False
+
+        def _sub_frac(m):
+            nonlocal changed
+            c1, c2 = _two_children(m.group(1))
+            if c1 is not None and c2 is not None:
+                changed = True
+                num = _mp_format_math_html(c1)
+                den = _mp_format_math_html(c2)
+                return (
+                    f"<span style='display:inline-block;vertical-align:middle;text-align:center;line-height:1.15;margin:0 2px;'>"
+                    f"<span style='display:block;border-bottom:1px solid #111;padding:0 4px;'>{num}</span>"
+                    f"<span style='display:block;padding:0 4px;'>{den}</span>"
+                    f"</span>"
+                )
+            return m.group(0)
+
+        s_next = re.sub(r"<mfrac[^>]*>((?:(?!<mfrac).)*?)</mfrac>", _sub_frac, s, flags=re.S | re.I)
+        if s_next != s:
+            s = s_next
+
+        def _sub_sup(m):
+            nonlocal changed
+            c1, c2 = _two_children(m.group(1))
+            if c1 is not None and c2 is not None:
+                changed = True
+                base = _mp_format_math_html(c1)
+                exp = _mp_format_math_html(c2)
+                return f"{base}<sup style='font-size:72%;line-height:0;'>{exp}</sup>"
+            return m.group(0)
+
+        s_next = re.sub(r"<msup[^>]*>((?:(?!<msup).)*?)</msup>", _sub_sup, s, flags=re.S | re.I)
+        if s_next != s:
+            s = s_next
+
+        def _sub_sub(m):
+            nonlocal changed
+            c1, c2 = _two_children(m.group(1))
+            if c1 is not None and c2 is not None:
+                changed = True
+                base = _mp_format_math_html(c1)
+                sub = _mp_format_math_html(c2)
+                return f"{base}<sub style='font-size:72%;line-height:0;'>{sub}</sub>"
+            return m.group(0)
+
+        s_next = re.sub(r"<msub[^>]*>((?:(?!<msub).)*?)</msub>", _sub_sub, s, flags=re.S | re.I)
+        if s_next != s:
+            s = s_next
+
+        def _sub_sqrt(m):
+            nonlocal changed
+            changed = True
+            rad = _mp_format_math_html(m.group(1))
+            return f"&#8730;(<span style='border-top:1px solid #111;padding:0 2px;'>{rad}</span>)"
+
+        s_next = re.sub(r"<msqrt[^>]*>((?:(?!<msqrt).)*?)</msqrt>", _sub_sqrt, s, flags=re.S | re.I)
+        if s_next != s:
+            s = s_next
+
+        if not changed:
+            break
+
+    # Convert LaTeX fractions/roots if mixed in
+    for _ in range(4):
+        s = re.sub(
+            r"\\[dt]?frac\s*\{([^{}]+)\}\s*\{([^{}]+)\}",
+            lambda m: (
+                f"<span style='display:inline-block;vertical-align:middle;text-align:center;line-height:1.15;margin:0 2px;'>"
+                f"<span style='display:block;border-bottom:1px solid #111;padding:0 4px;'>{m.group(1).strip()}</span>"
+                f"<span style='display:block;padding:0 4px;'>{m.group(2).strip()}</span>"
+                f"</span>"
+            ),
+            s,
+        )
+    s = re.sub(r"\\sqrt\s*\{([^{}]+)\}", r"&#8730;(\1)", s)
+
+    # Strip outer MathML wrapper/layout tags while keeping HTML formatting tags
+    s = re.sub(r"</?(?:math|semantics|mrow|mstyle|mpadded|menclose|mfenced)[^>]*>", "", s, flags=re.I)
+    s = re.sub(r"</?(?:mi|mn|mo|mtext)[^>]*>", "", s, flags=re.I)
+
+    for k, v in {
+        r"\times": "&times;",
+        r"\div": "&divide;",
+        r"\pm": "&plusmn;",
+        r"\leq": "&le;",
+        r"\geq": "&ge;",
+        r"\neq": "&ne;",
+        r"\pi": "&pi;",
+        "$$": "",
+        "$": "",
+    }.items():
+        s = s.replace(k, v)
+    return s
+
 def render_mathjax_pdf(html_content: str, footer_text: str) -> bytes:
+    html_content = _mp_format_math_html(html_content)
     """Executes MathJax and renders A4 PDF with a repeating gray footer on every page."""
     safe_footer = sanitize_html_input(footer_text, 150)
     footer_template = f"""
@@ -377,14 +515,82 @@ def render_mathjax_pdf(html_content: str, footer_text: str) -> bytes:
 
 @st.cache_data
 def load_data():
-    df = pd.read_parquet(os.path.join(BASE_DIR, "numina_filtered.parquet")).copy()
+    import glob, json
+    parquet_path = os.path.join(BASE_DIR, "numina_filtered.parquet")
+    if os.path.exists(parquet_path):
+        df = pd.read_parquet(parquet_path).copy()
+        if 'problem' in df.columns and 'solution' in df.columns:
+            df = df[df['problem'].apply(is_english_ascii) & df['solution'].apply(is_english_ascii)].reset_index(drop=True)
+        df["id"] = df.index + 1
+        if 'Grade' not in df.columns:
+            df["Grade"] = df["grade"].astype(str) if 'grade' in df.columns else df.apply(classify_grade, axis=1)
+        if 'Topic' not in df.columns:
+            if 'chapter' in df.columns:
+                df["Topic"] = df["chapter"].astype(str)
+            elif 'problem' in df.columns:
+                df["Topic"] = df["problem"].apply(classify_topic)
+            else:
+                df["Topic"] = "General"
+        return df
+
+    rows = []
+    seen_q = set()
+    json_files = sorted(glob.glob(os.path.join(BASE_DIR, "data", "mathperfect_final", "*.json"))) + \
+                 sorted(glob.glob(os.path.join(BASE_DIR, "data", "staged", "*.json")))
+    for p in json_files:
+        try:
+            with open(p, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, list):
+                for r in data:
+                    q_txt = str(r.get("q") or r.get("problem") or "").strip()
+                    if not q_txt or q_txt in seen_q:
+                        continue
+                    seen_q.add(q_txt)
+                    opts = r.get("options", [])
+                    opt_block = ("\n" + "\n".join(opts)) if opts else ""
+                    ans_txt = str(r.get("a") or r.get("answer") or "").strip()
+                    sol_txt = str(r.get("solution") or "").strip()
+                    full_sol = f"Answer: {ans_txt}" + (f"\n\n{sol_txt}" if sol_txt else "")
+                    rows.append({
+                        "qid": r.get("qid", ""),
+                        "problem": q_txt + opt_block,
+                        "solution": full_sol,
+                        "Grade": str(r.get("grade", "Class 6")),
+                        "Topic": str(r.get("chapter", "Number System")),
+                        "Subtopic": str(r.get("subtopic", "")),
+                        "Level": str(r.get("level", "Standard")),
+                    })
+        except Exception:
+            pass
+
+    if not rows:
+        rows = [
+            {"qid": "MP-G06-NUM-0001", "problem": "What is 15 + 27?", "solution": "Answer: 42", "Grade": "Class 6", "Topic": "Number System", "Subtopic": "", "Level": "Foundation"},
+            {"qid": "MP-G07-ALG-0002", "problem": "Solve for x: 2x + 6 = 18", "solution": "Answer: x = 6\n\nSubtract 6 from both sides to get 2x = 12, then divide by 2.", "Grade": "Class 7", "Topic": "Algebra", "Subtopic": "Linear Equations", "Level": "Foundation"},
+        ]
+
+    df = pd.DataFrame(rows)
     df = df[df['problem'].apply(is_english_ascii) & df['solution'].apply(is_english_ascii)].reset_index(drop=True)
     df["id"] = df.index + 1
-    df["Grade"] = df.apply(classify_grade, axis=1)
-    df["Topic"] = df["problem"].apply(classify_topic)
     return df
 
-df = load_data()
+try:
+    df = load_data()
+except Exception as _load_err:
+    st.error(f"load_data() failed: {type(_load_err).__name__}: {_load_err}")
+    df = pd.DataFrame([
+        {
+            "qid": "MP-G06-NUM-0001",
+            "problem": "What is 15 + 27?",
+            "solution": "Answer: 42",
+            "Grade": "Class 6",
+            "Topic": "Number System",
+            "Subtopic": "Addition",
+            "Level": "Foundation",
+            "id": 1,
+        }
+    ])
 
 # Branded Hero Banner
 st.markdown(f"""
@@ -423,9 +629,9 @@ with col_m3:
 st.write("")
 
 tab1, tab2, tab3 = st.tabs([
-    f"📚 Grade-Wise Bank ({len(filtered)})",
-    f"📝 Active Worksheet ({len(st.session_state.ws_ids)})",
-    "🖨️ Branded PDF Studio & Auto-Save"
+    "🏆 Apex Olympiad Studio",
+    "🚧 Today's Questions (Work in Progress)",
+    "📚 General & Worksheet Questions",
 ])
 
 # --- TAB 1: GRADE-WISE BANK (FREE TO BROWSE) ---
@@ -434,14 +640,14 @@ with tab1:
     with c1:
         st.caption("Browse freely and select problems to build a custom Math Perfect Education practice sheet.")
     with c2:
-        if st.button("⚡ Quick-Pick 5 Problems", type="primary", use_container_width=True):
+        if st.button("⚡ Quick-Pick 5 Problems", type="primary", width="stretch"):
             picks = filtered["id"].sample(min(5, len(filtered))).tolist()
             for pid in picks:
                 if pid not in st.session_state.ws_ids:
                     st.session_state.ws_ids.append(pid)
             st.rerun()
     with c3:
-        if st.button("🎯 Quick-Pick 10 Problems", use_container_width=True):
+        if st.button("🎯 Quick-Pick 10 Problems", width="stretch"):
             picks = filtered["id"].sample(min(10, len(filtered))).tolist()
             for pid in picks:
                 if pid not in st.session_state.ws_ids:
@@ -470,11 +676,11 @@ with tab1:
             st.write("")
             st.write("")
             if row["id"] in st.session_state.ws_ids:
-                if st.button("✅ Selected", key=f"rm_{row['id']}", use_container_width=True):
+                if st.button("✅ Selected", key=f"rm_{row['id']}", width="stretch"):
                     st.session_state.ws_ids.remove(row["id"])
                     st.rerun()
             else:
-                if st.button("➕ Add", key=f"ad_{row['id']}", use_container_width=True):
+                if st.button("➕ Add", key=f"ad_{row['id']}", width="stretch"):
                     st.session_state.ws_ids.append(row["id"])
                     st.rerun()
         st.divider()
@@ -488,7 +694,7 @@ with tab2:
         with col_top1:
             st.subheader(f"📋 Curated Set ({len(st.session_state.ws_ids)} Questions • {len(st.session_state.ws_ids)*5} Marks)")
         with col_top2:
-            if st.button("🗑️ Clear Worksheet", use_container_width=True):
+            if st.button("🗑️ Clear Worksheet", width="stretch"):
                 st.session_state.ws_ids = []
                 st.rerun()
 
@@ -530,7 +736,7 @@ with tab3:
                 with reg_col3:
                     in_phone = st.text_input("📱 Phone Number (Optional)", placeholder="e.g., +91 9876543210")
 
-                submitted_reg = st.form_submit_button("✅ Unlock PDF Studio", type="primary", use_container_width=True)
+                submitted_reg = st.form_submit_button("✅ Unlock PDF Studio", type="primary", width="stretch")
                 if submitted_reg:
                     if not in_name.strip() or len(in_name.strip()) < 2:
                         st.error("Please enter your valid Name.")
@@ -609,7 +815,7 @@ with tab3:
 
             ans_html = ""
             if include_ans:
-                ans_html = "<div style='page-break-before: always;'></div><h2 class='ans-title'>ANSWER KEY & STEP-BY-STEP SOLUTIONS</h2>"
+                ans_html = "<div style='page-break-before: always;'></div><h2 class='ans-title'>ANSWER KEY & STEP-BY-STEP SOLUTIONS</h2><div style='background:#fff8e1;border:1px solid #f59e0b;padding:8px 12px;margin-bottom:12px;font-size:12px;'><strong>Notice:</strong> If you find any error in a question or solution, note its <strong>Q ID</strong> below and submit an error report at <strong>www.mathperfect.in</strong>.</div>"
                 for idx, (_, r) in enumerate(ws_df.iterrows(), 1):
                     ans_html += f"""
                     <div class='ans-item'>
@@ -767,7 +973,7 @@ with tab3:
 
             col_act1, col_act2 = st.columns(2)
             with col_act1:
-                if st.button("🚀 Generate & Auto-Save Branded PDF to H:\\numina-math\\worksheets", type="primary", use_container_width=True):
+                if st.button("🚀 Generate & Auto-Save Branded PDF to H:\\numina-math\\worksheets", type="primary", width="stretch"):
                     with st.spinner("Typesetting Math Perfect Education PDF with equations & branded footer..."):
                         pdf_bytes = render_mathjax_pdf(master_html, footer_note)
                         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -794,7 +1000,7 @@ with tab3:
                         data=st.session_state["last_pdf_bytes"],
                         file_name=st.session_state["last_pdf_name"],
                         mime="application/pdf",
-                        use_container_width=True
+                        width="stretch"
                     )
                 else:
                     st.info("👈 Click **Generate & Auto-Save Branded PDF** to render equations and save to `H:\\numina-math\\worksheets`.")
@@ -824,7 +1030,7 @@ with st.form("visitor_feedback_form"):
         fb_email = st.text_input("Email ID *", value=st.session_state.visitor_email, placeholder="Your Email ID")
 
     fb_text = st.text_area("Feedback / Message *", placeholder="Share your experience or request...", height=90)
-    submit_fb = st.form_submit_button("📨 Send Feedback", use_container_width=True)
+    submit_fb = st.form_submit_button("📨 Send Feedback", width="stretch")
 
     if submit_fb:
         if st.session_state.feedback_submitted:
@@ -844,3 +1050,337 @@ with st.form("visitor_feedback_form"):
             st.session_state.feedback_submitted = True
             st.success(f"✅ Thank you, {fb_name.strip()}! Your feedback has been logged and sent to {SUPPORT_EMAIL} / Webmaster.")
 
+
+# --- MATHML & FRACTION CLEANER FOR PDF EXPORT ---
+def _mp_clean_math_for_pdf(text: str) -> str:
+    import html, re
+    if not text:
+        return ""
+    s = html.unescape(str(text))
+
+    # Convert common MathML fractions <mfrac><num>...</num><den>...</den></mfrac> -> (num/den)
+    def _repl_mfrac(m):
+        inner = m.group(1)
+        parts = re.findall(r"<(?:mn|mi|mo|mtext|mrow)[^>]*>(.*?)</(?:mn|mi|mo|mtext|mrow)>", inner, flags=re.S | re.I)
+        if len(parts) >= 2:
+            num = re.sub(r"<[^>]+>", "", parts[0]).strip()
+            den = re.sub(r"<[^>]+>", "", parts[1]).strip()
+            return f"({num}/{den})" if (" " in num or " " in den) else f"{num}/{den}"
+        return re.sub(r"<[^>]+>", " ", inner).strip()
+
+    s = re.sub(r"<mfrac[^>]*>(.*?)</mfrac>", _repl_mfrac, s, flags=re.S | re.I)
+
+    # Convert MathML superscripts <msup><base>x</base><exp>2</exp></msup> -> x^(2)
+    def _repl_msup(m):
+        parts = re.findall(r"<(?:mn|mi|mo|mtext|mrow)[^>]*>(.*?)</(?:mn|mi|mo|mtext|mrow)>", m.group(1), flags=re.S | re.I)
+        if len(parts) >= 2:
+            b = re.sub(r"<[^>]+>", "", parts[0]).strip()
+            e = re.sub(r"<[^>]+>", "", parts[1]).strip()
+            sup_map = {"0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹"}
+            if e in sup_map:
+                return f"{b}{sup_map[e]}"
+            return f"{b}^({e})"
+        return re.sub(r"<[^>]+>", "", m.group(1)).strip()
+
+    s = re.sub(r"<msup[^>]*>(.*?)</msup>", _repl_msup, s, flags=re.S | re.I)
+
+    # Convert MathML square roots <msqrt>...</msqrt> -> √(...)
+    s = re.sub(
+        r"<msqrt[^>]*>(.*?)</msqrt>",
+        lambda m: f"√({re.sub(r'<[^>]+>', '', m.group(1)).strip()})",
+        s,
+        flags=re.S | re.I,
+    )
+
+    # Strip remaining MathML / HTML tags cleanly
+    s = re.sub(r"<[^>]+>", " ", s)
+
+    # Convert LaTeX fractions \frac{a}{b}, \dfrac{a}{b}, \tfrac{a}{b} -> a/b
+    for _ in range(3):
+        s = re.sub(
+            r"\\[dt]?frac\s*\{([^{}]+)\}\s*\{([^{}]+)\}",
+            lambda m: f"({m.group(1).strip()}/{m.group(2).strip()})"
+            if (" " in m.group(1).strip() or " " in m.group(2).strip())
+            else f"{m.group(1).strip()}/{m.group(2).strip()}",
+            s,
+        )
+
+    # Convert LaTeX \sqrt{x} -> √(x) and common operators
+    s = re.sub(r"\\sqrt\s*\{([^{}]+)\}", r"√(\1)", s)
+    replacements = {
+        r"\times": "×",
+        r"\div": "÷",
+        r"\pm": "±",
+        r"\leq": "≤",
+        r"\geq": "≥",
+        r"\neq": "≠",
+        r"\approx": "≈",
+        r"\pi": "π",
+        r"\degree": "°",
+        r"^\circ": "°",
+        r"\left": "",
+        r"\right": "",
+        "$$": "",
+        "$": "",
+    }
+    for k, v in replacements.items():
+        s = s.replace(k, v)
+
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+# --- 3-TABS SETUP V3: APEX OLYMPIAD | TODAYS QUESTIONS (WIP) | WORKSHEET & GENERAL QUESTIONS ---
+def _mp_get_admin_passcode() -> str:
+    import os
+    try:
+        if "admin_passcode" in st.secrets:
+            return str(st.secrets["admin_passcode"])
+    except Exception:
+        pass
+    return os.environ.get("MATHPERFECT_ADMIN_PASSCODE", "MP-ADMIN-2026")
+
+def _mp_load_dataset_pool(include_locked_second_dataset: bool = False):
+    if not bool(st.session_state.get('mp_admin_unlocked', False)):
+        return []
+    import glob, json, os
+    pool = []
+    seen = set()
+    dirs = [
+        os.path.join(BASE_DIR, "data", "mathperfect_final"),
+        BASE_DIR,
+    ]
+    if include_locked_second_dataset:
+        dirs.insert(1, r"H:\MATH WEBSITE\MATH DATA SET1")
+    for d in dirs:
+        if not os.path.isdir(d):
+            continue
+        for p in sorted(glob.glob(os.path.join(d, "*.json"))):
+            fname = os.path.basename(p).lower()
+            if (not include_locked_second_dataset) and any(k in (p.lower() + " " + fname) for k in ("maths-grade-school", "math data set1", "pt-sk")):
+                continue
+            try:
+                if os.path.getsize(p) > 35 * 1024 * 1024:
+                    continue
+                with open(p, "r", encoding="utf-8", errors="ignore") as fh:
+                    data = json.load(fh)
+            except Exception:
+                continue
+            rows = data if isinstance(data, list) else (data.get("questions") or data.get("items") or data.get("data") or [])
+            if not isinstance(rows, list):
+                continue
+            for idx, r in enumerate(rows):
+                if not isinstance(r, dict):
+                    continue
+                q_txt = str(r.get("q") or r.get("question") or r.get("problem") or "").strip()
+                if not q_txt:
+                    continue
+                qid = str(r.get("qid") or r.get("id") or f"{fname}-{idx}")
+                key = (qid, q_txt[:100].lower())
+                if key in seen:
+                    continue
+                seen.add(key)
+                item = dict(r)
+                item.setdefault("qid", qid)
+                item.setdefault("_file", fname)
+                pool.append(item)
+    return pool
+
+def _mp_build_clean_worksheet_pdf(items: list, title: str = "Math Perfect Practice Worksheet") -> bytes:
+    from fpdf import FPDF
+
+    pdf = FPDF()
+    pdf.set_auto_page_break(auto=True, margin=15)
+    pdf.add_page()
+
+    def _safe_latin(txt: str) -> str:
+        cleaned = _mp_clean_math_for_pdf(txt)
+        # Map Unicode math symbols cleanly if core font is latin-1
+        unicode_fallbacks = {
+            "×": "x",
+            "÷": "/",
+            "±": "+/-",
+            "≤": "<=",
+            "≥": ">=",
+            "≠": "!=",
+            "≈": "~=",
+            "√": "sqrt",
+            "π": "pi",
+            "°": " deg",
+            "⁰": "^0",
+            "¹": "^1",
+            "²": "^2",
+            "³": "^3",
+            "⁴": "^4",
+            "⁵": "^5",
+            "⁶": "^6",
+            "⁷": "^7",
+            "⁸": "^8",
+            "⁹": "^9",
+            "–": "-",
+            "—": "-",
+            "’": "'",
+            "“": '"',
+            "”": '"',
+        }
+        for u, asc in unicode_fallbacks.items():
+            cleaned = cleaned.replace(u, asc)
+        return cleaned.encode("latin-1", errors="replace").decode("latin-1")
+
+    # Header
+    pdf.set_font("Helvetica", "B", 15)
+    pdf.cell(0, 10, _safe_latin(title), ln=True, align="C")
+    pdf.set_font("Helvetica", "", 10)
+    pdf.cell(0, 6, "www.mathperfect.in", ln=True, align="C")
+    pdf.ln(4)
+
+    # Student Question Section — NO Q ID printed here
+    pdf.set_font("Helvetica", "B", 12)
+    pdf.cell(0, 8, "Questions", ln=True)
+    pdf.ln(2)
+
+    for idx, it in enumerate(items, start=1):
+        pdf.set_font("Helvetica", "B", 10)
+        q_body = _safe_latin(it.get("q", ""))
+        pdf.multi_cell(0, 6, f"Q{idx}. {q_body}")
+        opts = it.get("options") or []
+        if isinstance(opts, list) and opts:
+            pdf.set_font("Helvetica", "", 10)
+            for opt_i, opt_val in enumerate(opts):
+                label = chr(65 + opt_i) if opt_i < 26 else str(opt_i + 1)
+                pdf.multi_cell(0, 5, f"    ({label}) {_safe_latin(str(opt_val))}")
+        pdf.ln(2)
+
+    # Answer Key Section — Includes top error-report banner + Q ID per item
+    pdf.add_page()
+    pdf.set_font("Helvetica", "B", 13)
+    pdf.cell(0, 8, "Answer Key & Solutions", ln=True)
+    pdf.set_font("Helvetica", "I", 9)
+    pdf.multi_cell(
+        0,
+        5,
+        "Notice: If you find any error or discrepancy in a question or answer, please note its Q ID below and submit an error report at www.mathperfect.in.",
+    )
+    pdf.ln(3)
+
+    for idx, it in enumerate(items, start=1):
+        qid_str = _safe_latin(str(it.get("qid") or "N/A"))
+        ans_str = _safe_latin(str(it.get("a") or "Answer not provided."))
+        pdf.set_font("Helvetica", "B", 10)
+        pdf.multi_cell(0, 6, f"Q{idx}. [Q ID: {qid_str}]")
+        pdf.set_font("Helvetica", "", 10)
+        pdf.multi_cell(0, 5, f"Answer: {ans_str}")
+        pdf.ln(2)
+
+    pdf.set_y(-15)
+    pdf.set_font("Helvetica", "I", 8)
+    pdf.cell(0, 10, "Generated by Math Perfect Education - www.mathperfect.in", align="C")
+    raw_out = pdf.output(dest="S")
+    return bytes(raw_out) if isinstance(raw_out, (bytes, bytearray)) else raw_out.encode("latin-1")
+
+if "mp_admin_unlocked" not in st.session_state:
+    st.session_state.mp_admin_unlocked = False
+
+if "mp_worksheet_items" not in st.session_state:
+    st.session_state.mp_worksheet_items = []
+
+_is_admin_unlocked = bool(st.session_state.get("mp_admin_unlocked", False))
+_pool_3t = (
+    _mp_load_dataset_pool(include_locked_second_dataset=True)
+    if _is_admin_unlocked
+    else []
+)
+
+with t_today_wip:
+    st.subheader("Today's Questions - Work in Progress (Admin Only)")
+    st.info("Work in Progress: Today's dataset pipeline is actively being curated and remains Admin-gated.")
+
+    unlocked_now = bool(st.session_state.get("mp_admin_unlocked", False))
+
+    if not unlocked_now:
+        code_in = st.text_input("Admin Passcode", type="password", key="mp_admin_code_input")
+        if st.button("Unlock WIP Questions", key="mp_unlock_btn"):
+            if code_in == _mp_get_admin_passcode():
+                st.session_state.mp_admin_unlocked = True
+                st.rerun()
+            else:
+                st.error("Invalid Admin passcode.")
+    else:
+        wip_pool = _mp_load_dataset_pool(include_locked_second_dataset=True)
+        top_a, top_b = st.columns([4, 1])
+        with top_a:
+            st.success(f"Admin unlocked (WIP) - {len(wip_pool):,} dataset items staged.")
+        with top_b:
+            if st.button("Lock Tab", key="mp_lock_btn"):
+                st.session_state.mp_admin_unlocked = False
+                st.rerun()
+
+        today_q = st.text_input("Filter WIP dataset questions", key="today_admin_filter").strip().lower()
+        vis_today = [
+            r for r in wip_pool
+            if not today_q
+            or today_q in str(r.get("q", "")).lower()
+            or today_q in str(r.get("qid", "")).lower()
+        ]
+
+        for i, r in enumerate(vis_today[:20]):
+            qid = str(r.get("qid", f"WIP-{i+1}"))
+            q_text = str(r.get("q", ""))
+            ans_text = str(r.get("answer", ""))
+            with st.container(border=True):
+                c1, c2 = st.columns([5, 1])
+                with c1:
+                    st.markdown(f"**{qid}** - {q_text}")
+                    if ans_text:
+                        st.caption(f"Answer: {ans_text}")
+                with c2:
+                    if st.button("Add to WS", key=f"add_ws_wip_{i}_{qid}"):
+                        ws_items = st.session_state.setdefault("mp_worksheet_items", [])
+                        if not any(x.get("qid") == r.get("qid") and x.get("q") == r.get("q") for x in ws_items):
+                            ws_items.append(r)
+                            st.toast("Added to Worksheet")
+
+with t_general:
+    st.subheader(f"📚 General Questions ({len(_pool_3t):,} available) & Worksheet PDF Export")
+    if st.session_state.mp_worksheet_items:
+        st.success(f"Active Worksheet Queue: **{len(st.session_state.mp_worksheet_items)}** questions (PDF hides Q IDs on questions and includes Q IDs + error report notice on the Answer Key)")
+        ws_title = st.text_input("Worksheet Title", value="Math Perfect Practice Worksheet", key="mp_ws_pdf_title")
+        col_dl, col_clr = st.columns([3, 1])
+        with col_dl:
+            try:
+                pdf_bytes = _mp_build_clean_worksheet_pdf(st.session_state.mp_worksheet_items, title=ws_title)
+                st.download_button(
+                    "⬇️ Download Clean PDF (No QID on Questions | QID + Report Notice in Answer Key)",
+                    data=pdf_bytes,
+                    file_name="mathperfect_worksheet.pdf",
+                    mime="application/pdf",
+                    key="mp_dl_clean_pdf",
+                )
+            except Exception as pdf_err:
+                st.error(f"PDF export error: {pdf_err}")
+        with col_clr:
+            if st.button("Clear Worksheet", key="mp_clear_ws_v3"):
+                st.session_state.mp_worksheet_items = []
+                st.rerun()
+
+    gen_q = st.text_input("Search all general questions or Q ID", key="mp_general_search").strip().lower()
+    gen_grade = st.text_input("Filter by Grade / Class (optional)", key="mp_general_grade").strip().lower()
+    vis_gen = [
+        r for r in _pool_3t
+        if (not gen_q or gen_q in str(r.get("q", "")).lower() or gen_q in str(r.get("qid", "")).lower())
+        and (not gen_grade or gen_grade in str(r.get("grade", "")).lower() or gen_grade in str(r.get("class", "")).lower())
+    ]
+    st.write(f"Showing **{len(vis_gen):,}** general questions")
+    for i, r in enumerate(vis_gen[:25]):
+        with st.container(border=True):
+            c1, c2 = st.columns([5, 1])
+            with c1:
+                st.markdown(f"**{r.get('qid', '')}** [{r.get('grade', 'General')} • {r.get('chapter', 'Practice')}] — {_mp_clean_math_for_pdf(r.get('q', ''))}")
+                if r.get("a"):
+                    with st.expander("Answer / Solution"):
+                        st.write(_mp_clean_math_for_pdf(r.get("a", "")))
+            with c2:
+                if st.button("Add to WS", key=f"add_ws_gen_{i}_{r.get('qid', i)}"):
+                    if not any(x.get("qid") == r.get("qid") and x.get("q") == r.get("q") for x in st.session_state.mp_worksheet_items):
+                        st.session_state.mp_worksheet_items.append(r)
+                        st.toast("Added to Worksheet")

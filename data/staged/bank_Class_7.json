@@ -400,12 +400,14 @@
     "qid": "MP-G07-PCT-6275C0"
   },
   {
+    "qid": "MP-G07-NUM-B58702",
     "grade": "Class 7",
-    "chapter": "Fractions & Decimals",
-    "subtopic": "Equivalent & Comparing",
+    "chapter": "Number System",
+    "subtopic": "Place Value & Rounding",
     "level": "Standard",
     "bloom": "Apply",
     "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
     "q": "kim finds a 5 - meter tree branch and marks it off in thirds and fifths . she then breaks the branch along all the markings and removes one piece of every distinct length . what fraction of the original branch remains ?",
     "options": [
       "(A) 8 / 15",
@@ -414,17 +416,19 @@
       "(D) 3 / 5",
       "(E) 7 / 5"
     ],
-    "a": "Option (D)",
-    "verified": false,
-    "qid": "MP-G07-FRC-B58702"
+    "a": "(D)",
+    "solution": "",
+    "verified": true
   },
   {
+    "qid": "MP-G07-NUM-8148F2",
     "grade": "Class 7",
     "chapter": "Number System",
     "subtopic": "Place Value & Rounding",
     "level": "Standard",
     "bloom": "Apply",
     "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
     "q": "mark bought a set of 6 flower pots of different sizes at a total cost of $ 8.25 . each pot cost 0.1 more than the next one below it in size . what was the cost , in dollars , of the largest pot ?",
     "options": [
       "(A) $ 1.62",
@@ -433,17 +437,19 @@
       "(D) $ 2.15",
       "(E) $ 2.30"
     ],
-    "a": "Option (A)",
-    "verified": false,
-    "qid": "MP-G07-NUM-8148F2"
+    "a": "(A)",
+    "solution": "",
+    "verified": true
   },
   {
+    "qid": "MP-G07-NUM-6FA04A",
     "grade": "Class 7",
     "chapter": "Number System",
     "subtopic": "Place Value & Rounding",
-    "level": "HOTS / Olympiad",
-    "bloom": "Analyze",
+    "level": "Standard",
+    "bloom": "Apply",
     "question_type": "MCQ",
+    "portal": "www.mathperfect.in",
     "q": "in the above number , a and b represent the tens and units digits , respectively . if the above number is divisible by 45 , what is the greatest possible value of b x a ?",
     "options": [
       "(A) 0",
@@ -452,47 +458,9 @@
       "(D) 15",
       "(E) 20"
     ],
-    "a": "Option (E)",
-    "verified": false,
-    "qid": "MP-G07-NUM-6FA04A"
-  },
-  {
-    "grade": "Class 7",
-    "chapter": "Percentage, Profit & Loss",
-    "subtopic": "Cost Price, Selling Price & %",
-    "level": "Foundation",
-    "bloom": "Understand",
-    "question_type": "MCQ",
-    "q": "the profit obtained by selling an article for rs . 57 is the same as the loss obtained by selling it for rs . 43 . what is the cost price of the article ?",
-    "options": [
-      "(A) rs . 40",
-      "(B) rs . 50",
-      "(C) rs . 49",
-      "(D) rs . 59",
-      "(E) none of these"
-    ],
-    "a": "Option (B)",
-    "verified": false,
-    "qid": "MP-G07-PCT-F2F29B"
-  },
-  {
-    "grade": "Class 7",
-    "chapter": "Percentage, Profit & Loss",
-    "subtopic": "Cost Price, Selling Price & %",
-    "level": "Standard",
-    "bloom": "Apply",
-    "question_type": "MCQ",
-    "q": "in 2008 , the profits of company n were 8 percent of revenues . in 2009 , the revenues of company n fell by 20 percent , but profits were 15 percent of revenues . the profits in 2009 were what percent of the profits in 2008 ?",
-    "options": [
-      "(A) 150 %",
-      "(B) 105 %",
-      "(C) 120 %",
-      "(D) 124.2 %",
-      "(E) 138 %"
-    ],
-    "a": "Option (A)",
-    "verified": false,
-    "qid": "MP-G07-PCT-F936B0"
+    "a": "(E)",
+    "solution": "",
+    "verified": true
   },
   {
     "grade": "Class 7",
@@ -588,63 +556,6 @@
     "a": "Option (B)",
     "verified": false,
     "qid": "MP-G07-DAT-11D745"
-  },
-  {
-    "grade": "Class 7",
-    "chapter": "Percentage, Profit & Loss",
-    "subtopic": "Cost Price, Selling Price & %",
-    "level": "Foundation",
-    "bloom": "Understand",
-    "question_type": "MCQ",
-    "q": "if the cost price is 96 % of sp then what is the profit %",
-    "options": [
-      "(A) 4.07 %",
-      "(B) 4 %",
-      "(C) 4.7 %",
-      "(D) 4.17 %",
-      "(E) 4.27 %"
-    ],
-    "a": "Option (D)",
-    "verified": false,
-    "qid": "MP-G07-PCT-2374BF"
-  },
-  {
-    "grade": "Class 7",
-    "chapter": "Percentage, Profit & Loss",
-    "subtopic": "Percentages & Fractions",
-    "level": "Standard",
-    "bloom": "Apply",
-    "question_type": "MCQ",
-    "q": "a car gets 27 miles to the gallon . if it is modified to use a solar panel , it will use only 75 percent as much fuel as it does now . if the fuel tank holds 14 gallons , how many more miles will the car be able to travel , per full tank of fuel , after it has been modified ?",
-    "options": [
-      "(A) 120",
-      "(B) 126",
-      "(C) 132",
-      "(D) 138",
-      "(E) 144"
-    ],
-    "a": "Option (B)",
-    "verified": false,
-    "qid": "MP-G07-PCT-2741B5"
-  },
-  {
-    "grade": "Class 7",
-    "chapter": "Number System",
-    "subtopic": "Place Value & Rounding",
-    "level": "Standard",
-    "bloom": "Apply",
-    "question_type": "MCQ",
-    "q": "a fort had provision of food for 150 men for 45 days . after 10 days , 25 men left the fort . the number of days for which the remaining food will last , is :",
-    "options": [
-      "(A) 34",
-      "(B) 387",
-      "(C) 42",
-      "(D) 28",
-      "(E) 71"
-    ],
-    "a": "Option (C)",
-    "verified": false,
-    "qid": "MP-G07-NUM-36B104"
   },
   {
     "grade": "Class 7",
