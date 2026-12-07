@@ -1,4 +1,4 @@
-﻿import glob
+import glob
 import hashlib
 import io
 import json
@@ -6,7 +6,22 @@ import os
 import re
 import urllib.request
 import streamlit as st
-from docx import Document
+try:
+from docx import Document as _DocxDocument
+DOCX_AVAILABLE = True
+except ImportError:
+_DocxDocument = None
+DOCX_AVAILABLE = False
+
+Document = _DocxDocument
+
+def build_fallback_word_bytes(title: str, lines: list) -> bytes:
+body_html = "".join(f"<p>{line}</p>" for line in lines)
+doc_html = (
+    "<html><head><meta charset='utf-8'></head>"
+    f"<body><h2>{title}</h2>{body_html}</body></html>"
+)
+return doc_html.encode("utf-8")
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.shared import Pt, RGBColor
 from fpdf import FPDF
