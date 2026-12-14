@@ -1,7 +1,9 @@
-﻿streamlit
+﻿streamlit>=1.50
 pandas
-pyarrow
-playwright
 openpyxl
+playwright
 gspread
 google-auth
+fpdf2>=2.7.9
+ziamath>=0.13
+latex2mathml
