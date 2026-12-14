@@ -1079,8 +1079,8 @@ def admin_ai_cleaner_studio():
                 return
             selected_name = st.selectbox(
                 "Select GitHub JSON file",
-                [f["path"] for f in gh_files],
-                format_func=lambda pth: next((f"{f['path']} ({f['size_kb']} KB)" for f in gh_files if f["path"] == pth), pth),
+                [f["path"] if isinstance(f, dict) else str(f) for f in gh_files],
+                format_func=lambda pth: next((f"{f['path']} ({f['size_kb']} KB)" if isinstance(f, dict) and f.get("size_kb") else str(f) for f in gh_files if (f["path"] if isinstance(f, dict) else str(f)) == pth), pth),
                 key="gh_selected_path",
             )
         else:
