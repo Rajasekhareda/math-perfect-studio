@@ -24,7 +24,16 @@ from github_sync import (
     pull_json_from_github,
     push_json_to_github,
 )
-from ai_cleaner_engine import clean_question_batch, strip_option_prefix
+try:
+    from ai_cleaner_engine import clean_question_batch, strip_option_prefix
+except Exception as _ai_imp_err:
+    _AI_CLEANER_ERR = str(_ai_imp_err)
+
+    def strip_option_prefix(opt: str) -> str:
+        return re.sub(r"^(?:option\s*)?\(?[A-Da-d1-4]\s*[).:\-]\s*", "", str(opt).strip(), flags=re.I).strip()
+
+    def clean_question_batch(*args, **kwargs):
+        raise RuntimeError(f"AI Cleaner unavailable: {_AI_CLEANER_ERR}")
 
 # Plain SVG paths, which the PDF library can draw.
 ziamath.config.svg2 = False

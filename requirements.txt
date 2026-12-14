@@ -7,3 +7,4 @@ google-auth
 fpdf2>=2.7.9
 ziamath>=0.13
 latex2mathml
+google-genai
