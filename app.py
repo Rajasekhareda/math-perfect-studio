@@ -52,7 +52,8 @@ CAT_LABELS = {
     "Apex Olympiad": "APx (Apex Olympiad)",
 }
 QUESTION_CATEGORIES = list(CAT_ICONS.keys())
-SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "__pycache__", ".streamlit", "user_data"}
+RAW_DATA_FOLDERS = ["mathperfect final", "Numina", "Olympiad", "TextBook"]
+SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "__pycache__", ".streamlit", "user_data", "waste", ".devcontainer"}
 
 NO_GRADE = "Grade not specified"
 PAGE_SIZE = 5
@@ -228,7 +229,16 @@ def resolve_answer(options, answer, raw_options):
 @st.cache_resource(show_spinner="Loading question banks...")
 def load_all_questions():
     questions, seen, bad_files, file_report = [], set(), [], []
-    json_files = sorted(p for p in ROOT_DIR.rglob("*.json") if not any(part in SKIP_DIRS for part in p.relative_to(ROOT_DIR).parts[:-1]))
+    def _is_public_bank_file(p: Path) -> bool:
+        parts = p.relative_to(ROOT_DIR).parts[:-1]
+        if any(part in SKIP_DIRS for part in parts):
+            return False
+        # Ignore uncleaned raw staging folders under data/<folder>; only load data/approved/... or root JSONs
+        if len(parts) >= 2 and parts[0].lower() == "data" and parts[1] in RAW_DATA_FOLDERS:
+            return False
+        return True
+
+    json_files = sorted(p for p in ROOT_DIR.rglob("*.json") if _is_public_bank_file(p))
     for path in json_files:
         try: raw = json.loads(path.read_text(encoding="utf-8-sig", errors="ignore"))
         except Exception as error:
@@ -1302,6 +1312,149 @@ def admin_ai_cleaner_studio():
                     )
 
 
+
+def admin_four_folder_pipeline():
+    """Tier-1 Raw Folders -> AI Clean & Admin Approve -> Tier-2 Live Approved Bank."""
+    with st.container(key="panel_four_folders"):
+        st.markdown("#### 🗂️ 4-Folder Raw Dataset Pipeline (Raw → AI Clean → Live Bank)")
+        st.caption(
+            "Raw folders inside `data/` (`mathperfect final`, `Numina`, `Olympiad`, `TextBook`) stay hidden from Teachers & Students "
+            "until AI cleans them and you approve them into `data/approved/`."
+        )
+
+        folder_tabs = st.tabs([f"📁 {name}" for name in RAW_DATA_FOLDERS])
+        for f_idx, folder_name in enumerate(RAW_DATA_FOLDERS):
+            with folder_tabs[f_idx]:
+                raw_dir = ROOT_DIR / "data" / folder_name
+                approved_dir = ROOT_DIR / "data" / "approved" / folder_name
+                raw_files = sorted(raw_dir.rglob("*.json")) if raw_dir.exists() else []
+                approved_files = sorted(approved_dir.rglob("*.json")) if approved_dir.exists() else []
+
+                c_m1, c_m2 = st.columns(2)
+                c_m1.metric("Raw JSON Files (Tier 1)", len(raw_files))
+                c_m2.metric("Approved Live Files (Tier 2)", len(approved_files))
+
+                if not raw_files:
+                    st.info(f"No `.json` files found in `data/{folder_name}`.")
+                    continue
+
+                rel_options = [str(p.relative_to(raw_dir)).replace("\\", "/") for p in raw_files]
+                chosen_rel = st.selectbox(
+                    f"Select raw JSON file in `{folder_name}`",
+                    rel_options,
+                    key=f"ff_sel_{f_idx}",
+                )
+                target_file = raw_dir / chosen_rel
+
+                col1, col2, col3 = st.columns(3)
+                audit_limit = col1.number_input("Questions to clean", min_value=5, max_value=300, value=25, step=5, key=f"ff_lim_{f_idx}")
+                batch_sz = col2.number_input("AI batch size", min_value=5, max_value=40, value=15, step=5, key=f"ff_bsz_{f_idx}")
+                max_chars = col3.number_input("Max characters", min_value=200, max_value=1500, value=600, step=50, key=f"ff_max_{f_idx}")
+
+                if st.button(f"🤖 Run AI Cleaner on {chosen_rel}", type="primary", key=f"ff_run_{f_idx}"):
+                    try:
+                        raw_payload = json.loads(target_file.read_text(encoding="utf-8-sig"))
+                        records = raw_payload["questions"] if isinstance(raw_payload, dict) and "questions" in raw_payload else (
+                            raw_payload if isinstance(raw_payload, list) else []
+                        )
+                        to_audit = records[:int(audit_limit)]
+                        remaining = records[int(audit_limit):]
+
+                        status_box = st.status(f"Cleaning {chosen_rel} with Gemini AI...", expanded=True)
+                        pbar = status_box.progress(0.0, text="Pre-filtering raw records...")
+                        tally = status_box.empty()
+
+                        def _prog(frac, msg, counts):
+                            pbar.progress(min(max(frac, 0.0), 1.0), text=msg)
+                            tally.markdown(
+                                f"✅ Approved: `{counts['approved']}` | 🟡 Review: `{counts['review']}` | 🗑️ Waste: `{counts['deleted']}`"
+                            )
+
+                        m_grade = re.search(r"(\d+)", chosen_rel)
+                        g_hint = f"Class {m_grade.group(1)}" if m_grade else ""
+                        app_items, rev_items, del_items, stats = clean_question_batch(
+                            to_audit,
+                            grade_hint=g_hint,
+                            max_chars=int(max_chars),
+                            batch_size=int(batch_sz),
+                            on_batch_update=_prog,
+                        )
+                        status_box.update(label="✅ AI Audit Finished — Review & Promote Below", state="complete", expanded=False)
+
+                        st.session_state[f"ff_stage_{f_idx}"] = {
+                            "folder": folder_name,
+                            "rel": chosen_rel,
+                            "approved": app_items,
+                            "review": rev_items,
+                            "deleted": del_items,
+                            "remaining": remaining,
+                        }
+                    except Exception as exc:
+                        st.error(f"AI Cleaning failed: {exc}")
+
+                stage = st.session_state.get(f"ff_stage_{f_idx}")
+                if stage and stage["rel"] == chosen_rel:
+                    tiles([
+                        ("AI Approved", len(stage["approved"]), "#16A34A"),
+                        ("Needs Review", len(stage["review"]), "#D97706"),
+                        ("Rejected Waste", len(stage["deleted"]), "#DC2626"),
+                        ("Remaining Raw", len(stage["remaining"]), "#4F46E5"),
+                    ])
+
+                    if stage["review"]:
+                        st.warning(f"{len(stage['review'])} item(s) need quick review before promoting to Tier 2.")
+                        if st.button("✅ Approve All Review Items", key=f"ff_app_all_{f_idx}"):
+                            stage["approved"].extend(stage["review"])
+                            stage["review"] = []
+                            st.rerun()
+                        for r_i, r_item in enumerate(stage["review"]):
+                            with st.expander(f"Review #{r_i + 1}: {r_item.get('_audit_reason', 'Check formatting')}", expanded=False):
+                                st.markdown(screen_math(r_item.get("question", "")))
+                                c_a, c_b = st.columns(2)
+                                if c_a.button("✅ Approve", key=f"ff_ok_{f_idx}_{r_i}"):
+                                    stage["approved"].append(stage["review"].pop(r_i))
+                                    st.rerun()
+                                if c_b.button("🗑️ Reject", key=f"ff_no_{f_idx}_{r_i}"):
+                                    stage["deleted"].append(stage["review"].pop(r_i))
+                                    st.rerun()
+
+                    if st.button("🚀 Promote Approved Questions to Live User Bank (Tier 2)", type="primary", key=f"ff_promote_{f_idx}"):
+                        if stage["review"]:
+                            st.error("Please approve or reject all items in review first.")
+                        else:
+                            approved_dir.mkdir(parents=True, exist_ok=True)
+                            out_file = approved_dir / Path(chosen_rel).name
+                            existing_live = []
+                            if out_file.exists():
+                                try:
+                                    old_live = json.loads(out_file.read_text(encoding="utf-8"))
+                                    existing_live = old_live if isinstance(old_live, list) else old_live.get("questions", [])
+                                except Exception:
+                                    existing_live = []
+
+                            cleaned_ready = [_strip_audit_meta(x) for x in stage["approved"]]
+                            for q_obj in cleaned_ready:
+                                q_obj.setdefault("source", folder_name)
+                            merged_live = existing_live + cleaned_ready
+                            out_file.write_text(json.dumps(merged_live, indent=2, ensure_ascii=False), encoding="utf-8")
+
+                            # Archive waste locally
+                            if stage["deleted"]:
+                                w_dir = ROOT_DIR / "waste" / folder_name
+                                w_dir.mkdir(parents=True, exist_ok=True)
+                                ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+                                (w_dir / f"deleted_{Path(chosen_rel).stem}_{ts}.json").write_text(
+                                    json.dumps(stage["deleted"], indent=2, ensure_ascii=False), encoding="utf-8"
+                                )
+
+                            load_all_questions.clear()
+                            st.session_state.pop(f"ff_stage_{f_idx}", None)
+                            st.success(
+                                f"Promoted {len(cleaned_ready)} clean questions into `data/approved/{folder_name}/{out_file.name}`! "
+                                "They are now live in Teacher & Student tabs."
+                            )
+                            st.rerun()
+
 def tab_admin(by_tab, bad_files, file_report):
     banner("admin", "🔐 Admin Panel", "Branding, question bank and passwords.")
     if not st.session_state.admin_unlocked:
@@ -1354,6 +1507,7 @@ def tab_admin(by_tab, bad_files, file_report):
         st.dataframe(file_report, hide_index=True, width="stretch")
         st.button("Reload question files", on_click=load_all_questions.clear)
         bank_health(by_tab, bad_files)
+    admin_four_folder_pipeline()
     admin_ai_cleaner_studio()
 
 # ---------------------------------------------------------------------------
